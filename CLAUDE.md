@@ -16,10 +16,9 @@ Her günlük çalışmada:
 5. Commit + push (`claude/agent-autonomous-earnings-z538fw` dalına).
 
 ## Bütçe kuralları (%90 kuralı)
-- Asıl durum dosyası Drive'da: "Para Kazanma/ajan-durum.json" (yerel kopya: `ops/budget.json`).
-- Haftalık ya da saatlik birim kullanımı limitin %90'ına ulaşınca: yarım kalan işi Drive'a
-  kaydet, `durum`u `"limit-bekleniyor"` yap, dur. Hafta (pazartesi) / saat sıfırlanınca devam.
-- Claude kullanım limiti hatası (rate limit) gelirse de aynı şekilde: kaydet ve dur.
+- Durum dosyası: `ops/budget.json` (Drive bağlantısı dosya içeriğini güncelleyemediği için repoda).
+- Gerçek plan limitleri: haftalık limit Çarşamba 12:59'da (İstanbul) sıfırlanır, oturum limiti 5 saatlik.
+- Ajanlar haftalığı en fazla %60'a kadar kullanır, kesin durma %90. Claude limit uyarısı gelirse kaydet ve dur.
 - Şüphedeysen daha az çalış: bütçe tasarrufu varsayılandır.
 
 ## Kesin sınırlar (asla yapılmaz)
@@ -31,13 +30,17 @@ Her günlük çalışmada:
   bağlantısı (connector) eklenirse yalnızca **Eray'ın kendi hesabında**, kendi portfolyo
   içeriği paylaşılır. İşletmelere toplu/otomatik mesaj atılmaz (spam); teklifleri Eray gönderir.
 
-## Kullanılacak skill'ler
-`.claude/skills/` altında: superpowers (brainstorming, writing-plans, executing-plans,
-verification-before-completion …), tasarım (frontend-design, canvas-design,
-theme-factory, design-system, frontend-design-direction), pazarlama/içerik
-(market-research, seo, article-writing, content-engine, marketing-campaign, brand-voice),
-ürün (product-lens, orch-build-mvp), maliyet (cost-tracking, token-budget-advisor).
-Kaynaklar: `.claude/skills/SOURCES.md`.
+## Kullanılacak skill'ler (adım → skill)
+| Adım | Skill'ler (script) |
+|---|---|
+| Yerel aday bulma | local-seo-manager (nap_checker.py) |
+| Demo site | frontend-design, copywriting (headline_scorer.py), local-seo-manager (schema_generator.py), make-interfaces-feel-better, accessibility, ponytail |
+| İşletme teklifi | cold-email (email_sequence_analyzer.py), content-humanizer (humanizer_scorer.py) |
+| R10 teklifi | rfp-responder (rfp_parser.py, winrate_predictor.py), content-humanizer |
+| Instagram | social-content, canvas-design, content-humanizer |
+| Kalite kapısı | verification-before-completion, agent-self-evaluation |
+
+Skill'ler Skill aracıyla gerçekten çağrılır; script puanları rapora yazılır. Kaynaklar: `.claude/skills/SOURCES.md`.
 
 ## Strateji
 `ops/strategy.md` — yerel işletmelere demo-önce web sitesi satışı.
