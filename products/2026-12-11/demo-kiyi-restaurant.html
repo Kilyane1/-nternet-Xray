@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kıyı Restaurant · Karasu balık restoranı</title>
+<meta name="description" content="Karasu İpsiz Recep Caddesi'nde taze Karadeniz balığı. Rezervasyon ve paket servis için tek tıkla arayın ya da WhatsApp'tan yazın.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;700&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"Kıyı Restaurant","servesCuisine":"Balık, deniz ürünleri","telephone":"+905366890673","address":{"@type":"PostalAddress","streetAddress":"İpsiz Recep Cd. No:94","addressLocality":"Karasu","addressRegion":"Sakarya","addressCountry":"TR"},"openingHours":"Mo-Su 10:00-02:30","acceptsReservations":"True"}
+</script>
+<style>
+:root{
+  --deniz:#10324A; --derin:#0A2233; --kopuk:#F4F8F8; --cam:#8FC7C1;
+  --samandira:#E2552D; --yesil:#1E8E5A; --murekkep:#13232E; --gri:#5B6B74;
+  --r:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Familjen Grotesk',system-ui,sans-serif;background:var(--kopuk);color:var(--murekkep);line-height:1.55;padding-bottom:84px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--samandira);outline-offset:3px}
+.demo{background:var(--samandira);color:#fff;font-size:13.5px;text-align:center;padding:8px 16px}
+header{background:var(--deniz);color:var(--kopuk);padding:18px 20px 0;position:relative;overflow:hidden}
+.logo{font-weight:700;font-size:20px;letter-spacing:.2px}
+.logo small{display:block;font-weight:400;font-size:13px;color:var(--cam)}
+.hero{padding:42px 0 0;max-width:640px}
+.hero h1{font-size:clamp(38px,11vw,64px);line-height:.98;font-weight:700;letter-spacing:-1.2px}
+.hero p{margin:18px 0 26px;font-size:17px;color:#C9DCE2;max-width:30ch}
+.acik{display:inline-flex;align-items:center;gap:8px;font-size:14px;background:rgba(143,199,193,.16);color:var(--cam);border-radius:99px;padding:6px 12px;margin-bottom:22px}
+.acik i{width:8px;height:8px;border-radius:50%;background:var(--cam)}
+.btns{display:grid;gap:10px;grid-template-columns:1fr 1fr;max-width:460px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;border-radius:var(--r);font-weight:700;font-size:17px;text-decoration:none}
+.btn svg{width:22px;height:22px;flex:none}
+.ara{background:var(--samandira);color:#fff}
+.wa{background:var(--yesil);color:#fff}
+.dalga{display:block;width:calc(100% + 40px);margin:40px -20px 0;height:46px}
+.foto{margin:0 20px;transform:translateY(-6px);border-radius:var(--r);aspect-ratio:4/3;max-width:640px;background:
+  repeating-linear-gradient(-45deg,#dde9ea 0 14px,#d1e1e3 14px 28px);display:grid;place-items:center;color:var(--gri);font-size:14px;text-align:center;padding:20px}
+main{padding:0 20px;max-width:680px;margin:0 auto}
+section{padding:38px 0 6px}
+h2{font-size:28px;line-height:1.1;letter-spacing:-.5px;margin-bottom:14px}
+.tahta{background:var(--derin);color:#F2EFE6;border-radius:var(--r);padding:22px 22px 18px;font-family:'Kalam',cursive;position:relative}
+.tahta h2{font-family:'Kalam',cursive;font-weight:700;font-size:30px;color:#fff}
+.tahta ul{list-style:none}
+.tahta li{display:flex;justify-content:space-between;gap:12px;font-size:21px;padding:7px 0;border-bottom:1px dashed rgba(255,255,255,.22)}
+.tahta li span:last-child{color:var(--cam);font-size:17px;white-space:nowrap}
+.tahta .not{font-size:15px;color:#9fb3bd;margin-top:12px;font-family:'Familjen Grotesk',sans-serif}
+.menu{display:grid;gap:0}
+.menu div{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:14px 0;border-bottom:1px solid #DCE6E8}
+.menu b{font-size:18px}
+.menu em{font-style:normal;color:var(--gri);font-size:15px;grid-column:1}
+.menu span{grid-row:1/3;grid-column:2;align-self:center;font-size:14px;color:var(--deniz);font-weight:500}
+.hizmet{display:flex;flex-wrap:wrap;gap:8px}
+.hizmet li{list-style:none;border:1.5px solid var(--deniz);border-radius:99px;padding:7px 14px;font-size:15px;font-weight:500}
+.saat{display:flex;align-items:baseline;gap:14px;font-size:17px}
+.saat strong{font-size:34px;letter-spacing:-1px;color:var(--deniz)}
+.konum{background:#fff;border-radius:var(--r);padding:20px;border:1px solid #DCE6E8}
+.konum p{margin-bottom:14px}
+.yol{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 18px;border-radius:12px;background:var(--deniz);color:#fff;text-decoration:none;font-weight:700}
+.yorum{border-left:4px solid var(--cam);padding:6px 0 6px 16px;color:var(--gri)}
+footer{margin-top:44px;background:var(--deniz);color:#C9DCE2;padding:28px 20px 30px;font-size:14px}
+footer strong{color:#fff}
+.imza{margin-top:16px;padding-top:16px;border-top:1px solid rgba(255,255,255,.15);color:var(--cam)}
+.cubuk{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(244,248,248,.94);backdrop-filter:blur(8px);border-top:1px solid #DCE6E8;z-index:5}
+.cubuk .btn{min-height:52px;font-size:16px}
+@media (min-width:760px){
+  header{padding:22px 48px 0}.dalga{width:calc(100% + 96px);margin:48px -48px 0}
+  .foto{margin:0 auto;transform:translateY(-6px)}
+  .cubuk{display:none}body{padding-bottom:0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="demo">Eray Öztürk'ün sizin için hazırladığı örnek tasarım</div>
+
+<header>
+  <div class="logo">Kıyı Restaurant<small>Karasu · Balık &amp; deniz ürünleri</small></div>
+  <div class="hero">
+    <div class="acik"><i></i>Her gün 10:00 – 02:30 açık</div>
+    <h1>Karadeniz'in taze balığı, Karasu'nun kıyısında.</h1>
+    <p>Izgarada levrek, mevsimin balığı, közde salata. Masanızı ayırtın ya da paketinizi hazırlatın.</p>
+    <div class="btns">
+      <a class="btn ara" href="tel:+905366890673"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Hemen ara</a>
+      <a class="btn wa" href="https://wa.me/905366890673?text=Merhaba%2C%20rezervasyon%20yapmak%20istiyorum." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg>WhatsApp</a>
+    </div>
+  </div>
+  <svg class="dalga" viewBox="0 0 400 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 26 Q25 8 50 26 T100 26 T150 26 T200 26 T250 26 T300 26 T350 26 T400 26 V46 H0Z" fill="#F4F8F8"/></svg>
+</header>
+
+<div class="foto">Buraya restoranınızın kendi fotoğrafı gelecek<br>(sofra, ızgara ya da deniz manzarası)</div>
+
+<main>
+  <section>
+    <div class="tahta">
+      <h2>Bugün tezgâhta</h2>
+      <ul>
+        <li><span>Hamsi</span><span>tava · buğulama</span></li>
+        <li><span>Levrek</span><span>ızgara</span></li>
+        <li><span>İstavrit</span><span>tava</span></li>
+        <li><span>Mezgit</span><span>tava</span></li>
+        <li><span>Çupra</span><span>ızgara</span></li>
+      </ul>
+      <p class="not">Liste her sabah güncellenir. Günün fiyatı için arayın ya da WhatsApp'tan sorun.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Masaya gelenler</h2>
+    <div class="menu">
+      <div><b>Izgara levrek</b><em>Kömür ateşinde, roka ve limonla</em><span>Ana yemek</span></div>
+      <div><b>Mevsim balığı</b><em>Ne çıktıysa: tava ya da ızgara</em><span>Ana yemek</span></div>
+      <div><b>Közlenmiş salata</b><em>Biber, patlıcan, domates, zeytinyağı</em><span>Salata</span></div>
+      <div><b>Ceviche</b><em>Limonda marine taze balık</em><span>Soğuk</span></div>
+      <div><b>Peynir tabağı</b><em>Paylaşmalık soğuk meze</em><span>Meze</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Hizmetler</h2>
+    <ul class="hizmet">
+      <li>Rezervasyon</li><li>Paket servis</li><li>Eve teslim</li><li>Açık hava masaları</li><li>Ücretsiz otopark</li><li>Kredi kartı</li><li>Engelli erişimi</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Çalışma saatleri</h2>
+    <div class="saat"><strong>10:00 – 02:30</strong><span>her gün</span></div>
+  </section>
+
+  <section>
+    <h2>Misafirlerimiz ne diyor?</h2>
+    <p class="yorum">Buraya Google'daki gerçek yorumlarınızdan izninizle seçilecek 2-3 alıntı gelecek.</p>
+  </section>
+
+  <section>
+    <h2>Nasıl gelinir?</h2>
+    <div class="konum">
+      <p>İpsiz Recep Cd. No:94, Karasu / Sakarya<br><span style="color:var(--gri)">Merkezde, sahile birkaç dakika.</span></p>
+      <a class="yol" href="https://www.google.com/maps/search/?api=1&query=K%C4%B1y%C4%B1+Restaurant+%C4%B0psiz+Recep+Cd+94+Karasu" target="_blank" rel="noopener">Yol tarifi al</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <strong>Kıyı Restaurant</strong><br>İpsiz Recep Cd. No:94, Karasu / Sakarya<br>
+  <a href="tel:+905366890673">0536 689 06 73</a>
+  <div class="imza">Bu sayfa, Eray Öztürk'ün sizin için hazırladığı örnek bir tasarımdır. Bilgiler herkese açık kaynaklardan derlendi; yayına almadan önce birlikte kontrol edilir.</div>
+</footer>
+
+<nav class="cubuk" aria-label="Hızlı iletişim">
+  <a class="btn ara" href="tel:+905366890673">Ara</a>
+  <a class="btn wa" href="https://wa.me/905366890673?text=Merhaba%2C%20rezervasyon%20yapmak%20istiyorum." target="_blank" rel="noopener">WhatsApp</a>
+</nav>
+</body>
+</html>

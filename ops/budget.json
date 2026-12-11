@@ -16,10 +16,31 @@
   "max_alt_ajan_calisma_basina": 3,
   "bu_hafta": {
     "hafta_baslangici": "2026-12-10T12:59+03:00",
-    "calisma_sayisi": 0,
-    "tahmini_kullanilan_yuzde": 0
+    "calisma_sayisi": 1,
+    "tahmini_kullanilan_yuzde": 6
   },
   "durum": "aktif",
   "yarim_kalan_is": null,
-  "son_calisma": null
+  "son_calisma": "2026-12-11T13:35+03:00",
+  "son_calisma_birim": 4,
+  "kayitli_isletmeler": [
+    {
+      "ad": "Kıyı Restaurant",
+      "yer": "Karasu",
+      "tarih": "2026-12-11",
+      "durum": "demo + teklif hazır"
+    },
+    {
+      "ad": "Liman Restoran",
+      "yer": "Karasu",
+      "tarih": "2026-12-11",
+      "durum": "aday"
+    },
+    {
+      "ad": "Mavi Sofra",
+      "yer": "Karasu",
+      "tarih": "2026-12-11",
+      "durum": "aday"
+    }
+  ]
 }
