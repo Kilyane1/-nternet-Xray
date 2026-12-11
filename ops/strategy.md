@@ -24,3 +24,17 @@ TEKNOFEST 2026 birinciliği). Ajanlar satışın zahmetli kısmını otomatikle�
 
 ## Eray'ın yaptığı kısım
 Teklifi göndermek, görüşmek, ödemeyi IBAN'a almak, siteyi yayına almak.
+
+## İkinci kanal: R10.net freelance ilanları
+- `python3 ops/scripts/r10_scan.py` herkese açık iş ilanı bölümlerini tarar (is-verenler,
+  web-tabanli-uygulamalar, android-ios-uygulama-gelistirme, ui-ux-tasarim, proje-gelistirme),
+  Eray'ın becerilerine göre puanlar, görülenleri `ops/r10_seen.json`'da tutar.
+- Ajan en iyi 3 gerçek iş ilanını (satış konusu değil, işveren ilanı) seçer, her biri için
+  ilanı okuyup Türkçe teklif yanıtı yazar (rfp-responder, copywriting): kısa tanıtım,
+  benzer iş örneği (mrdproje.com, Zafrak demoları), süre ve fiyat önerisi.
+- Yanıtı Eray kendi R10 hesabından gönderir. Ajan forumda hesap açmaz, mesaj atmaz.
+- Elenenler: bahis, SMM/takipçi, hesap satışı, ödev, sahte/yanıltıcı işler.
+
+## Marka adı önerisi
+**Tıklatech** (tiklatech.com / .com.tr DNS'te kayıtlı görünmüyor — satın almadan önce kontrol et).
+"Tek tıkla ara, tek tıkla WhatsApp" vaadiyle birebir uyumlu. Yedekler: Kıyıtech, Kodkaya.

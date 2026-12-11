@@ -40,3 +40,31 @@
 
 ## ECC — tümü
 github.com/affaan-m/everything-claude-code @ 4adeee6 (skills/ klasörünün tamamı)
+
+## ponytail — github.com/DietrichGebert/ponytail @ 14f133a
+- ponytail
+- ponytail-audit
+- ponytail-debt
+- ponytail-gain
+- ponytail-help
+- ponytail-review
+
+## alirezarezvani/claude-skills @ 40b19f3 (seçilmiş)
+- business-name-fit
+- local-seo-manager
+- cold-email
+- copywriting
+- pricing-strategy
+- social-content
+- social-media-manager
+- page-cro
+- solo-founder
+- monetize
+- marketing-ideas
+- content-humanizer
+- launch-strategy
+- rfp-responder
+- schema-markup
+- free-tool-strategy
+- competitor-alternatives
+- copy-editing

@@ -1,5 +1,8 @@
 # Otonom Gelir Ajansı — Çalışma Kuralları
 
+> Dil: Eray ile sohbet **İngilizce**; müşteriye giden her şey (demo, teklif, R10 yanıtı,
+> Instagram metni) ve proje dosyaları **Türkçe**.
+
 Bu repo, Claude ajanlarının her gün sınırlı bir bütçe içinde çalışıp **meşru yollarla**
 gelir getirebilecek dijital ürünler/içerikler üretmesi için kuruldu.
 
