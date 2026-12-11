@@ -68,3 +68,7 @@ github.com/affaan-m/everything-claude-code @ 4adeee6 (skills/ klasörünün tama
 - free-tool-strategy
 - competitor-alternatives
 - copy-editing
+
+## Tasarım (eklendi)
+- ui-ux-pro-max — github.com/nextlevelbuilder/ui-ux-pro-max-skill @ 95b29e8 (MIT)
+- impeccable — github.com/pbakaus/impeccable @ bc91dce (Apache-2.0)
