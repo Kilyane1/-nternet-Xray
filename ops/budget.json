@@ -1,6 +1,25 @@
 {
-  "kaynak": "Asıl kopya Google Drive: Para Kazanma/ajan-durum.json",
-  "haftalik_birim_limiti": 30,
-  "saatlik_birim_limiti": 6,
-  "durma_esigi_yuzde": 90
+  "aciklama": "Gerçek Claude plan limitlerine göre bütçe. Ajanlar bu yüzdeleri kendileri göremez; Eray uygulamadaki 'Kullanım' ekranından bakıp bu alanları güncelleyebilir. Durum burada (repo) tutulur, çünkü Drive bağlantısı dosya içeriğini güncelleyemiyor.",
+  "durma_esigi_yuzde": 90,
+  "haftalik": {
+    "sifirlanma": "Çarşamba 12:59 (Europe/Istanbul)",
+    "son_bilinen_yuzde": 25,
+    "son_bilinen_zaman": "2026-12-11T13:09+03:00",
+    "ajanlara_ayrilan_ust_sinir_yuzde": 60,
+    "not": "Eray'ın kendi kullanımı için pay bırakılır: ajanlar haftalığı en fazla %60'a kadar götürür, kesin durma %90."
+  },
+  "oturum_5_saat": {
+    "sifirlanma": "5 saatlik pencere; 2026-12-11 için 17:29",
+    "son_bilinen_yuzde": 15
+  },
+  "calisma_basina_tahmini_haftalik_yuzde": 6,
+  "max_alt_ajan_calisma_basina": 3,
+  "bu_hafta": {
+    "hafta_baslangici": "2026-12-10T12:59+03:00",
+    "calisma_sayisi": 0,
+    "tahmini_kullanilan_yuzde": 0
+  },
+  "durum": "aktif",
+  "yarim_kalan_is": null,
+  "son_calisma": null
 }
