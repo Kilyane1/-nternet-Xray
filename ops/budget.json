@@ -1,6 +1,6 @@
 {
-  "max_sessions_per_day": 1,
-  "max_agents_per_run": 3,
-  "max_agents_per_day": 3,
-  "notes": "Limitleri buradan değiştir. Ajanlar bu dosyayı her çalışmanın başında okur."
+  "kaynak": "Asıl kopya Google Drive: Para Kazanma/ajan-durum.json",
+  "haftalik_birim_limiti": 30,
+  "saatlik_birim_limiti": 6,
+  "durma_esigi_yuzde": 90
 }

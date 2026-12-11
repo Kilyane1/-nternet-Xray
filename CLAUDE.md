@@ -12,9 +12,11 @@ Her günlük çalışmada:
    beklenen getiriyi ve kullanıcının yapması gereken adımları yaz.
 5. Commit + push (`claude/agent-autonomous-earnings-z538fw` dalına).
 
-## Bütçe kuralları
-- `ops/budget.json` içindeki `max_agents_per_day` ve `max_sessions_per_day` aşılmaz.
-- Alt ajan (subagent) sayısı bir çalışmada `max_agents_per_run`'ı geçemez.
+## Bütçe kuralları (%90 kuralı)
+- Asıl durum dosyası Drive'da: "Para Kazanma/ajan-durum.json" (yerel kopya: `ops/budget.json`).
+- Haftalık ya da saatlik birim kullanımı limitin %90'ına ulaşınca: yarım kalan işi Drive'a
+  kaydet, `durum`u `"limit-bekleniyor"` yap, dur. Hafta (pazartesi) / saat sıfırlanınca devam.
+- Claude kullanım limiti hatası (rate limit) gelirse de aynı şekilde: kaydet ve dur.
 - Şüphedeysen daha az çalış: bütçe tasarrufu varsayılandır.
 
 ## Kesin sınırlar (asla yapılmaz)
@@ -22,9 +24,9 @@ Her günlük çalışmada:
 - Kullanıcı adına hesap açmak, şifre/anahtar istemek veya saklamak.
 - Spam, sahte yorum, sahte etkileşim, başkasının markasını/eserini taklit etmek.
 - Yatırım/al-sat kararını otomatik uygulamak.
-- Dışarıya (sosyal medya, mağaza, e-posta) yayın: sadece **taslak hazırla**,
-  yayınlamayı kullanıcı yapar. Bunun için `ops/ledger` içinde "Senin yapman gerekenler"
-  listesi tutulur.
+- Instagram/sosyal medyaya paylaşım: bu ortamda Instagram bağlantısı yok. Bir paylaşım
+  bağlantısı (connector) eklenirse yalnızca **Eray'ın kendi hesabında**, kendi portfolyo
+  içeriği paylaşılır. İşletmelere toplu/otomatik mesaj atılmaz (spam); teklifleri Eray gönderir.
 
 ## Kullanılacak skill'ler
 `.claude/skills/` altında: superpowers (brainstorming, writing-plans, executing-plans,
@@ -33,3 +35,6 @@ theme-factory, design-system, frontend-design-direction), pazarlama/içerik
 (market-research, seo, article-writing, content-engine, marketing-campaign, brand-voice),
 ürün (product-lens, orch-build-mvp), maliyet (cost-tracking, token-budget-advisor).
 Kaynaklar: `.claude/skills/SOURCES.md`.
+
+## Strateji
+`ops/strategy.md` — yerel işletmelere demo-önce web sitesi satışı.

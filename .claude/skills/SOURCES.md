@@ -37,3 +37,6 @@
 - `verification-loop` — github.com/affaan-m/everything-claude-code @ 4adeee6
 - `search-first` — github.com/affaan-m/everything-claude-code @ 4adeee6
 - `safety-guard` — github.com/affaan-m/everything-claude-code @ 4adeee6
+
+## ECC — tümü
+github.com/affaan-m/everything-claude-code @ 4adeee6 (skills/ klasörünün tamamı)
