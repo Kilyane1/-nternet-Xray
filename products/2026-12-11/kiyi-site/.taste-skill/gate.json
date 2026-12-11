@@ -1,0 +1,405 @@
+{
+ "start": "2026-12-11T13:42:30.210Z",
+ "round": 3,
+ "idle": 0,
+ "errors": 0,
+ "status": "open",
+ "history": [
+  {
+   "at": "2026-12-11T13:48:58.000Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 18,
+   "round": 1,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-11T13:51:17.214Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 3,
+   "round": 2,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-11T13:52:58.548Z",
+   "mode": "manual",
+   "status": "open",
+   "fails": 1,
+   "round": 3,
+   "reused": false,
+   "stopHookActive": false
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": "index.html",
+  "dir": "/home/user/-nternet-Xray/products/kiyi-site",
+  "kind": "place",
+  "start": "2026-12-11T13:42:30.210Z",
+  "by": "start.mjs",
+  "url": null
+ },
+ "manual": true,
+ "roundKey": "244ab13c89e371db:09f088b5",
+ "roundFree": false,
+ "idleFree": false,
+ "blockKey": null,
+ "fp": "244ab13c89e371db",
+ "page": "index.html",
+ "found": {
+  "fails": [
+   {
+    "check": "street-number",
+    "where": "script[type=\"application/ld+json\"] \"İpsiz Recep Cd. No:94\"",
+    "msg": "a streetAddress with a house number in the JSON-LD: \"İpsiz Recep Cd. No:94\"; a real door, which the brief does not give",
+    "fix": "print the street and the district only (\"Weserstraße, Berlin-Neukölln\"): no house number, unless the brief gives the address",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "street-number"
+    ],
+    "wheres": [
+     "script[type=\"application/ld+json\"] \"İpsiz Recep Cd. No:94\""
+    ]
+   },
+   {
+    "check": "phone-number",
+    "where": "div.visit.span-6 > div.visit__cols > div.visit__col.stack-4 > p \"0536 689 06 73\"",
+    "msg": "a phone number with its area code: \"0536 689 06 73\"; a visitor can dial it and reach a stranger (and 1 more like it: div.grid > div.span-3.footer__col:nth-of-type(2) > ul > li:nth-of-type(2))",
+    "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "phone-number"
+    ],
+    "wheres": [
+     "div.visit.span-6 > div.visit__cols > div.visit__col.stack-4 > p \"0536 689 06 73\""
+    ]
+   },
+   {
+    "check": "phone-number",
+    "where": "div.visit__cols > div.visit__col.stack-4 > p > a.link \"tel:+905366890673\"",
+    "msg": "a tel: link calls a number in a real dialable format: \"tel:+905366890673\"; a visitor can dial it and reach a stranger (and 5 more like it: div.wrap > div.section-head > p > a.link, div.span-3.footer__col:nth-of-type(2) > ul > li:nth-of-type(2) > a, div.span-2.footer__col > ul > li > a, ...)",
+    "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "phone-number"
+    ],
+    "wheres": [
+     "div.visit__cols > div.visit__col.stack-4 > p > a.link \"tel:+905366890673\""
+    ]
+   },
+   {
+    "check": "row-lines",
+    "where": "section#ates > div.wrap > div.grid.trio",
+    "msg": "a row of 3 items: its items are 486/384/212px tall, not one height (2px either way) (SR-7)",
+    "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "row-lines"
+    ],
+    "wheres": [
+     "section#ates > div.wrap > div.grid.trio"
+    ]
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#menu / section#ates",
+    "msg": "598px between these sections, +188% against the median 208px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-gaps"
+    ],
+    "wheres": [
+     "section#menu / section#ates"
+    ]
+   }
+  ],
+  "warns": [
+   {
+    "check": "scroll-reveal",
+    "where": "section#rezervasyon > div.wrap > div.grid.grid--top > figure.develop.span-6",
+    "msg": "starts an animation (1.6 s) the moment it is scrolled into view (an IntersectionObserver) on img (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-headings",
+    "where": "h2#rez-h \"Rezervasyon formu\"",
+    "msg": "\"Rezervasyon formu\" names no product, part, place or section (the one brand line a page may have)",
+    "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-buttons",
+    "where": "header.nav.nav--split > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"Masa ayırtın\"",
+    "msg": "\"Masa ayırtın\" does not start with a verb (book, buy, try, start, get, see...) (and 1 more like it: \"WhatsApp'ta mesajı açın\")",
+    "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-credit",
+    "where": "(the page text)",
+    "msg": "1 library source (wikimedia): the page credits wikimedia; confirm each shows the client's own product, place or people",
+    "fix": "confirm the library photograph shows the client's own product, place or people; otherwise replace it",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(1) > a.nav__link \"Tezgâh\"",
+    "msg": "\"Tezgâh\" opens a section headed \"Tezgâhtaki balıklar\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(2) > a.nav__link \"Ocak\"",
+    "msg": "\"Ocak\" opens a section headed \"Kömür ızgarası ve tava\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(3) > a.nav__link \"Bize gelin\"",
+    "msg": "\"Bize gelin\" opens a section headed \"İpsiz Recep Caddesi, Karasu\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "label-centre",
+    "where": "header.nav.nav--split > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"Masa ayırtın\"",
+    "msg": "its label sits 18px off-centre (25px of room at the left, 43px at the right) (and 1 more like it: \"WhatsApp'ta mesajı açın\")",
+    "fix": "centre the label in its button, or fill the empty side with an icon",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-current",
+    "where": "header.nav.nav--split",
+    "msg": "the nav stays on screen with 3 links to the page's sections, but never marks the one you are in (no link changes as the page scrolls)",
+    "fix": "mark the link of the section on screen (a colour, a weight or a line under it) as the visitor scrolls",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "empty-area",
+    "where": "footer#contact \"Akşam masanız hazır olsun\"",
+    "msg": "46% of the section is empty: 64px of empty rows between its content, 37% beside content that covers under half the container, in its 720px of rows (WARN over 35%, FAIL over 50%)",
+    "fix": "fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "skip-link",
+    "where": "header.nav.nav--split > div.wrap.nav__bar > a.skip-link:nth-of-type(1) \"İçeriğe geç\"",
+    "msg": "the first Tab stop is \"İçeriğe geç\", not a skip link: a keyboard user tabs through the whole nav on every visit",
+    "fix": "add the starter's skip link as the header's first child: <a class=\"skip-link\" href=\"#top\">Skip to content</a>",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "action-repeat",
+    "where": "header.nav.nav--split > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"masa ayırtın\"",
+    "msg": "\"masa ayırtın\" shows 2 times on the first screen at 1440px (nav, hero): the nav's button and the hero's; nothing else on the screen may repeat it",
+    "fix": "show the action once a screen besides the nav's button: the hero's, the close's or the phone bar's, never all at once",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "assumed",
+    "where": "div.wrap > div.grid.grid--top:nth-of-type(2) > div.span-4:nth-of-type(1) > ul.rows \"Hamsi mevsiminde İstavrit tava Mezgit ta\"",
+    "msg": "3 facts marked as assumed, for the report: \"Hamsi mevsiminde İstavrit tava Mezgit tava\", \"Levrek kömürde Çupra kömürde Uskumru mevsiminde\", \"Roka ve soğan limonla Közlenmiş salata zeytinyağlı Meze taba\"",
+    "fix": "list each assumed fact in the report for the client to confirm, or take it from the brief",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "main#top > section.hero.hero--place / section#visit",
+    "msg": "120px between these sections, -42% against the median 208px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "proximity",
+    "where": "section#visit > div.wrap > div.grid.grid--top > figure.pl-photo.pl-photo--end \"İpsiz Recep Caddesi No:94 Karasu, Sakary\"",
+    "msg": "stacked at this width, the visual starts 23px under the text and buttons above it (\"İpsiz Recep Caddesi No:94 Kara\"): it reads glued to them",
+    "fix": "give the stacked split the section's own gap between text and visual (40px or more on a phone)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-set",
+    "where": "div.grid.trio > a.t1.span-5 > figure > img \"photo-f59689276-960.webp\"",
+    "msg": "8 photographs in more than one look: saturation from 0.08 to 0.42; the odd one out is photo-f59689276-960.webp",
+    "fix": "grade the photographs to one look (light, colour, warmth), or replace the odd one out",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "label-centre",
+    "where": "nav.actionbar > a.btn.btn--primary \"Masa ayırtın\"",
+    "msg": "its label sits 18px off-centre (29px of room at the left, 48px at the right) (and 1 more like it: \"WhatsApp'ta mesajı açın\")",
+    "fix": "centre the label in its button, or fill the empty side with an icon",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   }
+  ],
+  "crashed": [],
+  "seconds": {
+   "consistency": 89,
+   "layout": 3
+  }
+ },
+ "open": [
+  {
+   "check": "section-gaps",
+   "where": "section#menu / section#ates",
+   "msg": "598px between these sections, +188% against the median 208px",
+   "fix": "use one gap between sections (all within 25% of each other)",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-gaps"
+   ],
+   "wheres": [
+    "section#menu / section#ates"
+   ]
+  }
+ ],
+ "waived": [
+  {
+   "check": "street-number",
+   "where": "script[type=\"application/ld+json\"] \"İpsiz Recep Cd. No:94\"",
+   "msg": "a streetAddress with a house number in the JSON-LD: \"İpsiz Recep Cd. No:94\"; a real door, which the brief does not give",
+   "fix": "print the street and the district only (\"Weserstraße, Berlin-Neukölln\"): no house number, unless the brief gives the address",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "street-number"
+   ],
+   "wheres": [
+    "script[type=\"application/ld+json\"] \"İpsiz Recep Cd. No:94\""
+   ],
+   "reason": "Real client: the address is the restaurant's own public Google Maps address, given in the brief."
+  },
+  {
+   "check": "phone-number",
+   "where": "div.visit.span-6 > div.visit__cols > div.visit__col.stack-4 > p \"0536 689 06 73\"",
+   "msg": "a phone number with its area code: \"0536 689 06 73\"; a visitor can dial it and reach a stranger (and 1 more like it: div.grid > div.span-3.footer__col:nth-of-type(2) > ul > li:nth-of-type(2))",
+   "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "phone-number"
+   ],
+   "wheres": [
+    "div.visit.span-6 > div.visit__cols > div.visit__col.stack-4 > p \"0536 689 06 73\""
+   ],
+   "reason": "Real client: the restaurant's own public phone number from its Google profile, given in the brief; calling is the main job of the page."
+  },
+  {
+   "check": "phone-number",
+   "where": "div.visit__cols > div.visit__col.stack-4 > p > a.link \"tel:+905366890673\"",
+   "msg": "a tel: link calls a number in a real dialable format: \"tel:+905366890673\"; a visitor can dial it and reach a stranger (and 5 more like it: div.wrap > div.section-head > p > a.link, div.span-3.footer__col:nth-of-type(2) > ul > li:nth-of-type(2) > a, div.span-2.footer__col > ul > li > a, ...)",
+   "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "phone-number"
+   ],
+   "wheres": [
+    "div.visit__cols > div.visit__col.stack-4 > p > a.link \"tel:+905366890673\""
+   ],
+   "reason": "Real client: the restaurant's own public phone number, given in the brief; tel links are the page's main action on a phone."
+  },
+  {
+   "check": "row-lines",
+   "where": "section#ates > div.wrap > div.grid.trio",
+   "msg": "a row of 3 items: its items are 486/384/212px tall, not one height (2px either way) (SR-7)",
+   "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "row-lines"
+   ],
+   "wheres": [
+    "section#ates > div.wrap > div.grid.trio"
+   ],
+   "reason": "The dealt trio composition (sections.md, Designed variety) is three sizes on one top line by design: 4:5, 1:1, 4:3."
+  }
+ ],
+ "warnCount": 17,
+ "at": "2026-12-11T13:52:58.549Z",
+ "openTold": true
+}

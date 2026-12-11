@@ -34,7 +34,7 @@ Her günlük çalışmada:
 | Adım | Skill'ler (script) |
 |---|---|
 | Yerel aday bulma | local-seo-manager (nap_checker.py) |
-| Demo site | ui-ux-pro-max (search.py --design-system), impeccable (critique/audit/polish), frontend-design, copywriting (headline_scorer.py), local-seo-manager (schema_generator.py), make-interfaces-feel-better, accessibility |
+| Demo site | **taste-skill** (ana akış: photos.mjs search/fetch, start.mjs deal/css, moments.mjs, copy-lint.mjs, gate.mjs), hallmark (sloplint, ilkeler), frontend-design, impeccable (critique), emil-design-eng, local-seo-manager (schema_generator.py), accessibility |
 | İşletme teklifi | cold-email (email_sequence_analyzer.py), content-humanizer (humanizer_scorer.py) |
 | R10 teklifi | rfp-responder (rfp_parser.py, winrate_predictor.py), content-humanizer |
 | Instagram | social-content, canvas-design, content-humanizer |

@@ -1,0 +1,6 @@
+[
+ {"check":"street-number","target":"Yalı Mah. 135 Nolu Sk. Sanayi Sitesi No:","reason":"Real client: the workshop's own public address from its Google profile, given in the brief."},
+ {"check":"postcode","target":"135 Nolu Sk","reason":"Not a postcode: 135 Nolu Sokak is the street's name in Karasu Sanayi Sitesi (Turkish numbered streets)."},
+ {"check":"phone-number","target":"0532 731 96 85","reason":"Real client: the workshop's own public phone number, given in the brief; calling the mechanic is the page's main job."},
+ {"check":"phone-number","target":"tel:+905327319685","reason":"Real client: the workshop's own public phone number, given in the brief; tel links are the main action on a phone."}
+]

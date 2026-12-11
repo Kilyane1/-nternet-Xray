@@ -1,0 +1,427 @@
+{
+ "start": "2026-12-11T13:55:43.216Z",
+ "round": 3,
+ "idle": 0,
+ "errors": 0,
+ "status": "open",
+ "history": [
+  {
+   "at": "2026-12-11T13:58:31.263Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 9,
+   "round": 1,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-11T14:00:19.498Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 3,
+   "round": 2,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-11T14:01:57.609Z",
+   "mode": "manual",
+   "status": "open",
+   "fails": 1,
+   "round": 3,
+   "reused": false,
+   "stopHookActive": false
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": "index.html",
+  "dir": "/home/user/-nternet-Xray/products/adali-site",
+  "kind": "place",
+  "start": "2026-12-11T13:55:43.216Z",
+  "by": "start.mjs",
+  "url": null,
+  "category": "oto tamir ve emisyon ölçümü",
+  "primary": "Servis isteyin"
+ },
+ "manual": true,
+ "roundKey": "fbd2c7e5e0d31bfa:4ed8f779",
+ "roundFree": false,
+ "idleFree": false,
+ "blockKey": null,
+ "fp": "fbd2c7e5e0d31bfa",
+ "page": "index.html",
+ "found": {
+  "fails": [
+   {
+    "check": "street-number",
+    "where": "script[type=\"application/ld+json\"] \"Yalı Mah. 135 Nolu Sk. Sanayi Sitesi No:\"",
+    "msg": "a streetAddress with a house number in the JSON-LD: \"Yalı Mah. 135 Nolu Sk. Sanayi Sitesi No:\"; a real door, which the brief does not give",
+    "fix": "print the street and the district only (\"Weserstraße, Berlin-Neukölln\"): no house number, unless the brief gives the address",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "street-number"
+    ],
+    "wheres": [
+     "script[type=\"application/ld+json\"] \"Yalı Mah. 135 Nolu Sk. Sanayi Sitesi No:\""
+    ]
+   },
+   {
+    "check": "postcode",
+    "where": "div.visit.span-6 > div.visit__cols > div.visit__col.stack-4 > address.visit__address \"135 Nolu Sk\"",
+    "msg": "an Icelandic postcode with its town: \"135 Nolu Sk\"; with the street it points at one building, which the brief does not give (and 1 more like it: div.closing__links > div.grid > div.span-6.stack-4:nth-of-type(1) > address.footer__address)",
+    "fix": "drop the postcode: the street and the district say where it is (copy.md, Address)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "postcode"
+    ],
+    "wheres": [
+     "div.visit.span-6 > div.visit__cols > div.visit__col.stack-4 > address.visit__address \"135 Nolu Sk\""
+    ]
+   },
+   {
+    "check": "phone-number",
+    "where": "div.visit.span-6 > div.visit__cols > div.visit__col.stack-4 > p \"0532 731 96 85\"",
+    "msg": "a phone number with its area code: \"0532 731 96 85\"; a visitor can dial it and reach a stranger",
+    "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "phone-number"
+    ],
+    "wheres": [
+     "div.visit.span-6 > div.visit__cols > div.visit__col.stack-4 > p \"0532 731 96 85\""
+    ]
+   },
+   {
+    "check": "phone-number",
+    "where": "div.visit__cols > div.visit__col.stack-4 > p > a.link \"tel:+905327319685\"",
+    "msg": "a tel: link calls a number in a real dialable format: \"tel:+905327319685\"; a visitor can dial it and reach a stranger (and 3 more like it: div.wrap > div.section-head > p > a.link, nav.actionbar > a.btn.btn--secondary, script[type=\"application/ld+json\"] in the JSON-LD)",
+    "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "phone-number"
+    ],
+    "wheres": [
+     "div.visit__cols > div.visit__col.stack-4 > p > a.link \"tel:+905327319685\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "section#servis \"Servis ve emisyon ölçümü formu Mesaj Wha\"",
+    "msg": "the section's content does not fit it: its lowest content ends 842px below its top, past 828px (the section less 72px of bottom padding) (SR-2)",
+    "fix": "fit the content above the section's bottom padding (--padb), or make it two screens (.g2) in two groups",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "section#servis \"Servis ve emisyon ölçümü formu Mesaj Wha\""
+    ]
+   }
+  ],
+  "warns": [
+   {
+    "check": "scroll-reveal",
+    "where": "section#servis > div.wrap > div.grid.grid--top > figure.develop.span-6",
+    "msg": "starts an animation (1.6 s) the moment it is scrolled into view (an IntersectionObserver) on img (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-buttons",
+    "where": "header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"Servis isteyin\"",
+    "msg": "\"Servis isteyin\" does not start with a verb (book, buy, try, start, get, see...) (and 1 more like it: \"WhatsApp'ta mesajı açın\")",
+    "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#servis / footer#contact",
+    "msg": "178px between these sections, -52% against the median 370px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-set",
+    "where": "div.grid.grid--top > div.pair2.span-6 > a:nth-of-type(1) > img \"photo-f198038562-960.webp\"",
+    "msg": "5 photographs in more than one look: warm and cool photographs mixed (b* -7 to +6); the odd one out is photo-f198038562-960.webp",
+    "fix": "grade the photographs to one look (light, colour, warmth), or replace the odd one out",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-credit",
+    "where": "(the page text)",
+    "msg": "1 library source (wikimedia): the page credits wikimedia; confirm each shows the client's own product, place or people",
+    "fix": "confirm the library photograph shows the client's own product, place or people; otherwise replace it",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "header.nav > div.wrap.nav__bar > a.nav__logo \"Adalı Kardeşler\"",
+    "msg": "\"Adalı Kardeşler\" opens a section headed \"Karasu Sanayi Sitesi'nde oto tamir\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(2) > a.nav__link \"Atölye\"",
+    "msg": "\"Atölye\" opens a section headed \"Oto tamir atölyesi\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(3) > a.nav__link \"Konum\"",
+    "msg": "\"Konum\" opens a section headed \"135 Nolu Sokak, Karasu Sanayi Sitesi\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "orphan",
+    "where": "div.visit__cols > div.visit__col:nth-of-type(2) > dl.hours > dd:nth-of-type(1) \"08:30 – 18:30\"",
+    "msg": "its last line holds only \"18:30\"",
+    "fix": "rebalance the text (text-wrap: pretty, or a shorter line) so the last line holds more than one short word",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-current",
+    "where": "header.nav",
+    "msg": "the nav stays on screen with 3 links to the page's sections, but never marks the one you are in (no link changes as the page scrolls)",
+    "fix": "mark the link of the section on screen (a colour, a weight or a line under it) as the visitor scrolls",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "skip-link",
+    "where": "header.nav > div.wrap.nav__bar > a.skip-link:nth-of-type(1) \"İçeriğe geç\"",
+    "msg": "the first Tab stop is \"İçeriğe geç\", not a skip link: a keyboard user tabs through the whole nav on every visit",
+    "fix": "add the starter's skip link as the header's first child: <a class=\"skip-link\" href=\"#top\">Skip to content</a>",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "action-repeat",
+    "where": "header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"servis isteyin\"",
+    "msg": "\"servis isteyin\" shows 2 times on the first screen at 1440px (nav, hero): the nav's button and the hero's; nothing else on the screen may repeat it",
+    "fix": "show the action once a screen besides the nav's button: the hero's, the close's or the phone bar's, never all at once",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "assumed",
+    "where": "div.visit.span-6 > div.visit__cols > div.visit__col:nth-of-type(2) > dl.hours \"Pazartesi – Cumartesi 08:30 – 18:30 Paza\"",
+    "msg": "2 facts marked as assumed, for the report: \"Pazartesi – Cumartesi 08:30 – 18:30 Pazar Kapalı\", \"Pazartesi – Cumartesi 08:30 – 18:30 Pazar Kapalı\"",
+    "fix": "list each assumed fact in the report for the client to confirm, or take it from the brief",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-air",
+    "where": "section#isler \"Emisyon ölçümü ve oto tamir hizmetleri F\"",
+    "msg": "the content fills 54.2% of the section's height (488 of 900px): 55% or more (40% WARN) (SR-3)",
+    "fix": "fill the section to 55%: more content, a picture or a background layer, or merge it into the section above as its last block",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "no-visual",
+    "where": "section#isler \"Emisyon ölçümü ve oto tamir hizmetleri\"",
+    "msg": "pictures, effects and mocks cover 24% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "main#top > section.hero.hero--place / section#visit",
+    "msg": "120px between these sections, -42% against the median 208px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#atolye / section#servis",
+    "msg": "312px between these sections, +50% against the median 208px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "proximity",
+    "where": "section#visit > div.wrap > div.grid.grid--top > figure.pl-photo.pl-photo--end \"Yalı Mah. 135 Nolu Sk. Sanayi Sitesi No:\"",
+    "msg": "stacked at this width, the visual starts 23px under the text and buttons above it (\"Yalı Mah. 135 Nolu Sk. Sanayi \"): it reads glued to them",
+    "fix": "give the stacked split the section's own gap between text and visual (40px or more on a phone)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-set",
+    "where": "div.wrap > div.wall > a:nth-of-type(3) > img \"photo-f25772526-500.webp\"",
+    "msg": "8 photographs in more than one look: saturation from 0.10 to 0.50; warm and cool photographs mixed (b* -7 to +27); the odd one out is photo-f25772526-500.webp",
+    "fix": "grade the photographs to one look (light, colour, warmth), or replace the odd one out",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   }
+  ],
+  "crashed": [],
+  "seconds": {
+   "consistency": 88,
+   "layout": 3
+  }
+ },
+ "open": [
+  {
+   "check": "section-height",
+   "where": "section#servis \"Servis ve emisyon ölçümü formu Mesaj Wha\"",
+   "msg": "the section's content does not fit it: its lowest content ends 842px below its top, past 828px (the section less 72px of bottom padding) (SR-2)",
+   "fix": "fit the content above the section's bottom padding (--padb), or make it two screens (.g2) in two groups",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "section#servis \"Servis ve emisyon ölçümü formu Mesaj Wha\""
+   ]
+  }
+ ],
+ "waived": [
+  {
+   "check": "street-number",
+   "where": "script[type=\"application/ld+json\"] \"Yalı Mah. 135 Nolu Sk. Sanayi Sitesi No:\"",
+   "msg": "a streetAddress with a house number in the JSON-LD: \"Yalı Mah. 135 Nolu Sk. Sanayi Sitesi No:\"; a real door, which the brief does not give",
+   "fix": "print the street and the district only (\"Weserstraße, Berlin-Neukölln\"): no house number, unless the brief gives the address",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "street-number"
+   ],
+   "wheres": [
+    "script[type=\"application/ld+json\"] \"Yalı Mah. 135 Nolu Sk. Sanayi Sitesi No:\""
+   ],
+   "reason": "Real client: the workshop's own public address from its Google profile, given in the brief."
+  },
+  {
+   "check": "postcode",
+   "where": "div.visit.span-6 > div.visit__cols > div.visit__col.stack-4 > address.visit__address \"135 Nolu Sk\"",
+   "msg": "an Icelandic postcode with its town: \"135 Nolu Sk\"; with the street it points at one building, which the brief does not give (and 1 more like it: div.closing__links > div.grid > div.span-6.stack-4:nth-of-type(1) > address.footer__address)",
+   "fix": "drop the postcode: the street and the district say where it is (copy.md, Address)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "postcode"
+   ],
+   "wheres": [
+    "div.visit.span-6 > div.visit__cols > div.visit__col.stack-4 > address.visit__address \"135 Nolu Sk\""
+   ],
+   "reason": "Not a postcode: 135 Nolu Sokak is the street's name in Karasu Sanayi Sitesi (Turkish numbered streets)."
+  },
+  {
+   "check": "phone-number",
+   "where": "div.visit.span-6 > div.visit__cols > div.visit__col.stack-4 > p \"0532 731 96 85\"",
+   "msg": "a phone number with its area code: \"0532 731 96 85\"; a visitor can dial it and reach a stranger",
+   "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "phone-number"
+   ],
+   "wheres": [
+    "div.visit.span-6 > div.visit__cols > div.visit__col.stack-4 > p \"0532 731 96 85\""
+   ],
+   "reason": "Real client: the workshop's own public phone number, given in the brief; calling the mechanic is the page's main job."
+  },
+  {
+   "check": "phone-number",
+   "where": "div.visit__cols > div.visit__col.stack-4 > p > a.link \"tel:+905327319685\"",
+   "msg": "a tel: link calls a number in a real dialable format: \"tel:+905327319685\"; a visitor can dial it and reach a stranger (and 3 more like it: div.wrap > div.section-head > p > a.link, nav.actionbar > a.btn.btn--secondary, script[type=\"application/ld+json\"] in the JSON-LD)",
+   "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "phone-number"
+   ],
+   "wheres": [
+    "div.visit__cols > div.visit__col.stack-4 > p > a.link \"tel:+905327319685\""
+   ],
+   "reason": "Real client: the workshop's own public phone number, given in the brief; tel links are the main action on a phone."
+  }
+ ],
+ "warnCount": 19,
+ "at": "2026-12-11T14:01:57.609Z",
+ "openTold": true
+}

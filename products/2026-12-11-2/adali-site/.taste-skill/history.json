@@ -1,0 +1,20 @@
+{
+  "palettes": [
+    "clay-pine"
+  ],
+  "types": [
+    "instrument-sans"
+  ],
+  "dealt": [
+    "instrument-sans",
+    "zilla",
+    "nunito"
+  ],
+  "moments": [
+    {
+      "id": "picture-develops",
+      "at": "2026-12-11T13:55:43.299Z",
+      "seed": "14bfd292"
+    }
+  ]
+}

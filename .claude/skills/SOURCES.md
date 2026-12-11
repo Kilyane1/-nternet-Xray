@@ -72,3 +72,8 @@ github.com/affaan-m/everything-claude-code @ 4adeee6 (skills/ klasörünün tama
 ## Tasarım (eklendi)
 - ui-ux-pro-max — github.com/nextlevelbuilder/ui-ux-pro-max-skill @ 95b29e8 (MIT)
 - impeccable — github.com/pbakaus/impeccable @ bc91dce (Apache-2.0)
+
+## Tasarım skill'leri (2. tur, 2026-12-11)
+- taste-skill — https://github.com/Leonxlnx/taste-skill (MIT)
+- hallmark — https://github.com/Nutlope/hallmark (MIT)
+- Emil Kowalski skills (emil-design-eng, apple-design, animate, choreograph, learn-taste, review-animations vb.) — https://github.com/emilkowalski/skills (MIT)

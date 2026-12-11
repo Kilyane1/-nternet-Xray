@@ -1,0 +1,6 @@
+[
+ {"check":"street-number","target":"İpsiz Recep Cd. No:94","reason":"Real client: the address is the restaurant's own public Google Maps address, given in the brief."},
+ {"check":"phone-number","target":"0536 689 06 73","reason":"Real client: the restaurant's own public phone number from its Google profile, given in the brief; calling is the main job of the page."},
+ {"check":"phone-number","target":"tel:+905366890673","reason":"Real client: the restaurant's own public phone number, given in the brief; tel links are the page's main action on a phone."},
+ {"check":"row-lines","target":"section#ates > div.wrap > div.grid.trio","reason":"The dealt trio composition (sections.md, Designed variety) is three sizes on one top line by design: 4:5, 1:1, 4:3."}
+]
