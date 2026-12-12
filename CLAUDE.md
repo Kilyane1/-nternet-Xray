@@ -38,9 +38,15 @@ Her günlük çalışmada:
 | İşletme teklifi | cold-email (email_sequence_analyzer.py), content-humanizer (humanizer_scorer.py) |
 | R10 teklifi | rfp-responder (rfp_parser.py, winrate_predictor.py), content-humanizer |
 | Instagram | social-content, canvas-design, content-humanizer |
+| Figma (bağlıysa) | figma-code-workflows (demo HTML'ini düzenlenebilir Figma katmanlarına aktar), figma-use-slides (müşteriye sunum), figma-use (her use_figma öncesi zorunlu) |
 | Kalite kapısı | verification-before-completion, agent-self-evaluation |
 
 Skill'ler Skill aracıyla gerçekten çağrılır; script puanları rapora yazılır. Kaynaklar: `.claude/skills/SOURCES.md`.
 
 ## Strateji
 `ops/strategy.md` — yerel işletmelere demo-önce web sitesi satışı.
+
+## Eray'ın tercihleri
+- `/prompt-optimizer` çağrıldığında optimize edilmiş prompt'u gösterme: analizi içeride yap, prompt'u
+  doğrudan uygula (işi yap), sonunda yalnızca yapılanların kısa özetini ver. Bu kural skill'in
+  "advisory only" kuralının önüne geçer.
