@@ -45,36 +45,39 @@
 <link rel="modulepreload" href="assets/moments/moments.js">
 <link rel="modulepreload" href="assets/moments/lib.js">
 <link rel="modulepreload" href="assets/moments/picture-develops/moment.js">
+<link rel="modulepreload" href="assets/moments/photo-chapters/moment.js">
 <style>
   /* the offer's pair: two 4:3 photographs on the right span-6, the groups on span-3 at the left */
   .pair2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gutter); }
-  .pair2 a, .wall a { display: block; overflow: hidden; }
+  .pair2 a { display: block; overflow: hidden; }
   .pair2 img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; transition: transform 400ms var(--ease); }
-  /* the workshop as a wall: four photographs from line to line, gap 2px */
-  .wall { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2px; }
-  .wall img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; transition: transform 400ms var(--ease); }
-  .pair2 a:hover img, .wall a:hover img { transform: scale(1.03); }
-  @media (max-width: 639px) { .wall { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .pair2 a:hover img { transform: scale(1.03); }
   .book { background: var(--p-surface); padding: var(--s-7); }
   @media (max-width: 639px) { .book { padding: var(--s-5); } }
   .form select { width: 100%; }
   .two { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-4); }
-  .chips { display: flex; flex-wrap: wrap; gap: var(--s-2); border: 0; padding: 0; margin: 0 0 var(--s-5); }
+  .chips { display: flex; flex-wrap: wrap; gap: var(--s-2); border: 0; padding: 0; margin: 0 0 var(--s-4); }
   .chips legend { margin-bottom: var(--s-3); font-weight: 500; }
   .chips input { position: absolute; opacity: 0; pointer-events: none; }
   .chips label { display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--s-4); border: 1px solid var(--line); border-radius: 999px; cursor: pointer; transition: background-color 150ms var(--ease), color 150ms var(--ease); }
   .chips input:checked + label { background: var(--p-ink); color: var(--p-bg); border-color: var(--p-ink); }
   .chips input:focus-visible + label { outline: 2px solid var(--p-accent); outline-offset: 2px; }
   .imza { color: var(--muted); }
+  .form > .chips, .form > .two, .form > .btn-row, .form > p { grid-column: 1 / -1; }
+  .close__word { line-height: 1.05; }
+  /* a taller first photograph and a larger display scale */
+  .hero--place { --photo: min(680px, 60svh); }
+  :root[data-type="place"] { --t-h2: clamp(28px, 1.4vw + 20px, 40px); }
+  #servis .develop img { display: block; width: 100%; aspect-ratio: 5 / 4; object-fit: cover; }
 </style>
 </head>
 <body>
 <!-- type: place (car repair workshop)
      deal: hero place (Recipe 3), nav nav-cards (three words, no panels on a thin page), close close-word (type moment: name),
-           footer footer-visit (no wide name: the name moment), rhythm space, buttons solid, mark arc, offer pair, place wall,
+           footer footer-visit (no wide name: the name moment), rhythm space, buttons solid, mark arc, offer pair, place photo-chapters,
            palette clay-pine, type instrument-sans
      palette: the warm grey of a workshop's concrete floor and the dark green of a mechanic's overalls
-     moments: picture-develops on the service-request photograph: the engine bay comes up like a print as you reach the form -->
+     moments: photo-chapters (a car's day in the workshop), picture-develops on the service-request photograph: the engine bay comes up like a print as you reach the form -->
 <header class="nav">
   <div class="wrap nav__bar">
     <a class="skip-link" href="#top">İçeriğe geç</a>
@@ -96,25 +99,24 @@
   <section class="credits-list" id="credits" aria-labelledby="credits-h">
     <h1 id="credits-h">Photograph credits</h1>
     <ul>
-      <li><a href="https://commons.wikimedia.org/wiki/File:Mechanic_working_on_a_car_battery.jpg">Kwamitsey</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li>
       <li><a href="https://commons.wikimedia.org/wiki/File:Mechanic_repairing_car_engine_1.jpg">Bembety</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li>
-      <li><a href="https://commons.wikimedia.org/wiki/File:Car_engine_part_shows_details_of_throttle_body_and_surrounding_components_during_a_repair_in_a_garage.jpg">Shixart1985</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
       <li><a href="https://commons.wikimedia.org/wiki/File:2020_Chevrolet_Bolt_EV_front_disc_brake_1.jpg">4300streetcar</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li>
-      <li><a href="https://commons.wikimedia.org/wiki/File:Car_mechanic_worker_repairing_suspension_of_lifted_automobile_at_auto_repair_garage_shop.jpg">Shixart1985</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
       <li><a href="https://commons.wikimedia.org/wiki/File:Car_repair_in_an_auto_shop_with_tools_and_equipment_present_on_the_floor_and_a_partially_disassembled_vehicle_on_a_lift.jpg">Shixart1985</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
       <li><a href="https://commons.wikimedia.org/wiki/File:Oil_on_a_car_engine_closeup.jpg">Shixart1985</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
-      <li><a href="https://commons.wikimedia.org/wiki/File:SAE_Combo_Wrenches_Displayed_on_Tool_Bench.JPG">Kevin Kiefuik</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li>
       <li><a href="https://commons.wikimedia.org/wiki/File:Car_repair_shop.jpg">Martin Vorel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Car_lift_in_an_auto_repair_shop_with_vehicles_and_tools_present.jpg">Shixart1985</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Mechanic_works_in_garage_with_car_on_lift.jpg">Shixart1985</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Car_engine_repair_process_taking_place_in_a_garage_during_daylight_with_visible_battery_and_components.jpg">Shixart1985</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
     </ul>
   </section>
 </main>
 
-<footer class="footer closing footer--visit" id="contact" aria-labelledby="close-h">
+<footer class="footer closing footer--visit ground-brand" id="contact" aria-labelledby="close-h">
   <div class="wrap">
     <div class="closing__cta close--word">
       <div class="section-head--split">
         <div><h2 id="close-h">Ustaya önce telefonda anlatın</h2><p class="t-lead">Sorunu dinler, ne gerektiğini söyler.</p></div>
-        <a class="btn btn--primary" href="#servis">Servis isteyin</a>
+        <a class="link" href="#servis">Formu açın</a>
       </div>
       <p class="close__word" aria-hidden="true">Adalı</p>
     </div>

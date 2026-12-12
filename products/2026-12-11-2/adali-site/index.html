@@ -45,16 +45,13 @@
 <link rel="modulepreload" href="assets/moments/moments.js">
 <link rel="modulepreload" href="assets/moments/lib.js">
 <link rel="modulepreload" href="assets/moments/picture-develops/moment.js">
+<link rel="modulepreload" href="assets/moments/photo-chapters/moment.js">
 <style>
   /* the offer's pair: two 4:3 photographs on the right span-6, the groups on span-3 at the left */
   .pair2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gutter); }
-  .pair2 a, .wall a { display: block; overflow: hidden; }
+  .pair2 a { display: block; overflow: hidden; }
   .pair2 img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; transition: transform 400ms var(--ease); }
-  /* the workshop as a wall: four photographs from line to line, gap 2px */
-  .wall { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2px; }
-  .wall img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; transition: transform 400ms var(--ease); }
-  .pair2 a:hover img, .wall a:hover img { transform: scale(1.03); }
-  @media (max-width: 639px) { .wall { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .pair2 a:hover img { transform: scale(1.03); }
   .book { background: var(--p-surface); padding: var(--s-7); }
   @media (max-width: 639px) { .book { padding: var(--s-5); } }
   .form select { width: 100%; }
@@ -68,16 +65,19 @@
   .imza { color: var(--muted); }
   .form > .chips, .form > .two, .form > .btn-row, .form > p { grid-column: 1 / -1; }
   .close__word { line-height: 1.05; }
+  /* a taller first photograph and a larger display scale */
+  .hero--place { --photo: min(680px, 60svh); }
+  :root[data-type="place"] { --t-h2: clamp(28px, 1.4vw + 20px, 40px); }
   #servis .develop img { display: block; width: 100%; aspect-ratio: 5 / 4; object-fit: cover; }
 </style>
 </head>
 <body>
 <!-- type: place (car repair workshop)
      deal: hero place (Recipe 3), nav nav-cards (three words, no panels on a thin page), close close-word (type moment: name),
-           footer footer-visit (no wide name: the name moment), rhythm space, buttons solid, mark arc, offer pair, place wall,
+           footer footer-visit (no wide name: the name moment), rhythm space, buttons solid, mark arc, offer pair, place photo-chapters,
            palette clay-pine, type instrument-sans
      palette: the warm grey of a workshop's concrete floor and the dark green of a mechanic's overalls
-     moments: picture-develops on the service-request photograph: the engine bay comes up like a print as you reach the form -->
+     moments: photo-chapters (a car's day in the workshop), picture-develops on the service-request photograph: the engine bay comes up like a print as you reach the form -->
 <header class="nav">
   <div class="wrap nav__bar">
     <a class="skip-link" href="#top">İçeriğe geç</a>
@@ -161,18 +161,26 @@
     </div>
   </section>
 
-  <section class="section" id="atolye" aria-labelledby="atolye-h">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="atolye-h">Oto tamir atölyesi</h2>
-        <p>Aracınız liftte, sorun önünüzde gösterilir.</p>
-      </div>
-      <div class="wall">
-        <a href="#servis"><img src="assets/img/photo-f194512646-500.webp" alt="Liftteki aracın altında süspansiyon üzerinde çalışan usta" loading="lazy" data-source="stand-in" data-subject="süspansiyon"></a>
-        <a href="#servis"><img src="assets/img/photo-f186975290-500.webp" alt="Motor bölmesinde gaz kelebeği gövdesinin yakın çekimi" loading="lazy" data-source="stand-in" data-subject="gaz kelebeği"></a>
-        <a href="#servis"><img src="assets/img/photo-f25772526-500.webp" alt="Ahşap tezgâhta yelpaze gibi dizilmiş kombine anahtarlar" loading="lazy" data-source="stand-in" data-subject="anahtar takımı"></a>
-        <a href="#servis"><img src="assets/img/photo-f147728933-500.webp" alt="Motor bölmesinde akü kablolarını bağlayan eller" loading="lazy" data-source="stand-in" data-subject="akü"></a>
-      </div>
+  <section class="section" id="atolye" data-moment="photo-chapters" aria-labelledby="atolye-h">
+    <div class="wrap mo-ph">
+      <div class="mo-ph__head"><h2 id="atolye-h">Oto tamir atölyesinde bir araç</h2><p>Kapıdan girdiği andan anahtarı geri aldığınız ana kadar üç adım.</p></div>
+      <ol class="mo-ph__list">
+        <li class="mo-ph__ch">
+          <figure class="mo-ph__pic"><img src="assets/img/photo-f186889537-960.webp" alt="Atölyede lifte kaldırılmış araç ve çevresinde aletler" width="960" height="1440" loading="lazy" data-source="stand-in" data-subject="lift"></figure>
+          <h3>Araç lifte çıkar</h3>
+          <p>Önce alttan bakılır. Sorun varsa size orada, aracın altında gösterilir.</p>
+        </li>
+        <li class="mo-ph__ch">
+          <figure class="mo-ph__pic"><img src="assets/img/photo-f201752795-960.webp" alt="Liftteki aracın altında çalışan usta" width="960" height="1438" loading="lazy" data-source="stand-in" data-subject="usta"></figure>
+          <h3>Usta işe başlar</h3>
+          <p>Neyin değişeceği işe girmeden söylenir. Onayınız olmadan parça değişmez.</p>
+        </li>
+        <li class="mo-ph__ch">
+          <figure class="mo-ph__pic"><img src="assets/img/photo-f195963536-960.webp" alt="Kaputu açık araçta motor ve akü üzerinde çalışma" width="960" height="1438" loading="lazy" data-source="stand-in" data-subject="motor"></figure>
+          <h3>Motor ve emisyon</h3>
+          <p>Bakım bitince egzoz emisyon ölçümü de aynı yerde yapılır.</p>
+        </li>
+      </ol>
     </div>
   </section>
 
@@ -211,12 +219,12 @@
   </section>
 </main>
 
-<footer class="footer closing footer--visit" id="contact" aria-labelledby="close-h">
+<footer class="footer closing footer--visit ground-brand" id="contact" aria-labelledby="close-h">
   <div class="wrap">
     <div class="closing__cta close--word">
       <div class="section-head--split">
         <div><h2 id="close-h">Ustaya önce telefonda anlatın</h2><p class="t-lead">Sorunu dinler, ne gerektiğini söyler.</p></div>
-        <a class="btn btn--primary" href="#servis">Servis isteyin</a>
+        <a class="link" href="#servis">Formu açın</a>
       </div>
       <p class="close__word" aria-hidden="true">Adalı</p>
     </div>

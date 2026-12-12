@@ -106,21 +106,6 @@
    "source": "Wikimedia Commons"
   },
   {
-   "file": "photo-f195963536.webp",
-   "files": [
-    "photo-f195963536-500.webp",
-    "photo-f195963536-960.webp",
-    "photo-f195963536.webp"
-   ],
-   "id": "f195963536",
-   "alt": "Car engine repair process taking place in a garage during daylight with visible battery and components",
-   "by": "Shixart1985",
-   "licence": "CC BY 2.0",
-   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Car_engine_repair_process_taking_place_in_a_garage_during_daylight_with_visible_battery_and_components.jpg",
-   "source": "Wikimedia Commons"
-  },
-  {
    "file": "photo-f186975290.webp",
    "files": [
     "photo-f186975290-500.webp",
@@ -151,21 +136,6 @@
    "source": "Wikimedia Commons"
   },
   {
-   "file": "photo-f201752795.webp",
-   "files": [
-    "photo-f201752795-500.webp",
-    "photo-f201752795-960.webp",
-    "photo-f201752795.webp"
-   ],
-   "id": "f201752795",
-   "alt": "Mechanic works in garage with car on lift",
-   "by": "Shixart1985",
-   "licence": "CC BY 2.0",
-   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Mechanic_works_in_garage_with_car_on_lift.jpg",
-   "source": "Wikimedia Commons"
-  },
-  {
    "file": "photo-f194512646.webp",
    "files": [
     "photo-f194512646-500.webp",
@@ -178,21 +148,6 @@
    "licence": "CC BY 2.0",
    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
    "page": "https://commons.wikimedia.org/wiki/File:Car_mechanic_worker_repairing_suspension_of_lifted_automobile_at_auto_repair_garage_shop.jpg",
-   "source": "Wikimedia Commons"
-  },
-  {
-   "file": "photo-f186889537.webp",
-   "files": [
-    "photo-f186889537-500.webp",
-    "photo-f186889537-960.webp",
-    "photo-f186889537.webp"
-   ],
-   "id": "f186889537",
-   "alt": "Car lift in an auto repair shop with vehicles and tools present",
-   "by": "Shixart1985",
-   "licence": "CC BY 2.0",
-   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Car_lift_in_an_auto_repair_shop_with_vehicles_and_tools_present.jpg",
    "source": "Wikimedia Commons"
   },
   {
@@ -284,6 +239,51 @@
    "licence": "CC BY-SA 4.0",
    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Car_repair_shop.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f186889537.webp",
+   "files": [
+    "photo-f186889537-500.webp",
+    "photo-f186889537-960.webp",
+    "photo-f186889537.webp"
+   ],
+   "id": "f186889537",
+   "alt": "Car lift in an auto repair shop with vehicles and tools present",
+   "by": "Shixart1985",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Car_lift_in_an_auto_repair_shop_with_vehicles_and_tools_present.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f201752795.webp",
+   "files": [
+    "photo-f201752795-500.webp",
+    "photo-f201752795-960.webp",
+    "photo-f201752795.webp"
+   ],
+   "id": "f201752795",
+   "alt": "Mechanic works in garage with car on lift",
+   "by": "Shixart1985",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mechanic_works_in_garage_with_car_on_lift.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f195963536.webp",
+   "files": [
+    "photo-f195963536-500.webp",
+    "photo-f195963536-960.webp",
+    "photo-f195963536.webp"
+   ],
+   "id": "f195963536",
+   "alt": "Car engine repair process taking place in a garage during daylight with visible battery and components",
+   "by": "Shixart1985",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Car_engine_repair_process_taking_place_in_a_garage_during_daylight_with_visible_battery_and_components.jpg",
    "source": "Wikimedia Commons"
   }
  ]

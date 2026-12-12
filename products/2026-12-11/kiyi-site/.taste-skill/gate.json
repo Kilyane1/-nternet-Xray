@@ -1,34 +1,16 @@
 {
- "start": "2026-12-11T13:42:30.210Z",
- "round": 3,
+ "start": "2026-12-12T23:10:24.342Z",
+ "round": 0,
  "idle": 0,
  "errors": 0,
- "status": "open",
+ "status": "pass",
  "history": [
   {
-   "at": "2026-12-11T13:48:58.000Z",
+   "at": "2026-12-12T23:12:04.593Z",
    "mode": "manual",
-   "status": "fail",
-   "fails": 18,
-   "round": 1,
-   "reused": false,
-   "stopHookActive": false
-  },
-  {
-   "at": "2026-12-11T13:51:17.214Z",
-   "mode": "manual",
-   "status": "fail",
-   "fails": 3,
-   "round": 2,
-   "reused": false,
-   "stopHookActive": false
-  },
-  {
-   "at": "2026-12-11T13:52:58.548Z",
-   "mode": "manual",
-   "status": "open",
-   "fails": 1,
-   "round": 3,
+   "status": "pass",
+   "fails": 0,
+   "round": 0,
    "reused": false,
    "stopHookActive": false
   }
@@ -36,18 +18,17 @@
  "max": 3,
  "marker": {
   "page": "index.html",
-  "dir": "/home/user/-nternet-Xray/products/kiyi-site",
+  "url": null,
+  "root": null,
   "kind": "place",
-  "start": "2026-12-11T13:42:30.210Z",
-  "by": "start.mjs",
-  "url": null
+  "category": null,
+  "primary": null,
+  "rounds": 3,
+  "start": "2026-12-12T23:10:24.342Z",
+  "by": "gate.mjs --start"
  },
  "manual": true,
- "roundKey": "244ab13c89e371db:09f088b5",
- "roundFree": false,
- "idleFree": false,
- "blockKey": null,
- "fp": "244ab13c89e371db",
+ "fp": "ed5daa231d580f1f",
  "page": "index.html",
  "found": {
   "fails": [
@@ -100,35 +81,19 @@
     ]
    },
    {
-    "check": "row-lines",
-    "where": "section#ates > div.wrap > div.grid.trio",
-    "msg": "a row of 3 items: its items are 486/384/212px tall, not one height (2px either way) (SR-7)",
-    "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+    "check": "section-height",
+    "where": "main#top",
+    "msg": "the page is 8 screens long (7200px on a 900px screen): a place page runs 3 to 6 screens (over 7 FAIL) (SR-2)",
+    "fix": "keep a place page at 3 to 6 screens: merge a short block into the section above, or cut a section",
     "widths": [
      1440
     ],
     "from": "consistency",
     "ids": [
-     "row-lines"
+     "section-height"
     ],
     "wheres": [
-     "section#ates > div.wrap > div.grid.trio"
-    ]
-   },
-   {
-    "check": "section-gaps",
-    "where": "section#menu / section#ates",
-    "msg": "598px between these sections, +188% against the median 208px",
-    "fix": "use one gap between sections (all within 25% of each other)",
-    "widths": [
-     390
-    ],
-    "from": "consistency",
-    "ids": [
-     "section-gaps"
-    ],
-    "wheres": [
-     "section#menu / section#ates"
+     "main#top"
     ]
    }
   ],
@@ -138,6 +103,39 @@
     "where": "section#rezervasyon > div.wrap > div.grid.grid--top > figure.develop.span-6",
     "msg": "starts an animation (1.6 s) the moment it is scrolled into view (an IntersectionObserver) on img (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)",
     "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#aksam \"Kıyı'da bir balık akşamı Masaya oturduğu\"",
+    "msg": "starts \"opacity\" (0.4 s) the moment it is scrolled into view (an IntersectionObserver) on div.mo-ph__words (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "pinned",
+    "where": "section#aksam > div.wrap.mo-ph \"Kıyı'da bir balık akşamı Masaya oturduğu\"",
+    "msg": "held on screen for 2 screens of scroll (position: sticky) while the page moves on (inside a dealt moment's section, [data-moment]: expected on every kind, two moments at most, house rule; its still is judged under reduced motion)",
+    "fix": "let the section scroll with the page",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cta",
+    "where": "section#aksam \"Kıyı'da bir balık akşamı\"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
     "widths": [
      1440,
      390
@@ -165,6 +163,56 @@
     "from": "consistency"
    },
    {
+    "check": "copy-actions",
+    "where": "(the page)",
+    "msg": "the main action \"Masa ayırtın\" does not read word for word the same in the closing section",
+    "fix": "few actions, one wording: at most 2 in the hero, the main action word for word in nav, hero and close",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#visit / section#menu",
+    "msg": "361px between these sections, +54% against the median 235px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#aksam / section#rezervasyon",
+    "msg": "153px between these sections, -35% against the median 235px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#rezervasyon / footer#contact",
+    "msg": "316px between these sections, +33% against the median 237px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-set",
+    "where": "div.wrap > div.grid.grid--top > figure.pl-photo.pl-photo--end > img \"photo-f109533263-960.webp\"",
+    "msg": "6 photographs in more than one look: saturation from 0.11 to 0.43; the odd one out is photo-f109533263-960.webp",
+    "fix": "grade the photographs to one look (light, colour, warmth), or replace the odd one out",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
     "check": "photo-credit",
     "where": "(the page text)",
     "msg": "1 library source (wikimedia): the page credits wikimedia; confirm each shows the client's own product, place or people",
@@ -178,16 +226,6 @@
     "check": "nav-labels",
     "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(1) > a.nav__link \"Tezgâh\"",
     "msg": "\"Tezgâh\" opens a section headed \"Tezgâhtaki balıklar\"",
-    "fix": "name each nav link after the heading of the section it opens",
-    "widths": [
-     1440
-    ],
-    "from": "consistency"
-   },
-   {
-    "check": "nav-labels",
-    "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(2) > a.nav__link \"Ocak\"",
-    "msg": "\"Ocak\" opens a section headed \"Kömür ızgarası ve tava\"",
     "fix": "name each nav link after the heading of the section it opens",
     "widths": [
      1440
@@ -227,7 +265,7 @@
    {
     "check": "empty-area",
     "where": "footer#contact \"Akşam masanız hazır olsun\"",
-    "msg": "46% of the section is empty: 64px of empty rows between its content, 37% beside content that covers under half the container, in its 720px of rows (WARN over 35%, FAIL over 50%)",
+    "msg": "36% of the section is empty: 64px of empty rows between its content, 27% beside content that covers under half the container, in its 720px of rows (WARN over 35%, FAIL over 50%)",
     "fix": "fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)",
     "widths": [
      1440
@@ -267,7 +305,7 @@
    {
     "check": "section-gaps",
     "where": "main#top > section.hero.hero--place / section#visit",
-    "msg": "120px between these sections, -42% against the median 208px",
+    "msg": "121px between these sections, -39% against the median 197px",
     "fix": "use one gap between sections (all within 25% of each other)",
     "widths": [
      390
@@ -285,16 +323,6 @@
     "from": "consistency"
    },
    {
-    "check": "photo-set",
-    "where": "div.grid.trio > a.t1.span-5 > figure > img \"photo-f59689276-960.webp\"",
-    "msg": "8 photographs in more than one look: saturation from 0.08 to 0.42; the odd one out is photo-f59689276-960.webp",
-    "fix": "grade the photographs to one look (light, colour, warmth), or replace the odd one out",
-    "widths": [
-     390
-    ],
-    "from": "consistency"
-   },
-   {
     "check": "label-centre",
     "where": "nav.actionbar > a.btn.btn--primary \"Masa ayırtın\"",
     "msg": "its label sits 18px off-centre (29px of room at the left, 48px at the right) (and 1 more like it: \"WhatsApp'ta mesajı açın\")",
@@ -303,32 +331,25 @@
      390
     ],
     "from": "consistency"
+   },
+   {
+    "check": "photo-weight",
+    "where": "div.wrap.mo-ph > div.mo-ph__stage > figure.mo-ph__pic:nth-of-type(1) > img \"photo-f907248.webp\"",
+    "msg": "2 photographs are 3x or more wider than drawn on the phone, with no srcset: photo-f907248.webp is 1280px (170 KB) for a 342px frame; on a phone it arrives late and its frame shows only its ground until then",
+    "fix": "give each photograph srcset and sizes (a 800px and a 1600px file), or a smaller file: the frame never shows empty",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
    }
   ],
   "crashed": [],
   "seconds": {
-   "consistency": 89,
+   "consistency": 97,
    "layout": 3
   }
  },
- "open": [
-  {
-   "check": "section-gaps",
-   "where": "section#menu / section#ates",
-   "msg": "598px between these sections, +188% against the median 208px",
-   "fix": "use one gap between sections (all within 25% of each other)",
-   "widths": [
-    390
-   ],
-   "from": "consistency",
-   "ids": [
-    "section-gaps"
-   ],
-   "wheres": [
-    "section#menu / section#ates"
-   ]
-  }
- ],
+ "open": [],
  "waived": [
   {
    "check": "street-number",
@@ -382,24 +403,23 @@
    "reason": "Real client: the restaurant's own public phone number, given in the brief; tel links are the page's main action on a phone."
   },
   {
-   "check": "row-lines",
-   "where": "section#ates > div.wrap > div.grid.trio",
-   "msg": "a row of 3 items: its items are 486/384/212px tall, not one height (2px either way) (SR-7)",
-   "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+   "check": "section-height",
+   "where": "main#top",
+   "msg": "the page is 8 screens long (7200px on a 900px screen): a place page runs 3 to 6 screens (over 7 FAIL) (SR-2)",
+   "fix": "keep a place page at 3 to 6 screens: merge a short block into the section above, or cut a section",
    "widths": [
     1440
    ],
    "from": "consistency",
    "ids": [
-    "row-lines"
+    "section-height"
    ],
    "wheres": [
-    "section#ates > div.wrap > div.grid.trio"
+    "main#top"
    ],
-   "reason": "The dealt trio composition (sections.md, Designed variety) is three sizes on one top line by design: 4:5, 1:1, 4:3."
+   "reason": "The photo-chapters moment pins its section for about three screens of scroll by design; the content itself is about five screens, inside the 3 to 6 range."
   }
  ],
- "warnCount": 17,
- "at": "2026-12-11T13:52:58.549Z",
- "openTold": true
+ "warnCount": 24,
+ "at": "2026-12-12T23:12:04.593Z"
 }

@@ -45,6 +45,7 @@
 <link rel="modulepreload" href="assets/moments/moments.js">
 <link rel="modulepreload" href="assets/moments/lib.js">
 <link rel="modulepreload" href="assets/moments/picture-develops/moment.js">
+<link rel="modulepreload" href="assets/moments/photo-chapters/moment.js">
 <style>
   /* the offer's strip: four 1:1 details from line to line under the groups (sections.md, Designed variety) */
   .strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gutter); margin-top: var(--s-7); }
@@ -64,6 +65,11 @@
   .form select { width: 100%; }
   .two { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-4); }
   .imza { color: var(--muted); }
+  /* a taller first photograph and a larger display scale: the plate carries the first screen */
+  .hero--place { --photo: min(680px, 60svh); }
+  :root[data-type="place"] { --t-h2: clamp(28px, 1.4vw + 20px, 40px); }
+  /* the brand band, once in the second half: the accent darkened until white passes 7:1 */
+  .closing.ground-brand { --p-accent: #1b5564; }
 </style>
 </head>
 <body>
@@ -71,14 +77,14 @@
      deal: hero place (Recipe 3), nav nav-split, close close-word (type moment: name), footer footer-columns,
            rhythm space, buttons arrow, mark petal, offer strip, place trio, palette putty-black-teal, type zilla
      palette: a warm stone ground like a quay's paving and the teal of the Black Sea off Karasu
-     moments: picture-develops on the booking photograph: the table comes up like a print as you reach the booking -->
+     moments: photo-chapters (an evening in three plates), picture-develops on the booking photograph: the table comes up like a print as you reach the booking -->
 <header class="nav nav--split">
   <div class="wrap nav__bar">
     <a class="skip-link" href="#top">İçeriğe geç</a>
     <a class="nav__logo" href="#top"><span class="mark" data-mark="petal" aria-hidden="true"></span>Kıyı</a>
     <nav class="nav__links" aria-label="Ana menü">
       <div class="nav__item"><a class="nav__link" href="#menu">Tezgâh</a></div>
-      <div class="nav__item"><a class="nav__link" href="#ates">Ocak</a></div>
+      <div class="nav__item"><a class="nav__link" href="#aksam">Akşam</a></div>
       <div class="nav__item"><a class="nav__link" href="#visit">Bize gelin</a></div>
     </nav>
     <div class="nav__actions">
@@ -124,7 +130,7 @@
     </div>
   </section>
 
-  <section class="section" id="menu" style="--hm: 2" aria-labelledby="menu-h">
+  <section class="section" id="menu" aria-labelledby="menu-h">
     <div class="wrap">
       <div class="section-head">
         <h2 id="menu-h">Tezgâhtaki balıklar</h2>
@@ -165,17 +171,26 @@
     </div>
   </section>
 
-  <section class="section" id="ates" aria-labelledby="ates-h">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="ates-h">Kömür ızgarası ve tava</h2>
-        <p>Izgara sipariş gelince yanar, tava kızgın yağda bir dakika. <a class="link" href="#rezervasyon">Masanızı ayırtın</a></p>
-      </div>
-      <div class="grid trio">
-        <a class="t1 span-5" href="#rezervasyon"><figure><img src="assets/img/photo-f59689276-960.webp" alt="Kömür ızgarasında pişen balık filetosu" loading="lazy" data-source="stand-in" data-subject="ızgara"></figure></a>
-        <a class="t2 span-4" href="#rezervasyon"><figure><img src="assets/img/photo-f64258723-960.webp" alt="Çiçek gibi dizilmiş hamsi tava, ortasında ezme" loading="lazy" data-source="stand-in" data-subject="hamsi tabağı"></figure></a>
-        <a class="t3 span-3" href="#rezervasyon"><figure><img src="assets/img/photo-f114214715-500.webp" alt="Oval tabakta haşlanmış patatesle balık" loading="lazy" data-source="stand-in" data-subject="balık tabağı"></figure></a>
-      </div>
+  <section class="section" id="aksam" data-moment="photo-chapters" aria-labelledby="aksam-h">
+    <div class="wrap mo-ph">
+      <div class="mo-ph__head"><h2 id="aksam-h">Kıyı'da bir balık akşamı</h2><p>Masaya oturduğunuz andan çaya kadar, üç tabakta bir akşam.</p></div>
+      <ol class="mo-ph__list">
+        <li class="mo-ph__ch">
+          <figure class="mo-ph__pic"><img src="assets/img/photo-f907248.webp" alt="Tabakta humus, haydari, acılı ezme ve zeytinyağlılar" width="1280" height="960" loading="lazy" data-source="stand-in" data-subject="meze tabağı"></figure>
+          <h3>Önce mezeler</h3>
+          <p>Ezme, haydari ve zeytinyağlılar, balık ızgaraya girerken masaya gelir.</p>
+        </li>
+        <li class="mo-ph__ch">
+          <figure class="mo-ph__pic"><img src="assets/img/photo-f44390380.webp" alt="Mısır ununa bulanmış, kızarmış hamsi tava" width="1280" height="960" loading="lazy" data-source="stand-in" data-subject="hamsi tava"></figure>
+          <h3>Sonra hamsi tava</h3>
+          <p>Karadeniz hamsisi mısır ununda, kızgın yağda bir dakika. Yanında soğan ve roka.</p>
+        </li>
+        <li class="mo-ph__ch">
+          <figure class="mo-ph__pic"><img src="assets/img/photo-f203565166-960.webp" alt="Tavada dizilmiş kızarmış hamsiler" width="960" height="1275" loading="lazy" data-source="stand-in" data-subject="hamsi tavası"></figure>
+          <h3>En son çay</h3>
+          <p>Masadan kalkmak için acele yok, gece 02:30'a kadar açığız.</p>
+        </li>
+      </ol>
     </div>
   </section>
 
@@ -211,12 +226,12 @@
   </section>
 </main>
 
-<footer class="footer closing" id="contact" aria-labelledby="close-h">
+<footer class="footer closing ground-brand" id="contact" aria-labelledby="close-h">
   <div class="wrap">
     <div class="closing__cta close--word">
       <div class="section-head--split">
         <div><h2 id="close-h">Akşam masanız hazır olsun</h2><p class="t-lead">Her gün 10:00 ile 02:30 arası açığız.</p></div>
-        <a class="btn btn--primary" href="#rezervasyon">Masa ayırtın<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+        <a class="link" href="#rezervasyon">Formu açın<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
       </div>
       <p class="close__word" aria-hidden="true">Kıyı</p>
     </div>
