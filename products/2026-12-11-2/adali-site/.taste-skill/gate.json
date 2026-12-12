@@ -1,24 +1,15 @@
 {
- "start": "2026-12-12T23:06:47.060Z",
+ "start": "2026-12-12T23:31:40.323Z",
  "round": 1,
  "idle": 0,
  "errors": 0,
- "status": "pass",
+ "status": "fail",
  "history": [
   {
-   "at": "2026-12-12T23:08:28.984Z",
+   "at": "2026-12-12T23:33:20.996Z",
    "mode": "manual",
    "status": "fail",
-   "fails": 5,
-   "round": 1,
-   "reused": false,
-   "stopHookActive": false
-  },
-  {
-   "at": "2026-12-12T23:10:21.074Z",
-   "mode": "manual",
-   "status": "pass",
-   "fails": 0,
+   "fails": 1,
    "round": 1,
    "reused": false,
    "stopHookActive": false
@@ -33,18 +24,35 @@
   "category": null,
   "primary": null,
   "rounds": 3,
-  "start": "2026-12-12T23:06:47.060Z",
+  "start": "2026-12-12T23:31:40.323Z",
   "by": "gate.mjs --start"
  },
  "manual": true,
- "roundKey": "bd75f4494fa0a0e5:4ed8f779",
+ "roundKey": "ceab59d5bc4ba351:d56242f8",
  "roundFree": false,
  "idleFree": false,
  "blockKey": null,
- "fp": "3d079504cef414eb",
+ "fp": "ceab59d5bc4ba351",
  "page": "index.html",
  "found": {
   "fails": [
+   {
+    "check": "nav",
+    "where": "header.nav > div.wrap.nav__bar > a.nav__logo.wm \"Adalı Kardeşler\"",
+    "msg": "nav link wraps to a second line",
+    "fix": "make the nav one bar from the content's left edge to its right edge, with every link and action inside it",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "nav"
+    ],
+    "wheres": [
+     "header.nav > div.wrap.nav__bar > a.nav__logo.wm \"Adalı Kardeşler\""
+    ]
+   },
    {
     "check": "street-number",
     "where": "script[type=\"application/ld+json\"] \"Yalı Mah. 135 Nolu Sk. Sanayi Sitesi No:\"",
@@ -204,7 +212,7 @@
    {
     "check": "section-gaps",
     "where": "section#isler / section#atolye",
-    "msg": "386px between these sections, +30% against the median 298px",
+    "msg": "387px between these sections, +29% against the median 299px",
     "fix": "use one gap between sections (all within 25% of each other)",
     "widths": [
      1440
@@ -214,7 +222,7 @@
    {
     "check": "section-gaps",
     "where": "section#atolye / section#servis",
-    "msg": "152px between these sections, -49% against the median 298px",
+    "msg": "153px between these sections, -49% against the median 299px",
     "fix": "use one gap between sections (all within 25% of each other)",
     "widths": [
      1440
@@ -243,7 +251,7 @@
    },
    {
     "check": "nav-labels",
-    "where": "header.nav > div.wrap.nav__bar > a.nav__logo \"Adalı Kardeşler\"",
+    "where": "header.nav > div.wrap.nav__bar > a.nav__logo.wm \"Adalı Kardeşler\"",
     "msg": "\"Adalı Kardeşler\" opens a section headed \"Karasu Sanayi Sitesi'nde oto tamir\"",
     "fix": "name each nav link after the heading of the section it opens",
     "widths": [
@@ -332,6 +340,16 @@
     "from": "consistency"
    },
    {
+    "check": "nav",
+    "where": "header.nav > div.wrap.nav__bar > button.nav__toggle",
+    "msg": "the nav is lopsided: its last item ends 13px inside the content's edge (366px), while its first starts on the other edge",
+    "fix": "start the nav's first item and end its last on the content's two edges",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
     "check": "no-visual",
     "where": "section#isler \"Emisyon ölçümü ve oto tamir hizmetleri\"",
     "msg": "pictures, effects and mocks cover 24% of this section; a feature section needs a visual (about 25% or more)",
@@ -352,16 +370,6 @@
     "from": "consistency"
    },
    {
-    "check": "proximity",
-    "where": "section#visit > div.wrap > div.grid.grid--top > figure.pl-photo.pl-photo--end \"Yalı Mah. 135 Nolu Sk. Sanayi Sitesi No:\"",
-    "msg": "stacked at this width, the visual starts 23px under the text and buttons above it (\"Yalı Mah. 135 Nolu Sk. Sanayi \"): it reads glued to them",
-    "fix": "give the stacked split the section's own gap between text and visual (40px or more on a phone)",
-    "widths": [
-     390
-    ],
-    "from": "consistency"
-   },
-   {
     "check": "photo-set",
     "where": "div.wrap.mo-ph > div.mo-ph__stage > figure.mo-ph__pic:nth-of-type(1) > img \"photo-f186889537-960.webp\"",
     "msg": "8 photographs in more than one look: warm and cool photographs mixed (b* -7 to +10); the odd one out is photo-f186889537-960.webp",
@@ -374,11 +382,29 @@
   ],
   "crashed": [],
   "seconds": {
-   "consistency": 98,
+   "consistency": 97,
    "layout": 3
   }
  },
- "open": [],
+ "open": [
+  {
+   "check": "nav",
+   "where": "header.nav > div.wrap.nav__bar > a.nav__logo.wm \"Adalı Kardeşler\"",
+   "msg": "nav link wraps to a second line",
+   "fix": "make the nav one bar from the content's left edge to its right edge, with every link and action inside it",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "nav"
+   ],
+   "wheres": [
+    "header.nav > div.wrap.nav__bar > a.nav__logo.wm \"Adalı Kardeşler\""
+   ]
+  }
+ ],
  "waived": [
   {
    "check": "street-number",
@@ -467,5 +493,5 @@
   }
  ],
  "warnCount": 24,
- "at": "2026-12-12T23:10:21.074Z"
+ "at": "2026-12-12T23:33:20.997Z"
 }

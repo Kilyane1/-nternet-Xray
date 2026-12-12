@@ -1,16 +1,25 @@
 {
- "start": "2026-12-12T23:10:24.342Z",
- "round": 0,
+ "start": "2026-12-12T23:29:58.789Z",
+ "round": 2,
  "idle": 0,
  "errors": 0,
- "status": "pass",
+ "status": "fail",
  "history": [
   {
-   "at": "2026-12-12T23:12:04.593Z",
+   "at": "2026-12-12T23:31:40.246Z",
    "mode": "manual",
-   "status": "pass",
-   "fails": 0,
-   "round": 0,
+   "status": "fail",
+   "fails": 5,
+   "round": 1,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-12T23:35:07.699Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 5,
+   "round": 2,
    "reused": false,
    "stopHookActive": false
   }
@@ -24,14 +33,52 @@
   "category": null,
   "primary": null,
   "rounds": 3,
-  "start": "2026-12-12T23:10:24.342Z",
+  "start": "2026-12-12T23:29:58.789Z",
   "by": "gate.mjs --start"
  },
  "manual": true,
- "fp": "ed5daa231d580f1f",
+ "roundKey": "aa823b85ecdf88c8:59aa72af",
+ "roundFree": false,
+ "idleFree": false,
+ "blockKey": null,
+ "fp": "aa823b85ecdf88c8",
  "page": "index.html",
  "found": {
   "fails": [
+   {
+    "check": "nav",
+    "where": "header.nav.nav--split > div.wrap.nav__bar > a.nav__logo.wm \"Kıyı Restaurant\"",
+    "msg": "nav link wraps to a second line",
+    "fix": "make the nav one bar from the content's left edge to its right edge, with every link and action inside it",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "nav"
+    ],
+    "wheres": [
+     "header.nav.nav--split > div.wrap.nav__bar > a.nav__logo.wm \"Kıyı Restaurant\""
+    ]
+   },
+   {
+    "check": "cut-text",
+    "where": "footer#contact > div.wrap > div.closing__cta.close--word > p.close__word \"Kıyı\"",
+    "msg": "cut 86px at the top by the overflow of footer#contact > div.wrap > div.closing__cta.close--word > p.close__word",
+    "fix": "give the text room: no overflow clipping a line, no line past its box",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "cut-text"
+    ],
+    "wheres": [
+     "footer#contact > div.wrap > div.closing__cta.close--word > p.close__word \"Kıyı\""
+    ]
+   },
    {
     "check": "street-number",
     "where": "script[type=\"application/ld+json\"] \"İpsiz Recep Cd. No:94\"",
@@ -94,6 +141,54 @@
     ],
     "wheres": [
      "main#top"
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "div.span-3.footer__col:nth-of-type(2) > ul > li:nth-of-type(2) > a \"0536 689 06 73\"",
+    "msg": "starts \"color\" (0.1 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "div.span-3.footer__col:nth-of-type(2) > ul > li:nth-of-type(2) > a \"0536 689 06 73\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "div.span-3.footer__col:nth-of-type(3) > ul > li:nth-of-type(2) > a \"Masa ayırtın\"",
+    "msg": "starts \"color\" (0.1 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "div.span-3.footer__col:nth-of-type(3) > ul > li:nth-of-type(2) > a \"Masa ayırtın\""
+    ]
+   },
+   {
+    "check": "hero-maxchars",
+    "where": "section.hero.hero--place section.hero.hero--place \"Karasu'da ızgara ve tava balık g\"",
+    "msg": "with a 48-character h1 (heroes.json maxChars): ends at y 866, past the fold (844): 1.03 screens tall",
+    "fix": "shorten the h1 or give the hero room for the longest headline",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "hero-maxchars"
+    ],
+    "wheres": [
+     "section.hero.hero--place section.hero.hero--place \"Karasu'da ızgara ve tava balık g\""
     ]
    }
   ],
@@ -175,7 +270,7 @@
    {
     "check": "section-gaps",
     "where": "section#visit / section#menu",
-    "msg": "361px between these sections, +54% against the median 235px",
+    "msg": "351px between these sections, +56% against the median 225px",
     "fix": "use one gap between sections (all within 25% of each other)",
     "widths": [
      1440
@@ -185,7 +280,7 @@
    {
     "check": "section-gaps",
     "where": "section#aksam / section#rezervasyon",
-    "msg": "153px between these sections, -35% against the median 235px",
+    "msg": "143px between these sections, -36% against the median 225px",
     "fix": "use one gap between sections (all within 25% of each other)",
     "widths": [
      1440
@@ -195,7 +290,7 @@
    {
     "check": "section-gaps",
     "where": "section#rezervasyon / footer#contact",
-    "msg": "316px between these sections, +33% against the median 237px of gaps at a change of ground",
+    "msg": "306px between these sections, +35% against the median 227px of gaps at a change of ground",
     "fix": "use one gap between sections (all within 25% of each other)",
     "widths": [
      1440
@@ -217,6 +312,16 @@
     "where": "(the page text)",
     "msg": "1 library source (wikimedia): the page credits wikimedia; confirm each shows the client's own product, place or people",
     "fix": "confirm the library photograph shows the client's own product, place or people; otherwise replace it",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "header.nav.nav--split > div.wrap.nav__bar > a.nav__logo.wm \"Kıyı Restaurant\"",
+    "msg": "\"Kıyı Restaurant\" opens a section headed \"Karasu'da ızgara ve tava balık\"",
+    "fix": "name each nav link after the heading of the section it opens",
     "widths": [
      1440
     ],
@@ -263,16 +368,6 @@
     "from": "consistency"
    },
    {
-    "check": "empty-area",
-    "where": "footer#contact \"Akşam masanız hazır olsun\"",
-    "msg": "36% of the section is empty: 64px of empty rows between its content, 27% beside content that covers under half the container, in its 720px of rows (WARN over 35%, FAIL over 50%)",
-    "fix": "fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)",
-    "widths": [
-     1440
-    ],
-    "from": "consistency"
-   },
-   {
     "check": "skip-link",
     "where": "header.nav.nav--split > div.wrap.nav__bar > a.skip-link:nth-of-type(1) \"İçeriğe geç\"",
     "msg": "the first Tab stop is \"İçeriğe geç\", not a skip link: a keyboard user tabs through the whole nav on every visit",
@@ -303,9 +398,19 @@
     "from": "consistency"
    },
    {
+    "check": "nav",
+    "where": "header.nav.nav--split > div.wrap.nav__bar > button.nav__toggle",
+    "msg": "the nav is lopsided: its last item ends 13px inside the content's edge (366px), while its first starts on the other edge",
+    "fix": "start the nav's first item and end its last on the content's two edges",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
     "check": "section-gaps",
     "where": "main#top > section.hero.hero--place / section#visit",
-    "msg": "121px between these sections, -39% against the median 197px",
+    "msg": "114px between these sections, -40% against the median 190px",
     "fix": "use one gap between sections (all within 25% of each other)",
     "widths": [
      390
@@ -313,10 +418,10 @@
     "from": "consistency"
    },
    {
-    "check": "proximity",
-    "where": "section#visit > div.wrap > div.grid.grid--top > figure.pl-photo.pl-photo--end \"İpsiz Recep Caddesi No:94 Karasu, Sakary\"",
-    "msg": "stacked at this width, the visual starts 23px under the text and buttons above it (\"İpsiz Recep Caddesi No:94 Kara\"): it reads glued to them",
-    "fix": "give the stacked split the section's own gap between text and visual (40px or more on a phone)",
+    "check": "hole",
+    "where": "section#visit \"İpsiz Recep Caddesi, Karasu\"",
+    "msg": "an empty hole 184x256px inside the section (30% of the screen's height), with content above and below it",
+    "fix": "close the empty space: move the content together, or give the space the visual it lacks",
     "widths": [
      390
     ],
@@ -325,7 +430,7 @@
    {
     "check": "label-centre",
     "where": "nav.actionbar > a.btn.btn--primary \"Masa ayırtın\"",
-    "msg": "its label sits 18px off-centre (29px of room at the left, 48px at the right) (and 1 more like it: \"WhatsApp'ta mesajı açın\")",
+    "msg": "its label sits 18px off-centre (30px of room at the left, 48px at the right) (and 1 more like it: \"WhatsApp'ta mesajı açın\")",
     "fix": "centre the label in its button, or fill the empty side with an icon",
     "widths": [
      390
@@ -345,11 +450,94 @@
   ],
   "crashed": [],
   "seconds": {
-   "consistency": 97,
+   "consistency": 98,
    "layout": 3
   }
  },
- "open": [],
+ "open": [
+  {
+   "check": "nav",
+   "where": "header.nav.nav--split > div.wrap.nav__bar > a.nav__logo.wm \"Kıyı Restaurant\"",
+   "msg": "nav link wraps to a second line",
+   "fix": "make the nav one bar from the content's left edge to its right edge, with every link and action inside it",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "nav"
+   ],
+   "wheres": [
+    "header.nav.nav--split > div.wrap.nav__bar > a.nav__logo.wm \"Kıyı Restaurant\""
+   ]
+  },
+  {
+   "check": "cut-text",
+   "where": "footer#contact > div.wrap > div.closing__cta.close--word > p.close__word \"Kıyı\"",
+   "msg": "cut 86px at the top by the overflow of footer#contact > div.wrap > div.closing__cta.close--word > p.close__word",
+   "fix": "give the text room: no overflow clipping a line, no line past its box",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "cut-text"
+   ],
+   "wheres": [
+    "footer#contact > div.wrap > div.closing__cta.close--word > p.close__word \"Kıyı\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "div.span-3.footer__col:nth-of-type(2) > ul > li:nth-of-type(2) > a \"0536 689 06 73\"",
+   "msg": "starts \"color\" (0.1 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "div.span-3.footer__col:nth-of-type(2) > ul > li:nth-of-type(2) > a \"0536 689 06 73\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "div.span-3.footer__col:nth-of-type(3) > ul > li:nth-of-type(2) > a \"Masa ayırtın\"",
+   "msg": "starts \"color\" (0.1 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "div.span-3.footer__col:nth-of-type(3) > ul > li:nth-of-type(2) > a \"Masa ayırtın\""
+   ]
+  },
+  {
+   "check": "hero-maxchars",
+   "where": "section.hero.hero--place section.hero.hero--place \"Karasu'da ızgara ve tava balık g\"",
+   "msg": "with a 48-character h1 (heroes.json maxChars): ends at y 866, past the fold (844): 1.03 screens tall",
+   "fix": "shorten the h1 or give the hero room for the longest headline",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "hero-maxchars"
+   ],
+   "wheres": [
+    "section.hero.hero--place section.hero.hero--place \"Karasu'da ızgara ve tava balık g\""
+   ]
+  }
+ ],
  "waived": [
   {
    "check": "street-number",
@@ -420,6 +608,6 @@
    "reason": "The photo-chapters moment pins its section for about three screens of scroll by design; the content itself is about five screens, inside the 3 to 6 range."
   }
  ],
- "warnCount": 24,
- "at": "2026-12-12T23:12:04.593Z"
+ "warnCount": 25,
+ "at": "2026-12-12T23:35:07.699Z"
 }
