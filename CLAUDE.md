@@ -34,10 +34,11 @@ Her günlük çalışmada:
 | Adım | Skill'ler (script) |
 |---|---|
 | Yerel aday bulma | local-seo-manager (nap_checker.py) |
-| Demo site | **taste-skill** (ana akış: photos.mjs search/fetch, start.mjs deal/css, moments.mjs, copy-lint.mjs, gate.mjs), hallmark (sloplint, ilkeler), frontend-design, impeccable (critique), emil-design-eng, local-seo-manager (schema_generator.py), accessibility |
-| İşletme teklifi | cold-email (email_sequence_analyzer.py), content-humanizer (humanizer_scorer.py) |
+| Demo site | **taste-skill** (ana akış: photos.mjs search/fetch, start.mjs deal/css, moments.mjs, copy-lint.mjs, gate.mjs), hallmark (sloplint, ilkeler), frontend-design, impeccable (critique), emil-design-eng, local-seo-manager (schema_generator.py), accessibility, ui-design-review:ui-review (bitmiş demoya kıdemli tasarımcı incelemesi) → ui-design-review:ui-polish |
+| Demo tanıtım videosu | motion-reel (demo sitenin kısa kaydırma videosu: Instagram Reels ve WhatsApp için) |
+| İşletme teklifi | cold-email (email_sequence_analyzer.py), small-business:outreach-composer, small-business:proposal-builder (tek sayfalık teklif), unslop + content-humanizer (humanizer_scorer.py). Gmail bağlıysa yalnızca **taslak** (create_draft) oluştur, asla gönderme |
 | R10 teklifi | rfp-responder (rfp_parser.py, winrate_predictor.py), content-humanizer |
-| Instagram | social-content, canvas-design, content-humanizer |
+| Instagram | social-media-skills: caption-writer, carousel-writer, instagram-growth, reels-script; canvas-design, content-humanizer. Instagram bağlantısı yetkilendirilene kadar paylaşım yok, taslak bırak |
 | Figma (bağlıysa) | figma-code-workflows (demo HTML'ini düzenlenebilir Figma katmanlarına aktar), figma-use-slides (müşteriye sunum), figma-use (her use_figma öncesi zorunlu) |
 | Kalite kapısı | verification-before-completion, agent-self-evaluation |
 
