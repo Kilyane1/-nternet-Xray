@@ -269,6 +269,81 @@
    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Hamsi_tava.jpg",
    "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f112095902.webp",
+   "files": [
+    "photo-f112095902-500.webp",
+    "photo-f112095902-960.webp",
+    "photo-f112095902.webp"
+   ],
+   "id": "f112095902",
+   "alt": "Rize Çay Bardağı İnşaatı",
+   "by": "Askorozlu",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Rize_%C3%87ay_Barda%C4%9F%C4%B1_%C4%B0n%C5%9Faat%C4%B1.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f37575237.webp",
+   "files": [
+    "photo-f37575237-500.webp",
+    "photo-f37575237-960.webp",
+    "photo-f37575237.webp"
+   ],
+   "id": "f37575237",
+   "alt": "Glass tea cup",
+   "by": "Zeynel Cebeci",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Glass_tea_cup.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f637695.webp",
+   "files": [
+    "photo-f637695-500.webp",
+    "photo-f637695-960.webp",
+    "photo-f637695.webp"
+   ],
+   "id": "f637695",
+   "alt": "Turkish tea",
+   "by": "No machine-readable author provided. Bertilvidet~commonswiki assumed (based on copyright claims).",
+   "licence": "CC BY 2.5",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:Turkish_tea.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f56333545.webp",
+   "files": [
+    "photo-f56333545-500.webp",
+    "photo-f56333545-960.webp",
+    "photo-f56333545.webp"
+   ],
+   "id": "f56333545",
+   "alt": "Turkish tea in fine glass",
+   "by": "Cemallamec",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Turkish_tea_in_fine_glass.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f10885265.webp",
+   "files": [
+    "photo-f10885265-500.webp",
+    "photo-f10885265-960.webp",
+    "photo-f10885265.webp"
+   ],
+   "id": "f10885265",
+   "alt": "Turkish tea with sugar and spoon",
+   "by": "Sandstein",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Turkish_tea_with_sugar_and_spoon.jpg",
+   "source": "Wikimedia Commons"
   }
  ]
 }

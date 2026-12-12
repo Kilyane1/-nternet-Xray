@@ -67,6 +67,8 @@
   .imza { color: var(--muted); }
   /* a taller first photograph and a larger display scale: the plate carries the first screen */
   .hero--place { --photo: min(680px, 60svh); }
+  @media (max-width: 639px) { .hero--place { --photo: min(480px, 54svh); } }
+  .close__word { line-height: 1.12; }
   :root[data-type="place"] { --t-h2: clamp(28px, 1.4vw + 20px, 40px); }
   /* the brand band, once in the second half: the accent darkened until white passes 7:1 */
   .closing.ground-brand { --p-accent: #1b5564; }
@@ -86,7 +88,7 @@
 <header class="nav nav--split">
   <div class="wrap nav__bar">
     <a class="skip-link" href="#top">İçeriğe geç</a>
-    <a class="nav__logo wm" href="index.html" aria-label="Kıyı Restaurant"><span class="wm__name">Kıyı</span><span class="wm__sub">Restaurant</span></a>
+    <a class="nav__logo wm" href="#top" aria-label="Kıyı Restaurant"><span class="wm__name">Kıyı</span><span class="wm__sub">Restaurant</span></a>
     <nav class="nav__links" aria-label="Ana menü">
       <div class="nav__item"><a class="nav__link" href="#menu">Tezgâh</a></div>
       <div class="nav__item"><a class="nav__link" href="#aksam">Akşam</a></div>
@@ -112,8 +114,8 @@
       <li><a href="https://commons.wikimedia.org/wiki/File:Sea,_Turkey.jpg">Ilyas ovlyakulov</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
       <li><a href="https://commons.wikimedia.org/wiki/File:Grilled_Fish_with_Wild_Greens.jpg">Christin568</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
       <li><a href="https://commons.wikimedia.org/wiki/File:Pan-fried_anchovies_(Hamsi_Tava)_in_Turkey.jpg">Wiki leylek</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li>
-      <li><a href="https://commons.wikimedia.org/wiki/File:Turkish_Meze_Plate.jpg">No machine-readable author provided. Gokhan assumed (based on copyright claims).</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a></li>
       <li><a href="https://commons.wikimedia.org/wiki/File:Hamsi_tava.jpg">E4024</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Turkish_tea.jpg">No machine-readable author provided. Bertilvidet~commonswiki assumed (based on copyright claims).</a>, <a href="https://creativecommons.org/licenses/by/2.5">CC BY 2.5</a></li>
     </ul>
   </section>
 </main>
@@ -130,7 +132,6 @@
     <div class="closing__links">
       <div class="grid">
         <div class="span-4 stack-4">
-          <a class="nav__logo wm" href="index.html" aria-label="Kıyı Restaurant"><span class="wm__name">Kıyı</span><span class="wm__sub">Restaurant</span></a>
           <p class="footer__lede">Karasu'da balık restoranı. Izgara, tava, meze.</p>
         </div>
         <div class="span-3 footer__col"><h3>Bize gelin</h3><ul><li><a href="https://www.google.com/maps/search/?api=1&amp;query=K%C4%B1y%C4%B1+Restaurant+%C4%B0psiz+Recep+Cd+94+Karasu">İpsiz Recep Cd., Karasu</a></li><li><a href="tel:+905366890673">0536 689 06 73</a></li></ul></div>

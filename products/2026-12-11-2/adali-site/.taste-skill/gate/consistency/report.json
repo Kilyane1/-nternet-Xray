@@ -1,7 +1,7 @@
 {
  "page": "/home/user/-nternet-Xray/products/2026-12-11-2/adali-site/index.html",
  "url": "http://127.0.0.1:5200/index.html",
- "at": "2026-12-12T23:31:40.564Z",
+ "at": "2026-12-12T23:53:48.278Z",
  "out": "/home/user/-nternet-Xray/products/2026-12-11-2/adali-site/.taste-skill/gate/consistency",
  "widths": [
   {
@@ -11,16 +11,6 @@
    "held": 1,
    "errors": [],
    "findings": [
-    {
-     "check": "nav",
-     "sev": "FAIL",
-     "sel": "header.nav > div.wrap.nav__bar > a.nav__logo.wm",
-     "text": "Adalı Kardeşler",
-     "stop": 0,
-     "msg": "nav link wraps to a second line",
-     "crop": "1440-01-nav.jpg",
-     "fix": "make the nav one bar from the content's left edge to its right edge, with every link and action inside it"
-    },
     {
      "check": "street-number",
      "sev": "FAIL",
@@ -36,7 +26,7 @@
      "text": "135 Nolu Sk",
      "stop": 1,
      "msg": "an Icelandic postcode with its town: \"135 Nolu Sk\"; with the street it points at one building, which the brief does not give (and 1 more like it: div.closing__links > div.grid > div.span-6.stack-4:nth-of-type(1) > address.footer__address)",
-     "crop": "1440-07-postcode.jpg",
+     "crop": "1440-06-postcode.jpg",
      "fix": "drop the postcode: the street and the district say where it is (copy.md, Address)"
     },
     {
@@ -46,7 +36,7 @@
      "text": "0532 731 96 85",
      "stop": 1,
      "msg": "a phone number with its area code: \"0532 731 96 85\"; a visitor can dial it and reach a stranger",
-     "crop": "1440-08-phone-number.jpg",
+     "crop": "1440-07-phone-number.jpg",
      "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number"
     },
     {
@@ -56,7 +46,7 @@
      "text": "tel:+905327319685",
      "stop": 1,
      "msg": "a tel: link calls a number in a real dialable format: \"tel:+905327319685\"; a visitor can dial it and reach a stranger (and 3 more like it: div.wrap > div.section-head > p > a.link, nav.actionbar > a.btn.btn--secondary, script[type=\"application/ld+json\"] in the JSON-LD)",
-     "crop": "1440-09-phone-number.jpg",
+     "crop": "1440-08-phone-number.jpg",
      "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number"
     },
     {
@@ -66,7 +56,7 @@
      "text": "",
      "msg": "starts an animation (1.6 s) the moment it is scrolled into view (an IntersectionObserver) on img (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)",
      "stop": 7,
-     "crop": "1440-17-scroll-reveal.jpg",
+     "crop": "1440-16-scroll-reveal.jpg",
      "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view"
     },
     {
@@ -76,7 +66,7 @@
      "text": "Oto tamir atölyesinde bir araç Kapıdan girdiği a",
      "msg": "starts \"opacity\" (0.4 s) the moment it is scrolled into view (an IntersectionObserver) on div.mo-ph__words (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)",
      "stop": 4,
-     "crop": "1440-15-scroll-reveal.jpg",
+     "crop": "1440-14-scroll-reveal.jpg",
      "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view"
     },
     {
@@ -86,7 +76,7 @@
      "text": "Oto tamir atölyesinde bir araç Kapıdan girdiği a",
      "stop": 10,
      "msg": "held on screen for 2 screens of scroll (position: sticky) while the page moves on (inside a dealt moment's section, [data-moment]: expected on every kind, two moments at most, house rule; its still is judged under reduced motion)",
-     "crop": "1440-20-pinned.jpg",
+     "crop": "1440-19-pinned.jpg",
      "fix": "let the section scroll with the page"
     },
     {
@@ -96,7 +86,7 @@
      "text": "Oto tamir atölyesinde bir araç",
      "msg": "a section over 1.5 screens long with no link or button in it",
      "stop": 4,
-     "crop": "1440-16-cta.jpg",
+     "crop": "1440-15-cta.jpg",
      "fix": "add the action: a button in the hero, one on every priced item, one in the closing section"
     },
     {
@@ -106,7 +96,7 @@
      "text": "Servis ve emisyon ölçümü formu",
      "msg": "\"Servis ve emisyon ölçümü formu\" names no product, part, place or section (the one brand line a page may have)",
      "stop": 7,
-     "crop": "1440-18-copy-headings.jpg",
+     "crop": "1440-17-copy-headings.jpg",
      "fix": "name the thing in every heading: the product, a part, the place or a section noun"
     },
     {
@@ -116,7 +106,7 @@
      "text": "Servis isteyin",
      "msg": "\"Servis isteyin\" does not start with a verb (book, buy, try, start, get, see...) (and 1 more like it: \"WhatsApp'ta mesajı açın\")",
      "stop": 0,
-     "crop": "1440-02-copy-buttons.jpg",
+     "crop": "1440-01-copy-buttons.jpg",
      "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")"
     },
     {
@@ -135,7 +125,7 @@
      "text": "",
      "stop": 3,
      "msg": "387px between these sections, +29% against the median 299px",
-     "crop": "1440-14-section-gaps.jpg",
+     "crop": "1440-13-section-gaps.jpg",
      "fix": "use one gap between sections (all within 25% of each other)"
     },
     {
@@ -145,7 +135,7 @@
      "text": "",
      "stop": 7,
      "msg": "153px between these sections, -49% against the median 299px",
-     "crop": "1440-19-section-gaps.jpg",
+     "crop": "1440-18-section-gaps.jpg",
      "fix": "use one gap between sections (all within 25% of each other)"
     },
     {
@@ -155,7 +145,7 @@
      "text": "photo-f113443523-1280.webp",
      "stop": 0,
      "msg": "8 photographs in more than one look: warm and cool photographs mixed (b* -7 to +7); the odd one out is photo-f113443523-1280.webp",
-     "crop": "1440-03-photo-set.jpg",
+     "crop": "1440-02-photo-set.jpg",
      "fix": "grade the photographs to one look (light, colour, warmth), or replace the odd one out"
     },
     {
@@ -174,7 +164,7 @@
      "text": "Adalı Kardeşler",
      "msg": "\"Adalı Kardeşler\" opens a section headed \"Karasu Sanayi Sitesi'nde oto tamir\"",
      "stop": 0,
-     "crop": "1440-04-nav-labels.jpg",
+     "crop": "1440-03-nav-labels.jpg",
      "fix": "name each nav link after the heading of the section it opens"
     },
     {
@@ -184,7 +174,7 @@
      "text": "Atölye",
      "msg": "\"Atölye\" opens a section headed \"Oto tamir atölyesinde bir araç\"",
      "stop": 0,
-     "crop": "1440-05-nav-labels.jpg",
+     "crop": "1440-04-nav-labels.jpg",
      "fix": "name each nav link after the heading of the section it opens"
     },
     {
@@ -194,7 +184,7 @@
      "text": "Konum",
      "msg": "\"Konum\" opens a section headed \"135 Nolu Sokak, Karasu Sanayi Sitesi\"",
      "stop": 0,
-     "crop": "1440-06-nav-labels.jpg",
+     "crop": "1440-05-nav-labels.jpg",
      "fix": "name each nav link after the heading of the section it opens"
     },
     {
@@ -204,7 +194,7 @@
      "text": "08:30 – 18:30",
      "msg": "its last line holds only \"18:30\"",
      "stop": 1,
-     "crop": "1440-10-orphan.jpg",
+     "crop": "1440-09-orphan.jpg",
      "fix": "rebalance the text (text-wrap: pretty, or a shorter line) so the last line holds more than one short word"
     },
     {
@@ -214,7 +204,7 @@
      "text": "",
      "stop": 1,
      "msg": "the nav stays on screen with 3 links to the page's sections, but never marks the one you are in (no link changes as the page scrolls)",
-     "crop": "1440-11-nav-current.jpg",
+     "crop": "1440-10-nav-current.jpg",
      "fix": "mark the link of the section on screen (a colour, a weight or a line under it) as the visitor scrolls"
     },
     {
@@ -225,7 +215,7 @@
      "msg": "the splits sit two ways: 1 to the top of the taller side (\"Yalı Mah. 135 Nolu Sk.\"); 1 to the middle of the taller side (\"Ne yaptırmak istiyorsu\")",
      "fix": "set every split one way: the text to the top of its visual, or every one centred on it",
      "stop": 1,
-     "crop": "1440-12-split-align.jpg"
+     "crop": "1440-11-split-align.jpg"
     },
     {
      "check": "skip-link",
@@ -243,7 +233,7 @@
      "text": "servis isteyin",
      "stop": 11,
      "msg": "\"servis isteyin\" shows 2 times on the first screen at 1440px (nav, hero): the nav's button and the hero's; nothing else on the screen may repeat it",
-     "crop": "1440-21-action-repeat.jpg",
+     "crop": "1440-20-action-repeat.jpg",
      "fix": "show the action once a screen besides the nav's button: the hero's, the close's or the phone bar's, never all at once"
     },
     {
@@ -253,7 +243,7 @@
      "text": "Pazartesi – Cumartesi 08:30 – 18:30 Pazar Kapalı",
      "msg": "2 facts marked as assumed, for the report: \"Pazartesi – Cumartesi 08:30 – 18:30 Pazar Kapalı\", \"Pazartesi – Cumartesi 08:30 – 18:30 Pazar Kapalı\"",
      "stop": 1,
-     "crop": "1440-13-assumed.jpg",
+     "crop": "1440-12-assumed.jpg",
      "fix": "list each assumed fact in the report for the client to confirm, or take it from the brief"
     },
     {
@@ -277,23 +267,13 @@
    "findings": [
     {
      "check": "nav",
-     "sev": "FAIL",
-     "sel": "header.nav > div.wrap.nav__bar > a.nav__logo.wm",
-     "text": "Adalı Kardeşler",
-     "stop": 0,
-     "msg": "nav link wraps to a second line",
-     "crop": "390-01-nav.jpg",
-     "fix": "make the nav one bar from the content's left edge to its right edge, with every link and action inside it"
-    },
-    {
-     "check": "nav",
      "sev": "WARN",
      "sel": "header.nav > div.wrap.nav__bar > button.nav__toggle",
      "text": "",
      "stop": 0,
      "msg": "the nav is lopsided: its last item ends 13px inside the content's edge (366px), while its first starts on the other edge",
      "fix": "start the nav's first item and end its last on the content's two edges",
-     "crop": "390-02-nav.jpg"
+     "crop": "390-01-nav.jpg"
     },
     {
      "check": "scroll-reveal",
@@ -302,7 +282,7 @@
      "text": "",
      "msg": "starts an animation (1.6 s) the moment it is scrolled into view (an IntersectionObserver) on img (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)",
      "stop": 8,
-     "crop": "390-08-scroll-reveal.jpg",
+     "crop": "390-07-scroll-reveal.jpg",
      "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view"
     },
     {
@@ -312,7 +292,7 @@
      "text": "Oto tamir atölyesinde bir araç Kapıdan girdiği a",
      "msg": "starts \"opacity\" (0.4 s) the moment it is scrolled into view (an IntersectionObserver) on div.mo-ph__words (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)",
      "stop": 4,
-     "crop": "390-05-scroll-reveal.jpg",
+     "crop": "390-04-scroll-reveal.jpg",
      "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view"
     },
     {
@@ -322,7 +302,7 @@
      "text": "Oto tamir atölyesinde bir araç Kapıdan girdiği a",
      "stop": 11,
      "msg": "held on screen for 2 screens of scroll (position: sticky) while the page moves on (inside a dealt moment's section, [data-moment]: expected on every kind, two moments at most, house rule; its still is judged under reduced motion)",
-     "crop": "390-09-pinned.jpg",
+     "crop": "390-08-pinned.jpg",
      "fix": "let the section scroll with the page"
     },
     {
@@ -332,7 +312,7 @@
      "text": "Emisyon ölçümü ve oto tamir hizmetleri",
      "msg": "pictures, effects and mocks cover 24% of this section; a feature section needs a visual (about 25% or more)",
      "stop": 3,
-     "crop": "390-04-no-visual.jpg",
+     "crop": "390-03-no-visual.jpg",
      "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
     },
     {
@@ -342,7 +322,7 @@
      "text": "Oto tamir atölyesinde bir araç",
      "msg": "a section over 1.5 screens long with no link or button in it",
      "stop": 4,
-     "crop": "390-06-cta.jpg",
+     "crop": "390-05-cta.jpg",
      "fix": "add the action: a button in the hero, one on every priced item, one in the closing section"
     },
     {
@@ -352,7 +332,7 @@
      "text": "",
      "stop": 1,
      "msg": "120px between these sections, -39% against the median 196px",
-     "crop": "390-03-section-gaps.jpg",
+     "crop": "390-02-section-gaps.jpg",
      "fix": "use one gap between sections (all within 25% of each other)"
     },
     {
@@ -362,7 +342,7 @@
      "text": "photo-f186889537-960.webp",
      "stop": 4,
      "msg": "8 photographs in more than one look: warm and cool photographs mixed (b* -7 to +10); the odd one out is photo-f186889537-960.webp",
-     "crop": "390-07-photo-set.jpg",
+     "crop": "390-06-photo-set.jpg",
      "fix": "grade the photographs to one look (light, colour, warmth), or replace the odd one out"
     }
    ],
@@ -403,7 +383,7 @@
   "findings": []
  },
  "counts": {
-  "FAIL": 7,
+  "FAIL": 5,
   "WARN": 28
  },
  "checks": {
@@ -417,7 +397,7 @@
   "sample-label": "PASS",
   "caption": "PASS",
   "credit-wall": "PASS",
-  "nav": "FAIL",
+  "nav": "WARN",
   "nav-covers": "PASS",
   "spill": "PASS",
   "off-viewport": "PASS",

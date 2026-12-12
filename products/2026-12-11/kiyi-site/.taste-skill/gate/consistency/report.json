@@ -1,7 +1,7 @@
 {
  "page": "/home/user/-nternet-Xray/products/2026-12-11/kiyi-site/index.html",
  "url": "http://127.0.0.1:5200/index.html",
- "at": "2026-12-12T23:33:26.877Z",
+ "at": "2026-12-12T23:55:46.591Z",
  "out": "/home/user/-nternet-Xray/products/2026-12-11/kiyi-site/.taste-skill/gate/consistency",
  "widths": [
   {
@@ -11,26 +11,6 @@
    "held": 1,
    "errors": [],
    "findings": [
-    {
-     "check": "nav",
-     "sev": "FAIL",
-     "sel": "header.nav.nav--split > div.wrap.nav__bar > a.nav__logo.wm",
-     "text": "Kıyı Restaurant",
-     "stop": 0,
-     "msg": "nav link wraps to a second line",
-     "crop": "1440-01-nav.jpg",
-     "fix": "make the nav one bar from the content's left edge to its right edge, with every link and action inside it"
-    },
-    {
-     "check": "cut-text",
-     "sev": "FAIL",
-     "sel": "footer#contact > div.wrap > div.closing__cta.close--word > p.close__word",
-     "text": "Kıyı",
-     "msg": "cut 86px at the top by the overflow of footer#contact > div.wrap > div.closing__cta.close--word > p.close__word",
-     "stop": 8,
-     "crop": "1440-18-cut-text.jpg",
-     "fix": "give the text room: no overflow clipping a line, no line past its box"
-    },
     {
      "check": "street-number",
      "sev": "FAIL",
@@ -46,7 +26,7 @@
      "text": "0536 689 06 73",
      "stop": 1,
      "msg": "a phone number with its area code: \"0536 689 06 73\"; a visitor can dial it and reach a stranger (and 1 more like it: div.grid > div.span-3.footer__col:nth-of-type(2) > ul > li:nth-of-type(2))",
-     "crop": "1440-07-phone-number.jpg",
+     "crop": "1440-06-phone-number.jpg",
      "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number"
     },
     {
@@ -56,7 +36,7 @@
      "text": "tel:+905366890673",
      "stop": 1,
      "msg": "a tel: link calls a number in a real dialable format: \"tel:+905366890673\"; a visitor can dial it and reach a stranger (and 5 more like it: div.wrap > div.section-head > p > a.link, div.span-3.footer__col:nth-of-type(2) > ul > li:nth-of-type(2) > a, div.span-2.footer__col > ul > li > a, ...)",
-     "crop": "1440-08-phone-number.jpg",
+     "crop": "1440-07-phone-number.jpg",
      "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number"
     },
     {
@@ -66,27 +46,27 @@
      "text": "",
      "msg": "starts an animation (1.6 s) the moment it is scrolled into view (an IntersectionObserver) on img (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)",
      "stop": 7,
-     "crop": "1440-15-scroll-reveal.jpg",
+     "crop": "1440-13-scroll-reveal.jpg",
      "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view"
     },
     {
      "check": "scroll-reveal",
      "sev": "WARN",
      "sel": "section#aksam",
-     "text": "Kıyı'da bir balık akşamı Masaya oturduğunuz anda",
+     "text": "Kıyı'da bir balık akşamı Hamsiden çaya kadar, üç",
      "msg": "starts \"opacity\" (0.4 s) the moment it is scrolled into view (an IntersectionObserver) on div.mo-ph__words (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)",
      "stop": 4,
-     "crop": "1440-13-scroll-reveal.jpg",
+     "crop": "1440-11-scroll-reveal.jpg",
      "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view"
     },
     {
      "check": "pinned",
      "sev": "WARN",
      "sel": "section#aksam > div.wrap.mo-ph",
-     "text": "Kıyı'da bir balık akşamı Masaya oturduğunuz anda",
+     "text": "Kıyı'da bir balık akşamı Hamsiden çaya kadar, üç",
      "stop": 10,
      "msg": "held on screen for 2 screens of scroll (position: sticky) while the page moves on (inside a dealt moment's section, [data-moment]: expected on every kind, two moments at most, house rule; its still is judged under reduced motion)",
-     "crop": "1440-19-pinned.jpg",
+     "crop": "1440-17-pinned.jpg",
      "fix": "let the section scroll with the page"
     },
     {
@@ -96,7 +76,7 @@
      "text": "Kıyı'da bir balık akşamı",
      "msg": "a section over 1.5 screens long with no link or button in it",
      "stop": 4,
-     "crop": "1440-14-cta.jpg",
+     "crop": "1440-12-cta.jpg",
      "fix": "add the action: a button in the hero, one on every priced item, one in the closing section"
     },
     {
@@ -106,7 +86,7 @@
      "text": "Rezervasyon formu",
      "msg": "\"Rezervasyon formu\" names no product, part, place or section (the one brand line a page may have)",
      "stop": 7,
-     "crop": "1440-16-copy-headings.jpg",
+     "crop": "1440-14-copy-headings.jpg",
      "fix": "name the thing in every heading: the product, a part, the place or a section noun"
     },
     {
@@ -116,7 +96,7 @@
      "text": "Masa ayırtın",
      "msg": "\"Masa ayırtın\" does not start with a verb (book, buy, try, start, get, see...) (and 1 more like it: \"WhatsApp'ta mesajı açın\")",
      "stop": 0,
-     "crop": "1440-02-copy-buttons.jpg",
+     "crop": "1440-01-copy-buttons.jpg",
      "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")"
     },
     {
@@ -135,7 +115,7 @@
      "text": "",
      "stop": 2,
      "msg": "351px between these sections, +56% against the median 225px",
-     "crop": "1440-11-section-gaps.jpg",
+     "crop": "1440-09-section-gaps.jpg",
      "fix": "use one gap between sections (all within 25% of each other)"
     },
     {
@@ -145,7 +125,7 @@
      "text": "",
      "stop": 7,
      "msg": "143px between these sections, -36% against the median 225px",
-     "crop": "1440-17-section-gaps.jpg",
+     "crop": "1440-15-section-gaps.jpg",
      "fix": "use one gap between sections (all within 25% of each other)"
     },
     {
@@ -155,17 +135,17 @@
      "text": "",
      "stop": 11,
      "msg": "306px between these sections, +35% against the median 227px of gaps at a change of ground",
-     "crop": "1440-20-section-gaps.jpg",
+     "crop": "1440-18-section-gaps.jpg",
      "fix": "use one gap between sections (all within 25% of each other)"
     },
     {
      "check": "photo-set",
      "sev": "WARN",
-     "sel": "div.wrap > div.grid.grid--top > figure.pl-photo.pl-photo--end > img",
-     "text": "photo-f109533263-960.webp",
-     "stop": 1,
-     "msg": "6 photographs in more than one look: saturation from 0.11 to 0.43; the odd one out is photo-f109533263-960.webp",
-     "crop": "1440-09-photo-set.jpg",
+     "sel": "div.wrap > div.grid.grid--top > figure.develop.span-6 > img",
+     "text": "photo-f44940094-960.webp",
+     "stop": 7,
+     "msg": "6 photographs in more than one look: saturation from 0.11 to 0.43; the odd one out is photo-f44940094-960.webp",
+     "crop": "1440-16-photo-set.jpg",
      "fix": "grade the photographs to one look (light, colour, warmth), or replace the odd one out"
     },
     {
@@ -184,7 +164,7 @@
      "text": "Kıyı Restaurant",
      "msg": "\"Kıyı Restaurant\" opens a section headed \"Karasu'da ızgara ve tava balık\"",
      "stop": 0,
-     "crop": "1440-03-nav-labels.jpg",
+     "crop": "1440-02-nav-labels.jpg",
      "fix": "name each nav link after the heading of the section it opens"
     },
     {
@@ -194,7 +174,7 @@
      "text": "Tezgâh",
      "msg": "\"Tezgâh\" opens a section headed \"Tezgâhtaki balıklar\"",
      "stop": 0,
-     "crop": "1440-04-nav-labels.jpg",
+     "crop": "1440-03-nav-labels.jpg",
      "fix": "name each nav link after the heading of the section it opens"
     },
     {
@@ -204,7 +184,7 @@
      "text": "Bize gelin",
      "msg": "\"Bize gelin\" opens a section headed \"İpsiz Recep Caddesi, Karasu\"",
      "stop": 0,
-     "crop": "1440-05-nav-labels.jpg",
+     "crop": "1440-04-nav-labels.jpg",
      "fix": "name each nav link after the heading of the section it opens"
     },
     {
@@ -214,7 +194,7 @@
      "text": "Masa ayırtın",
      "msg": "its label sits 18px off-centre (25px of room at the left, 43px at the right) (and 1 more like it: \"WhatsApp'ta mesajı açın\")",
      "stop": 0,
-     "crop": "1440-06-label-centre.jpg",
+     "crop": "1440-05-label-centre.jpg",
      "fix": "centre the label in its button, or fill the empty side with an icon"
     },
     {
@@ -224,7 +204,7 @@
      "text": "",
      "stop": 1,
      "msg": "the nav stays on screen with 3 links to the page's sections, but never marks the one you are in (no link changes as the page scrolls)",
-     "crop": "1440-10-nav-current.jpg",
+     "crop": "1440-08-nav-current.jpg",
      "fix": "mark the link of the section on screen (a colour, a weight or a line under it) as the visitor scrolls"
     },
     {
@@ -243,7 +223,7 @@
      "text": "masa ayırtın",
      "stop": 12,
      "msg": "\"masa ayırtın\" shows 2 times on the first screen at 1440px (nav, hero): the nav's button and the hero's; nothing else on the screen may repeat it",
-     "crop": "1440-21-action-repeat.jpg",
+     "crop": "1440-19-action-repeat.jpg",
      "fix": "show the action once a screen besides the nav's button: the hero's, the close's or the phone bar's, never all at once"
     },
     {
@@ -253,7 +233,7 @@
      "text": "Hamsi mevsiminde İstavrit tava Mezgit tava",
      "msg": "3 facts marked as assumed, for the report: \"Hamsi mevsiminde İstavrit tava Mezgit tava\", \"Levrek kömürde Çupra kömürde Uskumru mevsiminde\", \"Roka ve soğan limonla Közlenmiş salata zeytinyağlı Meze taba\"",
      "stop": 2,
-     "crop": "1440-12-assumed.jpg",
+     "crop": "1440-10-assumed.jpg",
      "fix": "list each assumed fact in the report for the client to confirm, or take it from the brief"
     },
     {
@@ -277,53 +257,13 @@
    "findings": [
     {
      "check": "nav",
-     "sev": "FAIL",
-     "sel": "header.nav.nav--split > div.wrap.nav__bar > a.nav__logo.wm",
-     "text": "Kıyı Restaurant",
-     "stop": 0,
-     "msg": "nav link wraps to a second line",
-     "crop": "390-01-nav.jpg",
-     "fix": "make the nav one bar from the content's left edge to its right edge, with every link and action inside it"
-    },
-    {
-     "check": "cut-text",
-     "sev": "FAIL",
-     "sel": "footer#contact > div.wrap > div.closing__cta.close--word > p.close__word",
-     "text": "Kıyı",
-     "msg": "cut 31px at the top by the overflow of footer#contact > div.wrap > div.closing__cta.close--word > p.close__word",
-     "stop": 9,
-     "crop": "390-10-cut-text.jpg",
-     "fix": "give the text room: no overflow clipping a line, no line past its box"
-    },
-    {
-     "check": "scroll-reveal",
-     "sev": "FAIL",
-     "sel": "div.span-3.footer__col:nth-of-type(2) > ul > li:nth-of-type(2) > a",
-     "text": "0536 689 06 73",
-     "msg": "starts \"color\" (0.1 s) the moment it is scrolled into view (an IntersectionObserver)",
-     "stop": 10,
-     "crop": "390-11-scroll-reveal.jpg",
-     "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view"
-    },
-    {
-     "check": "scroll-reveal",
-     "sev": "FAIL",
-     "sel": "div.span-3.footer__col:nth-of-type(3) > ul > li:nth-of-type(2) > a",
-     "text": "Masa ayırtın",
-     "msg": "starts \"color\" (0.1 s) the moment it is scrolled into view (an IntersectionObserver)",
-     "stop": 10,
-     "crop": "390-12-scroll-reveal.jpg",
-     "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view"
-    },
-    {
-     "check": "nav",
      "sev": "WARN",
      "sel": "header.nav.nav--split > div.wrap.nav__bar > button.nav__toggle",
      "text": "",
      "stop": 0,
      "msg": "the nav is lopsided: its last item ends 13px inside the content's edge (366px), while its first starts on the other edge",
      "fix": "start the nav's first item and end its last on the content's two edges",
-     "crop": "390-02-nav.jpg"
+     "crop": "390-01-nav.jpg"
     },
     {
      "check": "scroll-reveal",
@@ -332,27 +272,27 @@
      "text": "",
      "msg": "starts an animation (1.6 s) the moment it is scrolled into view (an IntersectionObserver) on img (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)",
      "stop": 8,
-     "crop": "390-09-scroll-reveal.jpg",
+     "crop": "390-08-scroll-reveal.jpg",
      "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view"
     },
     {
      "check": "scroll-reveal",
      "sev": "WARN",
      "sel": "section#aksam",
-     "text": "Kıyı'da bir balık akşamı Masaya oturduğunuz anda",
+     "text": "Kıyı'da bir balık akşamı Hamsiden çaya kadar, üç",
      "msg": "starts \"opacity\" (0.4 s) the moment it is scrolled into view (an IntersectionObserver) on div.mo-ph__words (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)",
      "stop": 5,
-     "crop": "390-07-scroll-reveal.jpg",
+     "crop": "390-06-scroll-reveal.jpg",
      "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view"
     },
     {
      "check": "pinned",
      "sev": "WARN",
      "sel": "section#aksam > div.wrap.mo-ph",
-     "text": "Kıyı'da bir balık akşamı Masaya oturduğunuz anda",
+     "text": "Kıyı'da bir balık akşamı Hamsiden çaya kadar, üç",
      "stop": 11,
      "msg": "held on screen for 2 screens of scroll (position: sticky) while the page moves on (inside a dealt moment's section, [data-moment]: expected on every kind, two moments at most, house rule; its still is judged under reduced motion)",
-     "crop": "390-13-pinned.jpg",
+     "crop": "390-09-pinned.jpg",
      "fix": "let the section scroll with the page"
     },
     {
@@ -362,7 +302,7 @@
      "text": "Kıyı'da bir balık akşamı",
      "msg": "a section over 1.5 screens long with no link or button in it",
      "stop": 5,
-     "crop": "390-08-cta.jpg",
+     "crop": "390-07-cta.jpg",
      "fix": "add the action: a button in the hero, one on every priced item, one in the closing section"
     },
     {
@@ -372,7 +312,7 @@
      "text": "",
      "stop": 1,
      "msg": "114px between these sections, -40% against the median 190px",
-     "crop": "390-03-section-gaps.jpg",
+     "crop": "390-02-section-gaps.jpg",
      "fix": "use one gap between sections (all within 25% of each other)"
     },
     {
@@ -382,7 +322,7 @@
      "text": "İpsiz Recep Caddesi, Karasu",
      "msg": "an empty hole 184x256px inside the section (30% of the screen's height), with content above and below it",
      "stop": 1,
-     "crop": "390-04-hole.jpg",
+     "crop": "390-03-hole.jpg",
      "fix": "close the empty space: move the content together, or give the space the visual it lacks"
     },
     {
@@ -392,18 +332,18 @@
      "text": "Masa ayırtın",
      "msg": "its label sits 18px off-centre (30px of room at the left, 48px at the right) (and 1 more like it: \"WhatsApp'ta mesajı açın\")",
      "stop": 2,
-     "crop": "390-05-label-centre.jpg",
+     "crop": "390-04-label-centre.jpg",
      "fix": "centre the label in its button, or fill the empty side with an icon"
     },
     {
      "check": "photo-weight",
      "sev": "WARN",
      "sel": "div.wrap.mo-ph > div.mo-ph__stage > figure.mo-ph__pic:nth-of-type(1) > img",
-     "text": "photo-f907248.webp",
-     "msg": "2 photographs are 3x or more wider than drawn on the phone, with no srcset: photo-f907248.webp is 1280px (170 KB) for a 342px frame; on a phone it arrives late and its frame shows only its ground until then",
+     "text": "photo-f44390380.webp",
+     "msg": "a photograph is 3x or more wider than drawn on the phone, with no srcset: photo-f44390380.webp is 1280px (168 KB) for a 342px frame; on a phone it arrives late and its frame shows only its ground until then",
      "fix": "give each photograph srcset and sizes (a 800px and a 1600px file), or a smaller file: the frame never shows empty",
      "stop": 4,
-     "crop": "390-06-photo-weight.jpg"
+     "crop": "390-05-photo-weight.jpg"
     }
    ],
    "glAsked": 0
@@ -440,11 +380,22 @@
   "width": 320,
   "height": 640,
   "errors": [],
-  "findings": []
+  "findings": [
+   {
+    "check": "fold-cut",
+    "sev": "WARN",
+    "sel": "div.hero-text > div.hero__text > div.btn-row > a.btn.btn--primary",
+    "text": "Masa ayırtın",
+    "msg": "the hero's button \"Masa ayırtın\" is cut by the bottom of the first screen (33px of its 48px below the fold)",
+    "crop": "narrow-320-01-fold-cut.jpg",
+    "width": 320,
+    "fix": "size the hero so the heading ends above the fold, or starts below it"
+   }
+  ]
  },
  "counts": {
-  "FAIL": 10,
-  "WARN": 29
+  "FAIL": 4,
+  "WARN": 30
  },
  "checks": {
   "assets": "PASS",
@@ -457,7 +408,7 @@
   "sample-label": "PASS",
   "caption": "PASS",
   "credit-wall": "PASS",
-  "nav": "FAIL",
+  "nav": "WARN",
   "nav-covers": "PASS",
   "spill": "PASS",
   "off-viewport": "PASS",
@@ -467,11 +418,11 @@
   "collide": "PASS",
   "tap-size": "PASS",
   "row-gap": "PASS",
-  "cut-text": "FAIL",
-  "fold-cut": "PASS",
+  "cut-text": "PASS",
+  "fold-cut": "WARN",
   "marquee": "PASS",
   "scroll-linked": "not checked",
-  "scroll-reveal": "FAIL",
+  "scroll-reveal": "WARN",
   "pinned": "WARN",
   "loop-pause": "not checked",
   "reduced-motion": "not checked",

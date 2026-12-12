@@ -3,13 +3,22 @@
  "round": 1,
  "idle": 0,
  "errors": 0,
- "status": "fail",
+ "status": "pass",
  "history": [
   {
    "at": "2026-12-12T23:33:20.996Z",
    "mode": "manual",
    "status": "fail",
    "fails": 1,
+   "round": 1,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-12T23:55:28.862Z",
+   "mode": "manual",
+   "status": "pass",
+   "fails": 0,
    "round": 1,
    "reused": false,
    "stopHookActive": false
@@ -32,27 +41,10 @@
  "roundFree": false,
  "idleFree": false,
  "blockKey": null,
- "fp": "ceab59d5bc4ba351",
+ "fp": "05424d71ed3cf5f8",
  "page": "index.html",
  "found": {
   "fails": [
-   {
-    "check": "nav",
-    "where": "header.nav > div.wrap.nav__bar > a.nav__logo.wm \"Adalı Kardeşler\"",
-    "msg": "nav link wraps to a second line",
-    "fix": "make the nav one bar from the content's left edge to its right edge, with every link and action inside it",
-    "widths": [
-     1440,
-     390
-    ],
-    "from": "consistency",
-    "ids": [
-     "nav"
-    ],
-    "wheres": [
-     "header.nav > div.wrap.nav__bar > a.nav__logo.wm \"Adalı Kardeşler\""
-    ]
-   },
    {
     "check": "street-number",
     "where": "script[type=\"application/ld+json\"] \"Yalı Mah. 135 Nolu Sk. Sanayi Sitesi No:\"",
@@ -382,29 +374,11 @@
   ],
   "crashed": [],
   "seconds": {
-   "consistency": 97,
+   "consistency": 98,
    "layout": 3
   }
  },
- "open": [
-  {
-   "check": "nav",
-   "where": "header.nav > div.wrap.nav__bar > a.nav__logo.wm \"Adalı Kardeşler\"",
-   "msg": "nav link wraps to a second line",
-   "fix": "make the nav one bar from the content's left edge to its right edge, with every link and action inside it",
-   "widths": [
-    1440,
-    390
-   ],
-   "from": "consistency",
-   "ids": [
-    "nav"
-   ],
-   "wheres": [
-    "header.nav > div.wrap.nav__bar > a.nav__logo.wm \"Adalı Kardeşler\""
-   ]
-  }
- ],
+ "open": [],
  "waived": [
   {
    "check": "street-number",
@@ -493,5 +467,5 @@
   }
  ],
  "warnCount": 24,
- "at": "2026-12-12T23:33:20.997Z"
+ "at": "2026-12-12T23:55:28.862Z"
 }

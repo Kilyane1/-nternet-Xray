@@ -1,25 +1,16 @@
 {
- "start": "2026-12-12T23:29:58.789Z",
- "round": 2,
+ "start": "2026-12-12T23:55:46.329Z",
+ "round": 0,
  "idle": 0,
  "errors": 0,
- "status": "fail",
+ "status": "pass",
  "history": [
   {
-   "at": "2026-12-12T23:31:40.246Z",
+   "at": "2026-12-12T23:57:26.768Z",
    "mode": "manual",
-   "status": "fail",
-   "fails": 5,
-   "round": 1,
-   "reused": false,
-   "stopHookActive": false
-  },
-  {
-   "at": "2026-12-12T23:35:07.699Z",
-   "mode": "manual",
-   "status": "fail",
-   "fails": 5,
-   "round": 2,
+   "status": "pass",
+   "fails": 0,
+   "round": 0,
    "reused": false,
    "stopHookActive": false
   }
@@ -33,52 +24,14 @@
   "category": null,
   "primary": null,
   "rounds": 3,
-  "start": "2026-12-12T23:29:58.789Z",
+  "start": "2026-12-12T23:55:46.329Z",
   "by": "gate.mjs --start"
  },
  "manual": true,
- "roundKey": "aa823b85ecdf88c8:59aa72af",
- "roundFree": false,
- "idleFree": false,
- "blockKey": null,
- "fp": "aa823b85ecdf88c8",
+ "fp": "2510ad5bbfcfbd1f",
  "page": "index.html",
  "found": {
   "fails": [
-   {
-    "check": "nav",
-    "where": "header.nav.nav--split > div.wrap.nav__bar > a.nav__logo.wm \"Kıyı Restaurant\"",
-    "msg": "nav link wraps to a second line",
-    "fix": "make the nav one bar from the content's left edge to its right edge, with every link and action inside it",
-    "widths": [
-     1440,
-     390
-    ],
-    "from": "consistency",
-    "ids": [
-     "nav"
-    ],
-    "wheres": [
-     "header.nav.nav--split > div.wrap.nav__bar > a.nav__logo.wm \"Kıyı Restaurant\""
-    ]
-   },
-   {
-    "check": "cut-text",
-    "where": "footer#contact > div.wrap > div.closing__cta.close--word > p.close__word \"Kıyı\"",
-    "msg": "cut 86px at the top by the overflow of footer#contact > div.wrap > div.closing__cta.close--word > p.close__word",
-    "fix": "give the text room: no overflow clipping a line, no line past its box",
-    "widths": [
-     1440,
-     390
-    ],
-    "from": "consistency",
-    "ids": [
-     "cut-text"
-    ],
-    "wheres": [
-     "footer#contact > div.wrap > div.closing__cta.close--word > p.close__word \"Kıyı\""
-    ]
-   },
    {
     "check": "street-number",
     "where": "script[type=\"application/ld+json\"] \"İpsiz Recep Cd. No:94\"",
@@ -142,54 +95,6 @@
     "wheres": [
      "main#top"
     ]
-   },
-   {
-    "check": "scroll-reveal",
-    "where": "div.span-3.footer__col:nth-of-type(2) > ul > li:nth-of-type(2) > a \"0536 689 06 73\"",
-    "msg": "starts \"color\" (0.1 s) the moment it is scrolled into view (an IntersectionObserver)",
-    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
-    "widths": [
-     390
-    ],
-    "from": "consistency",
-    "ids": [
-     "scroll-reveal"
-    ],
-    "wheres": [
-     "div.span-3.footer__col:nth-of-type(2) > ul > li:nth-of-type(2) > a \"0536 689 06 73\""
-    ]
-   },
-   {
-    "check": "scroll-reveal",
-    "where": "div.span-3.footer__col:nth-of-type(3) > ul > li:nth-of-type(2) > a \"Masa ayırtın\"",
-    "msg": "starts \"color\" (0.1 s) the moment it is scrolled into view (an IntersectionObserver)",
-    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
-    "widths": [
-     390
-    ],
-    "from": "consistency",
-    "ids": [
-     "scroll-reveal"
-    ],
-    "wheres": [
-     "div.span-3.footer__col:nth-of-type(3) > ul > li:nth-of-type(2) > a \"Masa ayırtın\""
-    ]
-   },
-   {
-    "check": "hero-maxchars",
-    "where": "section.hero.hero--place section.hero.hero--place \"Karasu'da ızgara ve tava balık g\"",
-    "msg": "with a 48-character h1 (heroes.json maxChars): ends at y 866, past the fold (844): 1.03 screens tall",
-    "fix": "shorten the h1 or give the hero room for the longest headline",
-    "widths": [
-     390
-    ],
-    "from": "layout",
-    "ids": [
-     "hero-maxchars"
-    ],
-    "wheres": [
-     "section.hero.hero--place section.hero.hero--place \"Karasu'da ızgara ve tava balık g\""
-    ]
    }
   ],
   "warns": [
@@ -206,7 +111,7 @@
    },
    {
     "check": "scroll-reveal",
-    "where": "section#aksam \"Kıyı'da bir balık akşamı Masaya oturduğu\"",
+    "where": "section#aksam \"Kıyı'da bir balık akşamı Hamsiden çaya k\"",
     "msg": "starts \"opacity\" (0.4 s) the moment it is scrolled into view (an IntersectionObserver) on div.mo-ph__words (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)",
     "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
     "widths": [
@@ -217,7 +122,7 @@
    },
    {
     "check": "pinned",
-    "where": "section#aksam > div.wrap.mo-ph \"Kıyı'da bir balık akşamı Masaya oturduğu\"",
+    "where": "section#aksam > div.wrap.mo-ph \"Kıyı'da bir balık akşamı Hamsiden çaya k\"",
     "msg": "held on screen for 2 screens of scroll (position: sticky) while the page moves on (inside a dealt moment's section, [data-moment]: expected on every kind, two moments at most, house rule; its still is judged under reduced motion)",
     "fix": "let the section scroll with the page",
     "widths": [
@@ -299,8 +204,8 @@
    },
    {
     "check": "photo-set",
-    "where": "div.wrap > div.grid.grid--top > figure.pl-photo.pl-photo--end > img \"photo-f109533263-960.webp\"",
-    "msg": "6 photographs in more than one look: saturation from 0.11 to 0.43; the odd one out is photo-f109533263-960.webp",
+    "where": "div.wrap > div.grid.grid--top > figure.develop.span-6 > img \"photo-f44940094-960.webp\"",
+    "msg": "6 photographs in more than one look: saturation from 0.11 to 0.43; the odd one out is photo-f44940094-960.webp",
     "fix": "grade the photographs to one look (light, colour, warmth), or replace the odd one out",
     "widths": [
      1440
@@ -439,105 +344,32 @@
    },
    {
     "check": "photo-weight",
-    "where": "div.wrap.mo-ph > div.mo-ph__stage > figure.mo-ph__pic:nth-of-type(1) > img \"photo-f907248.webp\"",
-    "msg": "2 photographs are 3x or more wider than drawn on the phone, with no srcset: photo-f907248.webp is 1280px (170 KB) for a 342px frame; on a phone it arrives late and its frame shows only its ground until then",
+    "where": "div.wrap.mo-ph > div.mo-ph__stage > figure.mo-ph__pic:nth-of-type(1) > img \"photo-f44390380.webp\"",
+    "msg": "a photograph is 3x or more wider than drawn on the phone, with no srcset: photo-f44390380.webp is 1280px (168 KB) for a 342px frame; on a phone it arrives late and its frame shows only its ground until then",
     "fix": "give each photograph srcset and sizes (a 800px and a 1600px file), or a smaller file: the frame never shows empty",
     "widths": [
      390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "fold-cut",
+    "where": "div.hero-text > div.hero__text > div.btn-row > a.btn.btn--primary \"Masa ayırtın\"",
+    "msg": "the hero's button \"Masa ayırtın\" is cut by the bottom of the first screen (33px of its 48px below the fold)",
+    "fix": "size the hero so the heading ends above the fold, or starts below it",
+    "widths": [
+     320
     ],
     "from": "consistency"
    }
   ],
   "crashed": [],
   "seconds": {
-   "consistency": 98,
+   "consistency": 97,
    "layout": 3
   }
  },
- "open": [
-  {
-   "check": "nav",
-   "where": "header.nav.nav--split > div.wrap.nav__bar > a.nav__logo.wm \"Kıyı Restaurant\"",
-   "msg": "nav link wraps to a second line",
-   "fix": "make the nav one bar from the content's left edge to its right edge, with every link and action inside it",
-   "widths": [
-    1440,
-    390
-   ],
-   "from": "consistency",
-   "ids": [
-    "nav"
-   ],
-   "wheres": [
-    "header.nav.nav--split > div.wrap.nav__bar > a.nav__logo.wm \"Kıyı Restaurant\""
-   ]
-  },
-  {
-   "check": "cut-text",
-   "where": "footer#contact > div.wrap > div.closing__cta.close--word > p.close__word \"Kıyı\"",
-   "msg": "cut 86px at the top by the overflow of footer#contact > div.wrap > div.closing__cta.close--word > p.close__word",
-   "fix": "give the text room: no overflow clipping a line, no line past its box",
-   "widths": [
-    1440,
-    390
-   ],
-   "from": "consistency",
-   "ids": [
-    "cut-text"
-   ],
-   "wheres": [
-    "footer#contact > div.wrap > div.closing__cta.close--word > p.close__word \"Kıyı\""
-   ]
-  },
-  {
-   "check": "scroll-reveal",
-   "where": "div.span-3.footer__col:nth-of-type(2) > ul > li:nth-of-type(2) > a \"0536 689 06 73\"",
-   "msg": "starts \"color\" (0.1 s) the moment it is scrolled into view (an IntersectionObserver)",
-   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
-   "widths": [
-    390
-   ],
-   "from": "consistency",
-   "ids": [
-    "scroll-reveal"
-   ],
-   "wheres": [
-    "div.span-3.footer__col:nth-of-type(2) > ul > li:nth-of-type(2) > a \"0536 689 06 73\""
-   ]
-  },
-  {
-   "check": "scroll-reveal",
-   "where": "div.span-3.footer__col:nth-of-type(3) > ul > li:nth-of-type(2) > a \"Masa ayırtın\"",
-   "msg": "starts \"color\" (0.1 s) the moment it is scrolled into view (an IntersectionObserver)",
-   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
-   "widths": [
-    390
-   ],
-   "from": "consistency",
-   "ids": [
-    "scroll-reveal"
-   ],
-   "wheres": [
-    "div.span-3.footer__col:nth-of-type(3) > ul > li:nth-of-type(2) > a \"Masa ayırtın\""
-   ]
-  },
-  {
-   "check": "hero-maxchars",
-   "where": "section.hero.hero--place section.hero.hero--place \"Karasu'da ızgara ve tava balık g\"",
-   "msg": "with a 48-character h1 (heroes.json maxChars): ends at y 866, past the fold (844): 1.03 screens tall",
-   "fix": "shorten the h1 or give the hero room for the longest headline",
-   "widths": [
-    390
-   ],
-   "from": "layout",
-   "ids": [
-    "hero-maxchars"
-   ],
-   "wheres": [
-    "section.hero.hero--place section.hero.hero--place \"Karasu'da ızgara ve tava balık g\""
-   ]
-  }
- ],
+ "open": [],
  "waived": [
   {
    "check": "street-number",
@@ -608,6 +440,6 @@
    "reason": "The photo-chapters moment pins its section for about three screens of scroll by design; the content itself is about five screens, inside the 3 to 6 range."
   }
  ],
- "warnCount": 25,
- "at": "2026-12-12T23:35:07.699Z"
+ "warnCount": 26,
+ "at": "2026-12-12T23:57:26.768Z"
 }
