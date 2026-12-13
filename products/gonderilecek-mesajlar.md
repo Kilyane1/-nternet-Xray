@@ -3,8 +3,11 @@
 Hepsini **Eray kendi telefonundan, elle** gönderir. Ajan hiçbir mesaj göndermedi.
 
 ## Göndermeden önce (bir kez, 5 dakika)
-1. Demoyu yayına koy: Drive'daki `*-v3-*.zip` dosyasını aç, klasörü (ör. `kiyi-site`) **app.netlify.com/drop** sayfasına sürükle. Ücretsiz, hesap gerekmez; çıkan linki kopyala.
-   Netlify kullanmak istemezsen mesaja linki koyma, yerine telefon ekran görüntüsünü (`*-v3-telefon.png`) ekle.
+1. Demolar Netlify'da yayında (Eray'ın hesabı, ücretsiz plan). Linkler aşağıdaki mesajlara yazıldı:
+   - Kıyı: https://kiyi-restaurant-demo.netlify.app
+   - Adalı: https://adali-kardesler-demo.netlify.app
+   - Kıroğlu: https://kiroglu-emlak-demo.netlify.app
+   Göndermeden önce linki kendi telefonunda bir kez aç.
 2. Numaranın WhatsApp'ı olduğunu ve işletmenin hâlâ açık olduğunu Google Haritalar'dan kontrol et.
 3. Saat: 15:00–17:00 arası. Restoran için öğlen ve akşam yoğunluğundan kaçın.
 4. Cevap gelmezse 4 gün sonra 2. mesaj. O da cevapsız kalırsa bırak, 3. mesaj yok.
@@ -12,7 +15,7 @@ Hepsini **Eray kendi telefonundan, elle** gönderir. Ajan hiçbir mesaj gönderm
 ---
 
 ## 1. Kıyı Restaurant
-**Kime:** 0536 689 06 73 (İpsiz Recep Cd. No:94). **Ek:** demo linki ya da `kiyi-v3-telefon.png`
+**Kime:** 0536 689 06 73 (İpsiz Recep Cd. No:94). **Ek:** isterseniz `kiyi-v3-telefon.png` (link mesajda)
 
 **Mesaj 1**
 > Merhaba, iyi günler. Ben Eray, Karasu'da işletmelere web sitesi yapıyorum.
@@ -21,7 +24,7 @@ Hepsini **Eray kendi telefonundan, elle** gönderir. Ajan hiçbir mesaj gönderm
 >
 > Sizin için örnek bir site hazırladım. Menü, balıkçı tezgâhındaki etiketler gibi duruyor. Müşteri telefondan tek dokunuşla arıyor, masa ayırtma mesajı WhatsApp'ınıza hazır geliyor, yol tarifi de bir tık.
 >
-> [DEMO LİNKİ]
+> https://kiyi-restaurant-demo.netlify.app
 >
 > Fotoğraflar şimdilik temsili. Beğenirseniz kendi fotoğraflarınızla ve günün balığıyla güncellerim. Bakıp ne düşündüğünüzü yazar mısınız?
 
@@ -31,7 +34,7 @@ Hepsini **Eray kendi telefonundan, elle** gönderir. Ajan hiçbir mesaj gönderm
 ---
 
 ## 2. Adalı Kardeşler Mekanik
-**Kime:** Ahmet Usta, 0532 731 96 85 (emisyon istasyonu listesindeki numara; WhatsApp'ı doğrulanmadı, yoksa ara ya da sanayiye uğra). **Ek:** demo linki ya da `adali-v3-telefon.png`
+**Kime:** Ahmet Usta, 0532 731 96 85 (emisyon istasyonu listesindeki numara; WhatsApp'ı doğrulanmadı, yoksa ara ya da sanayiye uğra). **Ek:** isterseniz `adali-v3-telefon.png` (link mesajda)
 
 **Mesaj 1**
 > Merhaba Ahmet Usta, ben Eray. Karasu'da işletmelere web sitesi yapıyorum.
@@ -40,7 +43,7 @@ Hepsini **Eray kendi telefonundan, elle** gönderir. Ajan hiçbir mesaj gönderm
 >
 > Atölyeniz için örnek bir site hazırladım. Müşteri bir servis fişi dolduruyor: aracını, ne yaptıracağını ve muayene ayını seçiyor, mesaj WhatsApp'ınıza hazır geliyor. Telefonda tarif etmekle uğraşmıyorsunuz.
 >
-> [DEMO LİNKİ]
+> https://adali-kardesler-demo.netlify.app
 >
 > Bakıp ne düşündüğünüzü yazar mısınız?
 
@@ -50,7 +53,7 @@ Hepsini **Eray kendi telefonundan, elle** gönderir. Ajan hiçbir mesaj gönderm
 ---
 
 ## 3. Kıroğlu Emlak
-**Kime:** Özcan Bey, 0532 492 38 17 (Emlakjet profilindeki numara). **Ek:** demo linki ya da `kiroglu-v3-telefon.png`
+**Kime:** Özcan Bey, 0532 492 38 17 (Emlakjet profilindeki numara). **Ek:** isterseniz `kiroglu-v3-telefon.png` (link mesajda)
 
 **Mesaj 1**
 > Merhaba Özcan Bey, Karasu'dan Eray ben. Web sitesi yapıyorum.
@@ -59,7 +62,7 @@ Hepsini **Eray kendi telefonundan, elle** gönderir. Ajan hiçbir mesaj gönderm
 >
 > Ofisiniz için örnek bir site hazırladım. Ziyaretçi "denize yakın mı, çarşıya mı, bahçeli mi" diye seçiyor, ne aradığını yazıyor ve talep WhatsApp'ınıza hazır mesaj olarak geliyor. Evini satmak isteyenler için de ayrı bir bölüm var.
 >
-> [DEMO LİNKİ]
+> https://kiroglu-emlak-demo.netlify.app
 >
 > Fotoğraflar temsili, sizinkilerle değişir. Telefonda açıp bakar mısınız?
 
