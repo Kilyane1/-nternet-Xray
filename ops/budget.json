@@ -12,18 +12,18 @@
     "sifirlanma": "5 saatlik pencere; 2026-12-13 için 16:30",
     "son_bilinen_yuzde": 5
   },
-  "calisma_basina_tahmini_haftalik_yuzde": 6,
+  "calisma_basina_tahmini_haftalik_yuzde": 7,
   "max_alt_ajan_calisma_basina": 3,
   "bu_hafta": {
     "hafta_baslangici": "2026-12-10T12:59+03:00",
-    "calisma_sayisi": 1,
-    "tahmini_kullanilan_yuzde": 0,
-    "not": "2026-12-13 11:38'de Eray'ın ekranından %49 okundu; önceki çalışmalar bu sayıya dahil olduğu için tahmini_kullanilan_yuzde sıfırlandı (çift sayım olmasın). 11:37 çalışmasının kullanımı da büyük ölçüde sonradan eklenecek."
+    "calisma_sayisi": 2,
+    "tahmini_kullanilan_yuzde": 14,
+    "not": "%49 ekran okuması 11:38'de; 11:37 çalışması ve öğleden sonraki elle yapılan Beşir demosu bu sayıya dahil değil, bu yüzden 14 eklendi (kaba tahmin). Eray yeni ekran görüntüsü verince düzelt."
   },
   "durum": "aktif",
   "yarim_kalan_is": null,
-  "son_calisma": "2026-12-11T13:35+03:00",
-  "son_calisma_birim": 4,
+  "son_calisma": "2026-12-13T12:25+03:00",
+  "son_calisma_birim": 14,
   "kayitli_isletmeler": [
     {
       "ad": "Kıyı Restaurant",
@@ -42,6 +42,25 @@
       "yer": "Karasu",
       "tarih": "2026-12-11",
       "durum": "aday"
+    },
+    {
+      "ad": "Özcan Pansiyon",
+      "yer": "Karasu (Aziziye, Doğu Karadeniz Cd.)",
+      "tarih": "2026-12-13",
+      "durum": "ELENDİ (Eray: demo silindi; tekrar seçme)"
+    },
+    {
+      "ad": "Arzum Bayan Kuaförü",
+      "yer": "Karasu (Yalı, Barbaros Cd.)",
+      "tarih": "2026-12-13",
+      "durum": "demo + teklif hazır (arzum-kuafor-demo.netlify.app)"
+    },
+    {
+      "ad": "Beşir Bayan Kuaför",
+      "yer": "Karasu (İncili, Atatürk Blv., Alayamca Pasajı)",
+      "tarih": "2026-12-13",
+      "durum": "demo + teklif hazır (besir-kuafor-demo.netlify.app)"
     }
-  ]
+  ],
+  "calisma_basina_not": "Tek demo site için tahmini haftalık yüzde. Her çalışma 2 demo yapar: 2 × 7 = 14. 2026-12-13 çalışmasında 2 alt ajan toplam ~670 bin token kullandı; tahmin 6'dan 7'ye çıkarıldı."
 }

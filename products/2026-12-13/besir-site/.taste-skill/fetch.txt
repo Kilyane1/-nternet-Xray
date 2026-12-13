@@ -1,0 +1,52 @@
+saved photo-f22121932-500.webp (49 KB), photo-f22121932-960.webp (162 KB), photo-f22121932-1280.webp (263 KB), photo-f22121932.webp (267 KB)  portrait 0.69  Beauty salon interior by Gary Berkovich (Winnetka, Illinois)
+  a live search result: a STAND-IN for the client's own photograph; list it in the build report, write its alt text new
+saved photo-f48893467-500.webp (33 KB), photo-f48893467-960.webp (120 KB), photo-f48893467.webp (210 KB)  landscape 1.78  HSY- Folded Towels
+  a live search result: a STAND-IN for the client's own photograph; list it in the build report, write its alt text new
+saved photo-f196430970-500.webp (24 KB), photo-f196430970-960.webp (66 KB), photo-f196430970.webp (101 KB)  landscape 1.5  Scissors and comb placed on a wooden surface in a grooming area in a salon during the day
+  a live search result: a STAND-IN for the client's own photograph; list it in the build report, write its alt text new
+saved photo-f1472591-500.webp (12 KB), photo-f1472591-960.webp (40 KB), photo-f1472591.webp (64 KB)  landscape 1.43  Roundhairbrush
+  a live search result: a STAND-IN for the client's own photograph; list it in the build report, write its alt text new
+saved photo-f43542117-500.webp (20 KB), photo-f43542117-960.webp (77 KB), photo-f43542117.webp (161 KB)  landscape 1.33  Hair straightener TTH2510 by Tescom (2015-09-19)
+  a live search result: a STAND-IN for the client's own photograph; list it in the build report, write its alt text new
+saved photo-f65043928-500.webp (90 KB)  landscape 1.33  Bigoudis 03
+  left out (over the 250 KB image cap): 960w 267 KB, 1280w 410 KB
+  a live search result: a STAND-IN for the client's own photograph; list it in the build report, write its alt text new
+saved photo-f16023893-500.webp (26 KB), photo-f16023893-960.webp (69 KB), photo-f16023893.webp (105 KB)  landscape 1.5  Stacks-of-gym-towels-on-wood-bench
+  a live search result: a STAND-IN for the client's own photograph; list it in the build report, write its alt text new
+saved photo-f98767799-500.webp (53 KB), photo-f98767799-960.webp (178 KB)  landscape 1.33  Barber Bros Co, Isle of Capri, Queensland 05
+  left out (over the 250 KB image cap): 1280w 298 KB
+  a live search result: a STAND-IN for the client's own photograph; list it in the build report, write its alt text new
+saved photo-f115346686-500.webp (41 KB), photo-f115346686-960.webp (138 KB), photo-f115346686.webp (247 KB)  portrait 0.75  Hooded dryer for hair drying at hair salon 2
+  a live search result: a STAND-IN for the client's own photograph; list it in the build report, write its alt text new
+saved photo-f130655743-500.webp (93 KB)  portrait 0.57  Shelf with various hair colours (hair dyes) in a hairdresser shop in Germany (2023) No.2
+  left out (over the 250 KB image cap): 960w 306 KB, 1280w 467 KB
+  a live search result: a STAND-IN for the client's own photograph; list it in the build report, write its alt text new
+saved photo-f80527912-500.webp (7 KB), photo-f80527912-960.webp (19 KB), photo-f80527912.webp (28 KB)  landscape 1.5  Makeup weapons Brushes
+  a live search result: a STAND-IN for the client's own photograph; list it in the build report, write its alt text new
+saved photo-f20125790-500.webp (11 KB), photo-f20125790-960.webp (30 KB), photo-f20125790.webp (55 KB)  landscape 1.33  Haarspangen
+  a live search result: a STAND-IN for the client's own photograph; list it in the build report, write its alt text new
+saved photo-f112913803-500.webp (11 KB), photo-f112913803-960.webp (22 KB), photo-f112913803.webp (30 KB)  landscape 1.5  Hairbrush Macro (35985995435)
+  a live search result: a STAND-IN for the client's own photograph; list it in the build report, write its alt text new
+
+wrote to /home/user/-nternet-Xray/products/2026-12-13/besir-site/assets/img/ (assets/img/ in the site folder /home/user/-nternet-Xray/products/2026-12-13/besir-site; a page in that folder loads them as assets/img/<file>)
+
+page images at 1440 (the file each of the 13 photographs in this folder loads, the hero at 2x): about 1,629 KiB of 2,400 - WARN: perf.mjs warns above 1,200 KiB (it fails above 2,400)
+  heaviest: photo-f22121932.webp 267 KiB, photo-f115346686.webp 247 KiB, photo-f48893467.webp 210 KiB
+
+the <img> for each (the hero is sized 100vw, as Recipe 3 shows it full width, with a 780x975 phone crop in a <picture>; keep data-phone-fill on the hero picture or img; any other picture is sized for a half-width or full-width frame: set sizes to the shown width; the hero eager, the rest lazy, none hidden or faded in; a photograph in a nav menu, a tab, a carousel or a sideways-scrolling row drops loading="lazy", which may never fire there; data-source and data-subject stay on every picture):
+<picture data-phone-fill><source media="(max-width: 639px)" srcset="assets/img/photo-f22121932-780x975.webp 780w" sizes="100vw"><img src="assets/img/photo-f22121932.webp" srcset="assets/img/photo-f22121932-500.webp 500w, assets/img/photo-f22121932-960.webp 960w, assets/img/photo-f22121932-1280.webp 1280w, assets/img/photo-f22121932.webp 1800w" sizes="100vw" width="1800" height="2609" alt="Beauty salon interior by Gary Berkovich (Winnetka, Illinois)" fetchpriority="high" decoding="async" data-source="stand-in" data-subject="stand-in"></picture>  <!-- full-bleed (hero--place, hero--photo): <picture class="hero__bg">, a direct child of the section beside its .wrap; in a frame (.hero__media): as printed -->
+<img src="assets/img/photo-f48893467.webp" srcset="assets/img/photo-f48893467-500.webp 500w, assets/img/photo-f48893467-960.webp 960w, assets/img/photo-f48893467.webp 1280w" sizes="(max-width: 639px) 223vw, (max-width: 1023px) 100vw, 50vw" width="1280" height="719" alt="HSY- Folded Towels" loading="lazy" decoding="async" data-source="stand-in" data-subject="stand-in">
+<img src="assets/img/photo-f196430970.webp" srcset="assets/img/photo-f196430970-500.webp 500w, assets/img/photo-f196430970-960.webp 960w, assets/img/photo-f196430970.webp 1280w" sizes="(max-width: 639px) 188vw, (max-width: 1023px) 100vw, 50vw" width="1280" height="853" alt="Scissors and comb placed on a wooden surface in a grooming area in a salon during the day" loading="lazy" decoding="async" data-source="stand-in" data-subject="stand-in">
+<img src="assets/img/photo-f1472591.webp" srcset="assets/img/photo-f1472591-500.webp 500w, assets/img/photo-f1472591-960.webp 960w, assets/img/photo-f1472591.webp 1280w" sizes="(max-width: 639px) 179vw, (max-width: 1023px) 100vw, 50vw" width="1280" height="895" alt="Roundhairbrush" loading="lazy" decoding="async" data-source="stand-in" data-subject="stand-in">
+<img src="assets/img/photo-f43542117.webp" srcset="assets/img/photo-f43542117-500.webp 500w, assets/img/photo-f43542117-960.webp 960w, assets/img/photo-f43542117.webp 1280w" sizes="(max-width: 639px) 166vw, (max-width: 1023px) 100vw, 50vw" width="1280" height="962" alt="Hair straightener TTH2510 by Tescom (2015-09-19)" loading="lazy" decoding="async" data-source="stand-in" data-subject="stand-in">
+<img src="assets/img/photo-f65043928-500.webp" srcset="assets/img/photo-f65043928-500.webp 500w" sizes="(max-width: 639px) 166vw, (max-width: 1023px) 100vw, 50vw" width="500" height="376" alt="Bigoudis 03" loading="lazy" decoding="async" data-source="stand-in" data-subject="stand-in">
+<img src="assets/img/photo-f16023893.webp" srcset="assets/img/photo-f16023893-500.webp 500w, assets/img/photo-f16023893-960.webp 960w, assets/img/photo-f16023893.webp 1280w" sizes="(max-width: 639px) 188vw, (max-width: 1023px) 100vw, 50vw" width="1280" height="853" alt="Stacks-of-gym-towels-on-wood-bench" loading="lazy" decoding="async" data-source="stand-in" data-subject="stand-in">
+<img src="assets/img/photo-f98767799-960.webp" srcset="assets/img/photo-f98767799-500.webp 500w, assets/img/photo-f98767799-960.webp 960w" sizes="(max-width: 639px) 166vw, (max-width: 1023px) 100vw, 50vw" width="960" height="722" alt="Barber Bros Co, Isle of Capri, Queensland 05" loading="lazy" decoding="async" data-source="stand-in" data-subject="stand-in">
+<img src="assets/img/photo-f115346686.webp" srcset="assets/img/photo-f115346686-500.webp 500w, assets/img/photo-f115346686-960.webp 960w, assets/img/photo-f115346686.webp 1280w" sizes="(max-width: 1023px) 100vw, 50vw" width="1280" height="1707" alt="Hooded dryer for hair drying at hair salon 2" loading="lazy" decoding="async" data-source="stand-in" data-subject="stand-in">
+<img src="assets/img/photo-f130655743-500.webp" srcset="assets/img/photo-f130655743-500.webp 500w" sizes="(max-width: 1023px) 100vw, 50vw" width="500" height="877" alt="Shelf with various hair colours (hair dyes) in a hairdresser shop in Germany (2023) No.2" loading="lazy" decoding="async" data-source="stand-in" data-subject="stand-in">
+<img src="assets/img/photo-f80527912.webp" srcset="assets/img/photo-f80527912-500.webp 500w, assets/img/photo-f80527912-960.webp 960w, assets/img/photo-f80527912.webp 1280w" sizes="(max-width: 639px) 188vw, (max-width: 1023px) 100vw, 50vw" width="1280" height="853" alt="Makeup weapons Brushes" loading="lazy" decoding="async" data-source="stand-in" data-subject="stand-in">
+<img src="assets/img/photo-f20125790.webp" srcset="assets/img/photo-f20125790-500.webp 500w, assets/img/photo-f20125790-960.webp 960w, assets/img/photo-f20125790.webp 1280w" sizes="(max-width: 639px) 166vw, (max-width: 1023px) 100vw, 50vw" width="1280" height="962" alt="Haarspangen" loading="lazy" decoding="async" data-source="stand-in" data-subject="stand-in">
+<img src="assets/img/photo-f112913803.webp" srcset="assets/img/photo-f112913803-500.webp 500w, assets/img/photo-f112913803-960.webp 960w, assets/img/photo-f112913803.webp 1280w" sizes="(max-width: 639px) 188vw, (max-width: 1023px) 100vw, 50vw" width="1280" height="853" alt="Hairbrush Macro (35985995435)" loading="lazy" decoding="async" data-source="stand-in" data-subject="stand-in">
+
+/home/user/-nternet-Xray/products/2026-12-13/besir-site/assets/img/credits.json
+once the page's markup uses these files (credits reads the page for them, so not before): node /home/user/-nternet-Xray/.claude/skills/taste-skill/scripts/photos.mjs credits --out /home/user/-nternet-Xray/products/2026-12-13/besir-site prints the footer credits for the photographs it uses
