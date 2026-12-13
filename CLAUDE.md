@@ -44,6 +44,9 @@ Her günlük çalışmada:
 
 Skill'ler Skill aracıyla gerçekten çağrılır; script puanları rapora yazılır. Kaynaklar: `.claude/skills/SOURCES.md`.
 
+## Tasarım kuralları
+Her demo site `ops/design-rules.md` kurallarına göre yapılır (tasarım sistemi → font → metin rehberi → önce hero → inceleme). Bu kurallar taste-skill'in yer (place) kurallarıyla çelişirse `ops/design-rules.md` geçerlidir.
+
 ## Strateji
 `ops/strategy.md` — yerel işletmelere demo-önce web sitesi satışı.
 
