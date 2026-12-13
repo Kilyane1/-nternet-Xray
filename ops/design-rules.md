@@ -81,3 +81,26 @@ alınamadı; aşağıdaki A bölümü videoyu özetleyen sayfalardan doğrulanab
     - **Kontrol:** 1440 ve 390 px ekran görüntüsünde üst çubukta ve altbilgide bak; nesne 16 px'te seçilmiyorsa
       sadeleştir. Örnekler: Ustalar (kiremit mühür, başak), Arzum (zeytin mühür, makas), Beşir (petrol ayna, fön).
     - `python3 ops/scripts/logo_check.py <site-klasörü>` FAIL veriyorsa demo yayına gitmez.
+22. **Müşteri yorumları ve güven önde** (Eray geri bildirimi, 2026-12-13: "demolarda müşterilerimin yorumlarını
+    öne çıkar", örnek: locamgayrimenkul.com ve mrdproje.com). Ziyaretçi ilk kaydırmada işletmeye neden
+    güveneceğini görmeli. Örnek sitelerden yalnızca tasarım dili alınır; metin, logo, görsel kopyalanmaz.
+    - **Güven bandı hero'nun hemen altında** (mrdproje "Rakamlarla MRD" düzeni): 3–4 gerçek sayı; Google/Yandex
+      puanı (ör. 4,8 ★), yorum sayısı ve kaynağı ("Google'da 126 yorum"), açılış yılı / kaç yıldır hizmette,
+      bir iş sayısı. Büyük rakam (başlık fontu, vurgu rengi), altında küçük etiket, aralarında ince ayırıcı;
+      telefonda 2×2. Bilinmeyen sayı yazılmaz, bant 2 sayıyla da kurulabilir.
+    - **Yorum bölümü sayfanın üst yarısında** (en geç 2. ya da 3. bölüm, hizmetlerden önce ya da hemen sonra):
+      `<section id="yorumlar">`. Locam'daki gibi tek büyük yorum kartı + önceki/sonraki okları, ya da 3 kart:
+      5 yıldız, iri tırnak işareti, 20–28 px alıntı, kişinin adı ve baş harfiyle soyadı ("Ayşe K."),
+      kaynak ve tarih ("Google · Ekim 2026"). Bölüm başlığının üstünde küçük etiket satırı ("MÜŞTERİ YORUMLARI"),
+      başlıkta tek vurgu renkli kelime.
+    - **Yorumlar gerçek olur** (kural 19): işletmenin Google/Yandex sayfasından seçilmiş, kısaltılmış ama
+      anlamı değiştirilmemiş 3–6 yorum; kaynak her kartta yazılır, Google profiline "Tüm yorumlar" bağlantısı
+      eklenir. Yorum bulunamazsa uydurulmaz: bölüm "İşletmeye sorulacak: yorumlar" notuyla rapora yazılır ve
+      demoda güven bandı tek başına kalır.
+    - **Yüz fotoğrafı yok:** stok portre ya da yapay yüz konmaz; kişinin baş harfi vurgu rengi dairede durur.
+      Yanına bir görsel gerekiyorsa işletmenin kendi mekân/ürün fotoğrafı kullanılır.
+    - **Örnek sitelerden alınan diğer düzenler:** hero'da küçük etiket satırı + kalın büyük başlık (tek kelime
+      vurgu renginde); birincil dolu buton (WhatsApp simgeli "Teklif / Randevu İsteyin") + ikincil çerçeveli
+      buton; üst çubukta telefon hap butonu; sağ altta sabit WhatsApp butonu; numaralı adımlar ("01–04");
+      sayfa sonunda telefon + WhatsApp iletişim şeridi. Kalite çıtası kural 12'deki demolar ve bu iki sitedir.
+    - `python3 ops/scripts/review_check.py <site-klasörü>` FAIL veriyorsa demo yayına gitmez.

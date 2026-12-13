@@ -45,7 +45,7 @@ Her günlük çalışmada:
 Skill'ler Skill aracıyla gerçekten çağrılır; script puanları rapora yazılır. Kaynaklar: `.claude/skills/SOURCES.md`.
 
 ## Tasarım kuralları
-Her demo site `ops/design-rules.md` kurallarına göre yapılır (tasarım sistemi → font → metin rehberi → önce hero → inceleme). Bu kurallar taste-skill'in yer (place) kurallarıyla çelişirse `ops/design-rules.md` geçerlidir. Özellikle: taste-skill'in dağıttığı `mark` işaretleri (data-mark, mark--initial) kullanılmaz; amblem kural 21'e göre işletmeye özgü çizilir ve yayından önce `ops/scripts/logo_check.py` çalıştırılır.
+Her demo site `ops/design-rules.md` kurallarına göre yapılır (tasarım sistemi → font → metin rehberi → önce hero → inceleme). Bu kurallar taste-skill'in yer (place) kurallarıyla çelişirse `ops/design-rules.md` geçerlidir. Özellikle: taste-skill'in dağıttığı `mark` işaretleri (data-mark, mark--initial) kullanılmaz; amblem kural 21'e göre işletmeye özgü çizilir ve yayından önce `ops/scripts/logo_check.py` çalıştırılır. Kural 22: işletmenin gerçek müşteri yorumları ve güven sayıları (puan, yorum sayısı, yıl) hero'nun hemen altında ve sayfanın üst yarısında gösterilir, uydurulmaz; yayından önce `ops/scripts/review_check.py` de çalıştırılır.
 
 ## Strateji
 `ops/strategy.md` — yerel işletmelere demo-önce web sitesi satışı.
