@@ -5,8 +5,8 @@
     "sifirlanma": "Çarşamba 12:59 (Europe/Istanbul)",
     "son_bilinen_yuzde": 25,
     "son_bilinen_zaman": "2026-12-11T13:09+03:00",
-    "ajanlara_ayrilan_ust_sinir_yuzde": 60,
-    "not": "Eray'ın kendi kullanımı için pay bırakılır: ajanlar haftalığı en fazla %60'a kadar götürür, kesin durma %90."
+    "ajanlara_ayrilan_ust_sinir_yuzde": 90,
+    "not": "Eray'ın kendi kullanımı için pay bırakılır: ajanlar haftalığı %90'a kadar kullanabilir, %90'da kesin durur (Eray 2026-12-13 kararı)."
   },
   "oturum_5_saat": {
     "sifirlanma": "5 saatlik pencere; 2026-12-11 için 17:29",

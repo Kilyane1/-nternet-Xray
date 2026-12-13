@@ -18,7 +18,7 @@ Her günlük çalışmada:
 ## Bütçe kuralları (%90 kuralı)
 - Durum dosyası: `ops/budget.json` (Drive bağlantısı dosya içeriğini güncelleyemediği için repoda).
 - Gerçek plan limitleri: haftalık limit Çarşamba 12:59'da (İstanbul) sıfırlanır, oturum limiti 5 saatlik.
-- Ajanlar haftalığı en fazla %60'a kadar kullanır, kesin durma %90. Claude limit uyarısı gelirse kaydet ve dur.
+- Ajanlar haftalığı %90'a kadar kullanabilir; %90'da kesin durur. Claude limit uyarısı gelirse kaydet ve dur.
 - Şüphedeysen daha az çalış: bütçe tasarrufu varsayılandır.
 
 ## Kesin sınırlar (asla yapılmaz)
