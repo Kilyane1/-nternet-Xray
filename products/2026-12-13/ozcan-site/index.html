@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="tr" data-type="place" data-radius="sharp" data-buttons="block" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Özcan Pansiyon: Karasu’da denize sıfır pansiyon</title>
+<meta name="description" content="Doğu Karadeniz Caddesi’nde, kumsalın karşısında bir pansiyon. Kahvaltı, Wi-Fi, bahçe ve gece gündüz açık resepsiyon; oda sormak için WhatsApp’tan yazın.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Özcan Pansiyon: Karasu’da denize sıfır pansiyon">
+<meta property="og:description" content="Doğu Karadeniz Caddesi’nde, kumsalın karşısında. Oda sormak için WhatsApp’tan yazın.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f4efe5">
+<!-- <link rel="canonical" href="https://[işletmenin alan adı]/"> alan adı belli olunca -->
+<meta name="site-kind" content="other">
+<meta name="page-type" content="place">
+<meta name="page-kind" content="place">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LodgingBusiness","name":"Özcan Pansiyon","alternateName":"Karasu Özcan Hotel","description":"Karasu'da Doğu Karadeniz Caddesi üzerinde, denize sıfır pansiyon. Kahvaltı, Wi-Fi, 24 saat açık resepsiyon ve bahçe.","address":{"@type":"PostalAddress","streetAddress":"Aziziye Mah., Doğu Karadeniz Cd. No:164","addressLocality":"Karasu","addressRegion":"Sakarya","addressCountry":"TR"},"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Wi-Fi","value":true},{"@type":"LocationFeatureSpecification","name":"Kahvaltı","value":true},{"@type":"LocationFeatureSpecification","name":"24 saat açık resepsiyon","value":true},{"@type":"LocationFeatureSpecification","name":"Bahçe","value":true}],"petsAllowed":false}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400..600&family=Jost:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #f4efe5; --p-surface: #e7dfcf; --p-ink: #29251e; --p-muted: #675e51;
+  --p-accent: #8c6418; --p-accent-ink: #ffffff; --p-action: #8c6418; --p-action-ink: #ffffff;
+  --p-inv-bg: #29251e; --p-inv-surface: #35312a; --p-inv-ink: #f4efe5; --p-inv-muted: #a09b92;
+  --p-inv-accent: #f4efe5; --p-inv-accent-ink: #29251e; --p-inv-action: #f4efe5; --p-inv-action-ink: #29251e;
+  --font-display: "EB Garamond", Georgia, serif;
+  --font-text: "Jost", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.012em;
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script src="assets/backgrounds/backgrounds.js"></script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/photo-chapters/moment.js">
+<!-- sayfa CSS'i: yalnızca kitin vermediği yerleşim (oda satırı, detay şeridi, yazı anı, kapanış bandı) -->
+<style>
+  html, body { overflow-x: clip; }
+  :root[data-type="place"] { --t-h2: clamp(28px, 1.4vw + 20px, 40px); }
+  @media (min-width: 1024px) { .hero--place { --photo: min(680px, 60svh); } }
+  .wordmark { font-family: var(--font-display); font-weight: var(--display-weight); letter-spacing: var(--display-tracking); }
+  /* yazı anı: adres büyük, sol çizgide */
+  .type-moment { margin: 0; font: var(--display-weight) clamp(44px, 6vw, 88px)/1.02 var(--font-display); letter-spacing: -0.03em; }
+  .type-moment a { color: inherit; text-decoration: none; }
+  #konum .visit-split { margin-top: var(--s-7); }
+  #konum .pl-photo { --pl-head: 270px; }
+  .visit--card .t-label { color: var(--muted); }
+  /* odalar: side — başlık ilk hücre, üç oda span-3 */
+  #odalar .side-head { align-self: stretch; display: grid; gap: var(--s-4); align-content: start; }
+  #odalar .side-head p { color: var(--ink); }
+  #odalar .tile--portrait { --tile-ratio: 2 / 3; }
+  #odalar .tile__cta { font-weight: 500; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--line-strong); }
+  /* kahvaltı: strip — üç grup span-4, altında dört 1:1 detay */
+  .strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s-5); margin: var(--s-7) 0 0; padding: 0; list-style: none; }
+  .strip figure { margin: 0; overflow: clip; border-radius: var(--r-lg); background: var(--surface); }
+  .strip img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; }
+  #kahvalti .group-label { margin: 0 0 var(--s-3); }
+  #kahvalti .rows__value { font-variant-numeric: tabular-nums; }
+  @media (max-width: 1023px) and (min-width: 640px) { .strip { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s-3); } }
+  @media (max-width: 639px) {
+    #odalar .grid > .tile { grid-column: 1 / -1; }
+    #odalar .tile--portrait { --tile-ratio: 1.2; }
+    #odalar > .wrap.grid { row-gap: var(--s-7); }
+    .closing .closing__links .footer__col { grid-column: 1 / -1; }
+  }
+  @media (max-width: 639px) { .strip { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-3); } }
+  .head-row { align-items: start; }
+  .head-row > * { margin: 0; }
+  @media (max-width: 1023px) { .head-row { row-gap: var(--s-4); } }
+  /* konum: telefonda satırlar iki yana yaslı, boşluk kalmasın */
+  @media (max-width: 639px) {
+    #konum .visit__rows > li { flex-direction: row; align-items: center; justify-content: space-between; }
+    #konum .visit__rows > li > :last-child { text-align: right; }
+    #konum .hours { grid-template-columns: minmax(0, 1fr) auto; }
+    #konum .hours dd { text-align: right; }
+  }
+  /* rezervasyon formu */
+  #rezervasyon .form { grid-template-columns: minmax(0, 1fr); background: var(--p-surface); padding: var(--s-7); display: grid; gap: var(--s-4); }
+  #rezervasyon .form-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-4); }
+  @media (max-width: 639px) {
+    #rezervasyon .head-row > p { display: none; }
+    #rezervasyon .head-row + .grid { margin-top: var(--s-4) !important; }
+    #rezervasyon .form__status:empty { display: none; }
+    #rezervasyon .form { padding: var(--s-4); gap: var(--s-3); }
+    #rezervasyon .form-pair { gap: var(--s-3); }
+    #rezervasyon .pl-photo > img { aspect-ratio: 1.9; }
+  }
+  /* kapanış bandı: beyaz yazı 7:1 için koyu aşı */
+  :root { --p-accent-deep: #6e4c10; }
+  .closing.ground-brand { --p-accent: var(--p-accent-deep); }
+  .closing .foot-brand .wordmark { font-size: 28px; color: var(--ink); text-decoration: none; }
+  .closing .footer__col h3 { font: 500 var(--t-label)/1.2 var(--font-text); color: var(--muted); margin: 0 0 var(--s-3); }
+  .closing .footer__col p, .closing .footer__col li { margin: 0; color: var(--ink); }
+  .closing .footer__col ul { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-1); }
+  .closing .footer__legal { align-items: center; }
+  .closing .footer__legal .credits-link { flex-basis: auto; }
+  @media (min-width: 1024px) { .closing .footer__legal { flex-wrap: nowrap; } }
+</style>
+</head>
+<body>
+<!-- type: place (guesthouse)
+     deal: hero place (never dealt), nav nav-split, footer footer-columns (ops/design-rules.md kural 18 düzeninde),
+     close close-photo on colour-band (.ground-brand), rhythm colour-band, buttons block, mark petal (not used:
+     design-rules kural 13 — yazı logo), offer composition strip, place composition story (not used: the place is
+     the photo-chapters section), type moment address, rooms layout side.
+     palette limewash-ochre, type garamond, radius sharp.
+     moments: photo-chapters in #sahil (Eray's requirement over the dealt word-highlight): the walk from the
+     street to the beach, told in three photographs. -->
+
+<header class="nav nav--split">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">İçeriğe geç</a>
+    <a class="nav__logo wordmark" href="#top">Özcan Pansiyon</a>
+    <nav class="nav__links" aria-label="Ana menü">
+      <div class="nav__item">
+        <a class="nav__link" href="#odalar">Odalar <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <a class="menu-card span-4" href="#odalar">
+              <div class="panel"><img class="frame__img" src="assets/img/photo-f167353034-500.webp" alt="Pencere önünde çift kişilik yatak, sabah ışığı"></div>
+              <span class="t-card">Çift kişilik oda</span>
+              <span class="t-small muted">Fiyat için yazın</span>
+            </a>
+            <a class="menu-card span-4" href="#odalar">
+              <div class="panel"><img class="frame__img" src="assets/img/photo-f195256277-500.webp" alt="Pencereli bir odada yan yana iki tek yatak"></div>
+              <span class="t-card">İki tek yataklı oda</span>
+              <span class="t-small muted">Fiyat için yazın</span>
+            </a>
+            <a class="menu-card span-4" href="#odalar">
+              <div class="panel"><img class="frame__img" src="assets/img/photo-f189521326-500.webp" alt="Geniş pencereli, oturma köşeli aydınlık bir oda"></div>
+              <span class="t-card">Üç kişilik oda</span>
+              <span class="t-small muted">Fiyat için yazın</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="#kahvalti">Kahvaltı</a></div>
+      <div class="nav__item"><a class="nav__link" href="#sahil">Sahil</a></div>
+      <div class="nav__item"><a class="nav__link" href="#konum">Konum</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="#rezervasyon">WhatsApp’tan oda sor</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menü"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--place" data-enter aria-labelledby="hero-h">
+    <picture class="hero__bg" data-phone-fill style="--ly-pos: 50% 62%"><source media="(max-width: 639px)" srcset="assets/img/photo-f106396678-780x975.webp 780w" sizes="100vw"><img src="assets/img/photo-f106396678.webp" srcset="assets/img/photo-f106396678-500.webp 500w, assets/img/photo-f106396678-960.webp 960w, assets/img/photo-f106396678-1280.webp 1280w, assets/img/photo-f106396678.webp 1920w" sizes="100vw" width="1920" height="1444" alt="Gün batımında Karasu kumsalına vuran sakin dalgalar" fetchpriority="high" decoding="async" data-source="stand-in" data-subject="Karasu kumsalı"></picture>
+    <div class="wrap"><div class="hero-text">
+      <div class="hero__text">
+        <h1 id="hero-h">Karasu’da denize sıfır pansiyon</h1>
+        <p class="hero__lead">Doğu Karadeniz Caddesi’nde, kumsalın karşısında. Resepsiyon 24 saat açık.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="#rezervasyon">WhatsApp’tan oda sor<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="konum" data-place="visit" aria-labelledby="konum-h">
+    <div class="wrap">
+      <h2 id="konum-h">Pansiyonun adresi</h2>
+      <p class="type-moment">Doğu Karadeniz Caddesi, Karasu</p>
+      <div class="grid grid--top visit-split">
+        <div class="visit visit--card span-6">
+          <div class="visit__cols">
+            <div class="visit__col stack-4">
+              <address class="visit__address">Aziziye Mah., Doğu Karadeniz Cd. No:164<br>Karasu / Sakarya</address>
+              <a class="link" href="https://www.openstreetmap.org/search?query=Do%C4%9Fu%20Karadeniz%20Caddesi%20Aziziye%20Karasu">Yol tarifi al</a>
+            </div>
+            <div class="visit__col">
+              <p class="t-label">Resepsiyon</p>
+              <dl class="hours"><dt>Her gün</dt><dd>24 saat açık</dd></dl>
+            </div>
+          </div>
+          <ul class="visit__rows">
+            <!-- işletmenin numarası eklenecek -->
+            <li><span>Telefon</span><a class="link" href="tel:+905550000000" data-assumed>0555 000 00 00</a></li>
+            <li><span>Kumsal</span><span>Caddenin karşısında</span></li>
+          </ul>
+        </div>
+        <figure class="pl-photo pl-photo--end span-6 start-7" style="--pl-r: 1.3333"><img src="assets/img/photo-f202049958.webp" srcset="assets/img/photo-f202049958-500.webp 500w, assets/img/photo-f202049958-960.webp 960w, assets/img/photo-f202049958.webp 1280w" sizes="(max-width: 1023px) 100vw, 50vw" width="1280" height="962" alt="Tepeden görülen uzun kumsal ve Karadeniz kıyısı, akşamüstü" loading="lazy" decoding="async" data-source="stand-in" data-subject="kıyı"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="odalar" aria-labelledby="odalar-h">
+    <div class="wrap grid grid--top">
+      <div class="side-head span-3">
+        <h2 id="odalar-h">Pansiyonun odaları</h2>
+        <p>Giriş <span data-assumed>14:00</span>, çıkış <span data-assumed>12:00</span>. Boş oda ve fiyatı resepsiyon WhatsApp’tan yazar.</p>
+      </div>
+      <a class="tile tile--portrait span-3" href="#oda-formu" data-oda="Çift kişilik oda">
+        <div class="tile__media"><img src="assets/img/photo-f167353034-960.webp" width="960" height="722" alt="Pencere önünde çift kişilik yatak, sabah ışığı" loading="lazy" decoding="async" data-source="stand-in" data-subject="oda"></div>
+        <div class="tile__head"><h3 data-assumed>Çift kişilik oda</h3></div>
+        <p class="tile__facts">İki kişi, bir büyük yatak</p>
+        <p>Fiyat için yazın</p>
+        <span class="tile__cta">Bu odayı sor</span>
+      </a>
+      <a class="tile tile--portrait span-3" href="#oda-formu" data-oda="İki tek yataklı oda">
+        <div class="tile__media"><img src="assets/img/photo-f195256277-960.webp" width="960" height="640" alt="Pencereli bir odada yan yana iki tek yatak" loading="lazy" decoding="async" data-source="stand-in" data-subject="oda"></div>
+        <div class="tile__head"><h3 data-assumed>İki tek yataklı oda</h3></div>
+        <p class="tile__facts">İki kişi, ayrı yataklar</p>
+        <p>Fiyat için yazın</p>
+        <span class="tile__cta">Bu odayı sor</span>
+      </a>
+      <a class="tile tile--portrait span-3" href="#oda-formu" data-oda="Üç kişilik oda">
+        <div class="tile__media"><img src="assets/img/photo-f189521326-960.webp" width="960" height="640" alt="Geniş pencereli, oturma köşeli aydınlık bir oda" loading="lazy" decoding="async" data-source="stand-in" data-subject="oda"></div>
+        <div class="tile__head"><h3 data-assumed>Üç kişilik oda</h3></div>
+        <p class="tile__facts">Aileler için, yatak düzenini sorun</p>
+        <p>Fiyat için yazın</p>
+        <span class="tile__cta">Bu odayı sor</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="section" id="kahvalti" aria-labelledby="kahvalti-h">
+    <div class="wrap">
+      <div class="grid head-row">
+        <h2 id="kahvalti-h" class="span-6">Kahvaltı ve pansiyonda olanlar</h2>
+        <p class="span-6 start-7">Pansiyonda otopark yok, evcil hayvan kabul edilmiyor.</p>
+      </div>
+      <div class="grid grid--top" style="margin-top: var(--s-7)">
+        <div class="span-4">
+          <p class="t-label group-label">Sabah</p>
+          <ul class="rows">
+            <li><span class="rows__name">Kahvaltı</span><span class="rows__value">Kontinental</span></li>
+            <li><span class="rows__name">Saati</span><span class="rows__value">Resepsiyonda</span></li>
+            <li><span class="rows__name">Fiyata dahil mi</span><span class="rows__value">Oda ile sorun</span></li>
+          </ul>
+        </div>
+        <div class="span-4">
+          <p class="t-label group-label">Pansiyonda</p>
+          <ul class="rows">
+            <li><span class="rows__name">Resepsiyon</span><span class="rows__value">24 saat</span></li>
+            <li><span class="rows__name">İnternet</span><span class="rows__value">Wi-Fi</span></li>
+            <li><span class="rows__name">Bahçe</span><span class="rows__value">Misafirlere açık</span></li>
+          </ul>
+        </div>
+        <div class="span-4">
+          <p class="t-label group-label">Gelmeden önce</p>
+          <ul class="rows">
+            <li><span class="rows__name">Otopark</span><span class="rows__value">Pansiyonda yok</span></li>
+            <li><span class="rows__name">Evcil hayvan</span><span class="rows__value">Kabul edilmiyor</span></li>
+            <li><span class="rows__name">Giriş ve çıkış</span><span class="rows__value" data-assumed>14:00 / 12:00</span></li>
+          </ul>
+        </div>
+      </div>
+      <ul class="strip">
+        <li><figure><img src="assets/img/photo-f150619111-960.webp" width="960" height="636" alt="Peynir, zeytin, ekmek ve reçellerle kurulmuş kahvaltı masası" loading="lazy" decoding="async" data-source="stand-in" data-subject="kahvaltı"></figure></li>
+        <li><figure><img src="assets/img/photo-f149757598-960.webp" width="960" height="540" alt="Sahanda üç yumurta, yanında domates ve salatalık" loading="lazy" decoding="async" data-source="stand-in" data-subject="kahvaltı" style="object-position: 62% 50%"></figure></li>
+        <li><figure><img src="assets/img/photo-f84820174-960.webp" width="960" height="540" alt="Portakal suyu, zeytin, peynir ve menemenle dolu bir kahvaltı masası" loading="lazy" decoding="async" data-source="stand-in" data-subject="kahvaltı" style="object-position: 40% 70%"></figure></li>
+        <li><figure><img src="assets/img/photo-f10885265-960.webp" width="960" height="1142" alt="İnce belli bardakta çay, tabağında iki kesme şeker" loading="lazy" decoding="async" data-source="stand-in" data-subject="çay"></figure></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- photo-chapters (references/moments.md): the section is the host; its h2 and lead, then three chapters,
+       one photograph each, none used elsewhere on the page -->
+  <section class="section" id="sahil" data-moment="photo-chapters" aria-labelledby="sahil-h">
+    <div class="wrap mo-ph">
+      <div class="mo-ph__head"><h2 id="sahil-h">Doğu Karadeniz Caddesi’nden kumsala</h2><p>Pansiyon denize sıfır: kapıdan çıkıp caddeyi geçince kum başlar.</p></div>
+      <ol class="mo-ph__list">
+        <li class="mo-ph__ch">
+          <figure class="mo-ph__pic"><img src="assets/img/photo-f91151342.webp" alt="Kumsalda denizin getirdiği kütükler, arkada sığ su ve bulutlu gökyüzü" width="1280" height="853"></figure>
+          <h3>Sabah, kahvaltıdan önce</h3>
+          <p>Kıyı boyunca bir yürüyüş. Dönüşte kahvaltı ve bahçede bir çay.</p>
+        </li>
+        <li class="mo-ph__ch">
+          <figure class="mo-ph__pic"><img src="assets/img/photo-f202049968-960.webp" alt="Gün batarken ıslak kuma yayılan Karadeniz dalgaları" width="960" height="1280"></figure>
+          <h3>Akşamüstü, dalganın yanında</h3>
+          <p>Güneş denize inerken kumsaldasınız. Oda birkaç adım geride.</p>
+        </li>
+        <li class="mo-ph__ch">
+          <figure class="mo-ph__pic"><img src="assets/img/photo-f56333545.webp" alt="Bahçede ağaçların altında, tabağında ince belli bardakta çay" width="1280" height="1707" style="object-position: 50% 72%"></figure>
+          <h3>Gün bitince bahçede</h3>
+          <p>Pansiyonun bahçesinde bir çay. Deniz, caddenin hemen öbür yanında.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="rezervasyon" aria-labelledby="rez-h">
+    <div class="wrap">
+      <div class="grid head-row">
+        <h2 id="rez-h" class="span-6">WhatsApp’tan oda sorma formu</h2>
+        <p class="span-6 start-7">Formu doldurun, WhatsApp’ta hazır mesaj açılır. Gönder’e siz basarsınız.</p>
+      </div>
+      <div class="grid grid--top" style="margin-top: var(--s-7)">
+        <!-- işletmenin numarası eklenecek: action ve aşağıdaki betikteki WHATSAPP numarası -->
+        <form class="form span-6" id="oda-formu" action="https://wa.me/905550000000" method="get" data-endpoint="" data-fix="Düzeltilecek alan: {n}" novalidate>
+          <div class="field"><label for="f-ad">Adınız</label>
+            <input id="f-ad" name="ad" type="text" autocomplete="name" required aria-describedby="f-ad-err">
+            <p class="field__error" id="f-ad-err" hidden>Adınızı yazın, resepsiyon size adınızla dönsün.</p></div>
+          <div class="form-pair">
+            <div class="field"><label for="f-giris">Giriş tarihi</label>
+              <input id="f-giris" name="giris" type="text" autocomplete="off" required aria-describedby="f-giris-err">
+              <p class="field__error" id="f-giris-err" hidden>Geleceğiniz günü yazın, ör. 12 Temmuz.</p></div>
+            <div class="field"><label for="f-cikis">Çıkış tarihi</label>
+              <input id="f-cikis" name="cikis" type="text" autocomplete="off" required aria-describedby="f-cikis-err">
+              <p class="field__error" id="f-cikis-err" hidden>Ayrılacağınız günü yazın, ör. 15 Temmuz.</p></div>
+          </div>
+          <div class="form-pair">
+            <div class="field"><label for="f-kisi">Kişi sayısı</label>
+              <input id="f-kisi" name="kisi" type="text" inputmode="numeric" pattern="[0-9]{1,2}" autocomplete="off" required aria-describedby="f-kisi-err">
+              <p class="field__error" id="f-kisi-err" hidden>Kaç kişi kalacağını rakamla yazın.</p></div>
+            <div class="field"><label for="f-not">Not</label>
+              <input id="f-not" name="not" type="text" autocomplete="off"></div>
+          </div>
+          <div class="btn-row"><button class="btn btn--primary" type="submit">WhatsApp’tan oda sor</button></div>
+          <p class="form__status" role="status" data-form-status></p>
+          <p class="t-small muted">Gönder’e bastığınızda mesaj resepsiyona ulaşır.</p>
+        </form>
+        <figure class="pl-photo pl-photo--end span-6 start-7" style="--pl-r: 1.3333; --pl-head: 100px"><img src="assets/img/photo-f162689725-960.webp" srcset="assets/img/photo-f162689725-500.webp 500w, assets/img/photo-f162689725-960.webp 960w" sizes="(max-width: 1023px) 100vw, 50vw" width="960" height="1433" alt="Mavi duvarlı odada açık pencere ve yatağın ucu" loading="lazy" decoding="async" data-source="stand-in" data-subject="oda" style="--pos: 50% 40%"></figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing ground-brand" id="iletisim" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--photo">
+      <div class="section-head--split">
+        <div><h2 id="close-h">Sakarya Nehri’nin denize kavuştuğu Karasu</h2><p class="t-lead">Tarihlerinizi yazın, resepsiyon boş odayı söylesin.</p></div>
+        <!-- işletmenin numarası eklenecek -->
+        <a class="link" href="https://wa.me/905550000000?text=Merhaba%2C%20bo%C5%9F%20odan%C4%B1z%20var%20m%C4%B1%3F" data-assumed>Resepsiyona WhatsApp’tan yaz</a>
+      </div>
+      <div class="close__media"><img src="assets/img/photo-f37957391.webp" width="1280" height="460" alt="Sakarya Nehri’nin yeşil ovada denize doğru kıvrılan yatağı" loading="lazy" decoding="async" data-source="stand-in" data-subject="Sakarya Nehri" style="--pos: 50% 50%"></div>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-3 stack-4 foot-brand">
+          <a class="nav__logo wordmark" href="#top">Özcan Pansiyon</a>
+          <p class="footer__lede">Karasu’da, kumsalın karşısında bir pansiyon.</p>
+        </div>
+        <div class="span-3 footer__col">
+          <h3>Adres</h3>
+          <p>Aziziye Mah., Doğu Karadeniz Cd. No:164<br>Karasu / Sakarya</p>
+          <ul><li><a href="https://www.openstreetmap.org/search?query=Do%C4%9Fu%20Karadeniz%20Caddesi%20Aziziye%20Karasu">Haritada aç</a></li></ul>
+        </div>
+        <div class="span-3 footer__col">
+          <h3>Saatler</h3>
+          <ul><li>Resepsiyon her gün 24 saat</li><li>Giriş <span data-assumed>14:00</span>, çıkış <span data-assumed>12:00</span></li></ul>
+        </div>
+        <div class="span-3 footer__col">
+          <h3>İletişim</h3>
+          <!-- işletmenin numarası eklenecek -->
+          <ul><li><span data-assumed>0555 000 00 00</span></li><li>WhatsApp: aynı numara</li></ul>
+        </div>
+      </div>
+      <div class="footer__legal">
+        <span>Eray Öztürk’ün sizin için hazırladığı örnek tasarım. Fotoğraflar temsilidir, kendi fotoğraflarınızla değişir.</span>
+        <a class="credits-link" href="credits.html">Fotoğraflar: Wikimedia Commons</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<nav class="actionbar" aria-label="Hızlı işlemler">
+  <!-- işletmenin numarası eklenecek -->
+  <a class="btn btn--secondary" href="tel:+905550000000" data-assumed>Ara</a>
+  <a class="btn btn--primary" href="#rezervasyon">WhatsApp’tan oda sor</a>
+</nav>
+
+<script>
+  // WhatsApp mesajı: kit formu denetler; alanlar doluysa hazır mesajla wa.me açılır.
+  // işletmenin numarası eklenecek
+  const WHATSAPP = '905550000000';
+  const form = document.querySelector('#rezervasyon form');
+  document.querySelectorAll('#odalar a.tile[data-oda]').forEach(a => a.addEventListener('click', () => {
+    const not = document.getElementById('f-not');
+    if (not && !not.value) not.value = a.dataset.oda;
+  }));
+  form.addEventListener('submit', e => {
+    if (!form.checkValidity()) return;
+    e.preventDefault();
+    const v = n => form.elements[n].value.trim();
+    const satirlar = [
+      'Merhaba, Özcan Pansiyon için oda sormak istiyorum.',
+      'Ad: ' + v('ad'),
+      'Giriş: ' + v('giris'),
+      'Çıkış: ' + v('cikis'),
+      'Kişi: ' + v('kisi')
+    ];
+    if (v('not')) satirlar.push('Not: ' + v('not'));
+    window.open('https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(satirlar.join('\n')), '_blank', 'noopener');
+  });
+</script>
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+</body>
+</html>
