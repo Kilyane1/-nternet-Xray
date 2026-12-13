@@ -1,0 +1,193 @@
+[
+ {
+  "beat": 0,
+  "t": 0.002,
+  "label": "hook 1",
+  "sfx": "impact"
+ },
+ {
+  "beat": 1,
+  "t": 0.502,
+  "label": "hook 2",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 2,
+  "t": 1.002,
+  "label": "hook 3",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "D6"
+  }
+ },
+ {
+  "beat": 6,
+  "t": 3.002,
+  "label": "phone up",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.5
+  }
+ },
+ {
+  "beat": 8,
+  "t": 4.002,
+  "label": "auto 1",
+  "sfx": "blip",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 8.5,
+  "t": 4.252,
+  "label": "auto 2",
+  "sfx": "blip",
+  "opts": {
+   "pitch": "C6"
+  }
+ },
+ {
+  "beat": 9,
+  "t": 4.502,
+  "label": "auto 3",
+  "sfx": "blip",
+  "opts": {
+   "pitch": "D6"
+  }
+ },
+ {
+  "beat": 9.5,
+  "t": 4.752,
+  "label": "auto 4",
+  "sfx": "blip",
+  "opts": {
+   "pitch": "E6"
+  }
+ },
+ {
+  "beat": 10,
+  "t": 5.002,
+  "label": "auto 5",
+  "sfx": "blip",
+  "opts": {
+   "pitch": "F6"
+  }
+ },
+ {
+  "beat": 11.5,
+  "t": 5.752,
+  "label": "open",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.3,
+   "from": 600,
+   "to": 2400
+  }
+ },
+ {
+  "beat": 12,
+  "t": 6.002,
+  "label": "m1",
+  "sfx": "blip",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 13,
+  "t": 6.502,
+  "label": "b1",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "D6"
+  }
+ },
+ {
+  "beat": 15,
+  "t": 7.502,
+  "label": "m2",
+  "sfx": "blip",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 16,
+  "t": 8.002,
+  "label": "b2",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "E6"
+  }
+ },
+ {
+  "beat": 18,
+  "t": 9.002,
+  "label": "m3",
+  "sfx": "blip",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 19,
+  "t": 9.502,
+  "label": "b3",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "F6"
+  }
+ },
+ {
+  "beat": 22.5,
+  "t": 11.252,
+  "label": "to keywords",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.4
+  }
+ },
+ {
+  "beat": 24,
+  "t": 12.002,
+  "label": "k1",
+  "sfx": "click"
+ },
+ {
+  "beat": 25,
+  "t": 12.502,
+  "label": "k2",
+  "sfx": "click"
+ },
+ {
+  "beat": 26,
+  "t": 13.002,
+  "label": "k3",
+  "sfx": "click"
+ },
+ {
+  "beat": 30,
+  "t": 15.002,
+  "label": "end",
+  "sfx": "impact"
+ },
+ {
+  "beat": 31,
+  "t": 15.502,
+  "label": "handle",
+  "sfx": "bell",
+  "opts": {
+   "pitch": "D6"
+  }
+ },
+ {
+  "beat": 32,
+  "t": 16.002,
+  "label": "cta",
+  "sfx": "tick"
+ }
+]

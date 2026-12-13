@@ -1,0 +1,184 @@
+[
+ {
+  "beat": 0,
+  "t": 0.0009,
+  "label": "hook 1",
+  "sfx": "impact"
+ },
+ {
+  "beat": 1,
+  "t": 0.501,
+  "label": "hook 2",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 2,
+  "t": 1.001,
+  "label": "hook 3",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "D6"
+  }
+ },
+ {
+  "beat": 6,
+  "t": 3.0012,
+  "label": "phone up",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.5
+  }
+ },
+ {
+  "beat": 7,
+  "t": 3.5012,
+  "label": "notif 1",
+  "sfx": "blip",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 8.5,
+  "t": 4.2513,
+  "label": "notif 2",
+  "sfx": "blip",
+  "opts": {
+   "pitch": "D6"
+  }
+ },
+ {
+  "beat": 10,
+  "t": 5.0014,
+  "label": "open chat",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.3,
+   "from": 600,
+   "to": 2400
+  }
+ },
+ {
+  "beat": 11,
+  "t": 5.5014,
+  "label": "m1",
+  "sfx": "blip",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 12.5,
+  "t": 6.2515,
+  "label": "b1",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "D6"
+  }
+ },
+ {
+  "beat": 14,
+  "t": 7.0015,
+  "label": "m2",
+  "sfx": "blip",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 15.5,
+  "t": 7.7516,
+  "label": "b2",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "E6"
+  }
+ },
+ {
+  "beat": 17,
+  "t": 8.5017,
+  "label": "m3",
+  "sfx": "blip",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 18.5,
+  "t": 9.2517,
+  "label": "b3",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "F6"
+  }
+ },
+ {
+  "beat": 20,
+  "t": 10.0018,
+  "label": "m4",
+  "sfx": "blip",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 21.5,
+  "t": 10.7519,
+  "label": "b4",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "D6"
+  }
+ },
+ {
+  "beat": 24,
+  "t": 12.002,
+  "label": "morning",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.5
+  }
+ },
+ {
+  "beat": 25,
+  "t": 12.502,
+  "label": "r1",
+  "sfx": "click"
+ },
+ {
+  "beat": 26,
+  "t": 13.0021,
+  "label": "r2",
+  "sfx": "click"
+ },
+ {
+  "beat": 27,
+  "t": 13.5021,
+  "label": "r3",
+  "sfx": "click"
+ },
+ {
+  "beat": 30,
+  "t": 15.0023,
+  "label": "end",
+  "sfx": "impact"
+ },
+ {
+  "beat": 31,
+  "t": 15.5023,
+  "label": "handle",
+  "sfx": "bell",
+  "opts": {
+   "pitch": "D6"
+  }
+ },
+ {
+  "beat": 32,
+  "t": 16.0023,
+  "label": "cta",
+  "sfx": "tick"
+ }
+]

@@ -61,3 +61,38 @@ Neler yapabiliyorum:
 - WhatsApp botu için işletmenin **WhatsApp Business API** (Meta Business hesabı + doğrulanmış numara) kurulumu gerekir. Mesaj başına Meta ücreti olabilir; fiyat verirken hesaba kat.
 - Instagram DM botu için işletme hesabı + Facebook sayfası bağlantısı gerekir.
 - Yapamayacağın bir özelliği söz verme; ilk müşteride kurulumu kendin test et.
+
+## Diğer reellerin açıklamaları (2026-12-13)
+
+**Reel 2: WhatsApp botu gece 02:00** (`reel-whatsapp`)
+```
+Saat 02:00. Müşteri yazdı, sen uyuyorsun. 😴
+WhatsApp botu cevap veriyor, masayı ayırıyor, adresi gönderiyor.
+Sabah kalktığında rezervasyon hazır.
+
+👉 "BOT" yaz, işletmene nasıl kurulur anlatayım.
+
+#karasu #sakarya #whatsappbot #whatsappbusiness #restoran #kafe #küçükişletme #otomasyon
+```
+
+**Reel 3: QR menü** (`reel-qr-menu`)
+```
+Menü yıprandı, fiyat değişti… yine mi bastıracaksın? 🧾
+QR menüde müşteri okutur, menü telefonunda açılır. Fiyatı telefondan değiştirirsin, anında her masada güncel.
+
+👉 "MENÜ" yaz, işletmene örnek hazırlayayım.
+
+#karasu #sakarya #qrmenü #dijitalmenü #kafe #restoran #pastane #küçükişletme
+```
+
+**Reel 4: Instagram DM botu** (`reel-dm-bot`)
+```
+"Fiyat?" "Fiyat ne?" "Kaç TL?" 📩
+Her gün aynı soruya tek tek mi cevap yazıyorsun? DM botu "fiyat", "adres", "randevu" yazana anında cevap verir.
+
+👉 "DM" yaz, hesabına nasıl kurulur göstereyim.
+
+#karasu #sakarya #instagrambot #dmbot #otomatikcevap #küçükişletme #dijitalpazarlama
+```
+
+Paylaşım sırası önerisi: 2–3 günde bir reel (WhatsApp → QR menü → DM botu).
