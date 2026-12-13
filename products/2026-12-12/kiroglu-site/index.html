@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kıroğlu Emlak · Karasu'da satılık ve kiralık ev, yazlık, arsa</title>
+<meta name="description" content="Karasu İncilli'deki emlak ofisi. Karasu ve Kocaali'de satılık, kiralık daire, yazlık ve arsa. Özcan Kır, Canberk Kır: 0532 492 38 17.">
+<meta name="theme-color" content="#17392c">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=erode@500,600&display=swap" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"RealEstateAgent","name":"Karasu Kıroğlu Emlak","telephone":"+905324923817","address":{"@type":"PostalAddress","streetAddress":"İncilli Mah. 617. Sk. No:3/B","addressLocality":"Karasu","addressRegion":"Sakarya","addressCountry":"TR"},"areaServed":["Karasu","Kocaali"]}</script>
+<style>
+/* tasarım sistemi: DESIGN.md */
+:root{
+  --kum:#f4efe6; --orman:#17392c; --findik:#7a5532; --gunes:#f0b429; --murekkep:#14201b; --kagit:#fffdf8; --soluk:#55605a;
+  --display:"Erode", Georgia, serif; --text:"Switzer", system-ui, sans-serif;
+  --wrap:min(1200px, 100% - 40px); --r:14px; --ease:cubic-bezier(.2,.8,.2,1);
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 17px/1.6 var(--text);color:var(--murekkep);background:var(--kum);padding-bottom:76px}
+@media (min-width:960px){body{padding-bottom:0}}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{width:var(--wrap);margin-inline:auto}
+:focus-visible{outline:3px solid var(--gunes);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--gunes);color:var(--murekkep);padding:10px 14px;z-index:99}
+.skip:focus{left:8px}
+h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.015em;line-height:1.05}
+.ico{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font:600 16px/1 var(--text);text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s var(--ease),background-color .2s var(--ease)}
+.btn:active{transform:scale(.97)}
+.btn--sun{background:var(--gunes);color:var(--murekkep)}
+.btn--sun:hover{background:#f5c351}
+.btn--forest{background:var(--orman);color:#fff}
+.btn--forest:hover{background:#215040}
+.btn--line{border-color:currentColor;background:transparent}
+
+/* üst */
+.top{position:absolute;inset:0 0 auto;z-index:10;color:#fff}
+.top__bar{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.logo{min-height:44px;display:flex;align-items:center;gap:.35em;text-decoration:none;font:600 27px/1 var(--display)}
+.logo small{font:500 15px/1 var(--text);opacity:.85}
+.top nav{display:none;gap:28px;font-weight:500;font-size:15px}
+.top nav a{text-decoration:none;opacity:.9}
+.top nav a:hover{opacity:1}
+.top__tel{display:none;align-items:center;gap:8px;font-weight:600;text-decoration:none}
+@media (min-width:960px){.top nav,.top__tel{display:flex}}
+
+/* hero */
+.hero{position:relative;min-height:min(92svh,860px);display:flex;align-items:flex-end;color:#fff;isolation:isolate}
+.hero picture,.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgb(10 26 20 / .55) 0%,rgb(10 26 20 / .05) 30%,rgb(10 26 20 / .45) 50%,rgb(10 26 20 / .9) 100%)}
+.hero__in{padding:120px 0 40px;display:grid;gap:22px}
+@media (min-width:960px){.hero__in{grid-template-columns:1.2fr .8fr;align-items:end;padding-bottom:64px}}
+.hero h1{font-size:clamp(44px,6.6vw,92px);max-width:13ch}
+.hero p{font-size:19px;max-width:38ch;opacity:.92;margin-top:14px}
+.hero__cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.hero__cta .btn--line{color:#fff}
+.card-office{display:none}
+@media (min-width:960px){.card-office{display:grid}}
+.card-office{background:var(--kagit);color:var(--murekkep);border-radius:var(--r);padding:20px 22px;gap:12px;font-size:16px;box-shadow:0 24px 50px -24px rgb(0 0 0 / .6)}
+.card-office h2{font-size:22px}
+.card-office li{list-style:none;display:flex;gap:10px;align-items:flex-start}
+.card-office ul{padding:0;display:grid;gap:8px}
+.card-office .ico{color:var(--findik);margin-top:3px}
+.card-office b{font-weight:600}
+
+.sec{padding:clamp(72px,10vw,120px) 0}
+.head{display:grid;gap:12px;max-width:660px;margin-bottom:40px}
+.head h2{font-size:clamp(38px,5.2vw,64px);color:var(--orman)}
+.head p{font-size:18px;color:var(--soluk)}
+
+/* bölge seçici */
+.picker{display:grid;gap:24px}
+@media (min-width:960px){.picker{grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}}
+.choices{display:grid;gap:10px}
+.choice{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:center;text-align:left;width:100%;min-height:72px;padding:12px 16px;border-radius:var(--r);border:2px solid #ddd4c4;background:var(--kagit);font:inherit;color:inherit;cursor:pointer;transition:border-color .2s var(--ease),background-color .2s var(--ease)}
+.choice:hover{border-color:var(--findik)}
+.choice[aria-pressed=true]{border-color:var(--orman);background:#fff}
+.choice i{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--kum);color:var(--orman)}
+.choice[aria-pressed=true] i{background:var(--gunes);color:var(--murekkep)}
+.choice b{display:block;font:600 21px/1.15 var(--display)}
+.choice span{font-size:15px;color:var(--soluk)}
+.view{position:relative;border-radius:var(--r);overflow:hidden;background:var(--orman);color:#fff}
+.view img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:opacity .35s var(--ease)}
+.view.is-swapping img{opacity:.2}
+.view__txt{padding:20px 22px 24px;display:grid;gap:12px}
+.view__txt h3{font-size:clamp(26px,3vw,34px)}
+.view__txt p{color:#cfe0d6;max-width:46ch}
+.view__txt .btn{justify-self:start}
+
+/* vitrin */
+.shop{display:grid;gap:16px}
+@media (min-width:760px){.shop{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1080px){.shop{grid-template-columns:repeat(4,1fr)}}
+.listing{background:var(--kagit);border-radius:var(--r);overflow:hidden;border:1px solid #e3dccf;display:flex;flex-direction:column}
+.listing figure{position:relative}
+.listing img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.listing figcaption{position:absolute;top:12px;left:12px;background:var(--orman);color:#fff;font-size:13px;font-weight:600;padding:6px 10px;border-radius:999px}
+.listing div{padding:18px 18px 20px;display:grid;gap:6px;flex:1}
+.listing h3{font-size:24px;color:var(--orman)}
+.listing p{color:var(--soluk);font-size:16px}
+.shop__foot{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between;margin-top:22px;padding:20px 24px;border-radius:var(--r);background:var(--orman);color:#fff}
+.shop__foot p{color:#cfe0d6;max-width:50ch}
+
+/* evini satacaklar */
+.sell{display:grid;gap:28px;align-items:center}
+@media (min-width:960px){.sell{grid-template-columns:1fr 1fr;gap:64px}}
+.sell__pic{border-radius:var(--r);overflow:hidden;aspect-ratio:4/5}
+.sell__pic img{width:100%;height:100%;object-fit:cover}
+.steps{list-style:none;padding:0;display:grid;gap:22px;counter-reset:s;margin-bottom:28px}
+.steps li{display:grid;grid-template-columns:48px 1fr;gap:16px;counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:48px;height:48px;border-radius:50%;border:2px solid var(--orman);color:var(--orman);font:600 20px/1 var(--display)}
+.steps h3{font-size:24px;margin:3px 0 4px;color:var(--orman)}
+.steps p{color:var(--soluk)}
+
+/* talep */
+.ask{background:var(--orman);color:#fff}
+.ask .head h2{color:#fff}
+.ask .head p{color:#cfe0d6}
+.ask__grid{display:grid;gap:36px}
+@media (min-width:960px){.ask__grid{grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}}
+.form{background:var(--kagit);color:var(--murekkep);border-radius:var(--r);padding:clamp(22px,4vw,36px);display:grid;gap:18px}
+.form fieldset{border:0;padding:0}
+.form legend,.form label{display:block;font-weight:600;font-size:15px;margin-bottom:8px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg label{min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border-radius:999px;border:1.5px solid #d6cdbd;font-weight:500;cursor:pointer;margin:0}
+.seg input:checked+label{background:var(--orman);border-color:var(--orman);color:#fff}
+.seg input:focus-visible+label{outline:3px solid var(--gunes);outline-offset:2px}
+.form input[type=text],.form select{width:100%;min-height:52px;border:1.5px solid #d6cdbd;border-radius:10px;padding:0 14px;font:400 17px var(--text);background:#fff;color:var(--murekkep)}
+.form input:focus,.form select:focus{outline:none;border-color:var(--orman);box-shadow:0 0 0 3px rgb(23 57 44 / .2)}
+.two{display:grid;gap:14px}
+@media (min-width:560px){.two{grid-template-columns:1fr 1fr}}
+.hint{font-size:14px;color:var(--soluk);margin-top:6px}
+.err{color:#b3261e;font-size:14px;margin-top:6px}
+.form .btn{width:100%}
+.office{display:grid;gap:16px;align-content:start}
+.office ul{list-style:none;padding:0;display:grid;gap:14px}
+.office li{display:flex;gap:12px}
+.office .ico{color:var(--gunes);margin-top:3px}
+.office li b{display:block;font-weight:600}
+.office li span{color:#cfe0d6}
+.office__links{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.office__links .btn--line{color:#fff}
+
+/* alt */
+.foot{background:var(--murekkep);color:#fff;padding:60px 0 36px;overflow:hidden}
+.foot__word{font:600 clamp(96px,23vw,320px)/.95 var(--display);letter-spacing:-.04em;color:var(--gunes);margin-bottom:24px}
+.foot__row{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;font-size:14px;color:#b5c0ba;border-top:1px solid #2c3a33;padding-top:22px}
+.foot__row a{display:inline-block;padding:12px 0}
+
+.bar{position:fixed;inset:auto 0 0;z-index:20;display:grid;grid-template-columns:1fr 1.3fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgb(23 57 44 / .96);backdrop-filter:blur(10px)}
+.bar .btn{min-height:50px;padding:0 12px}
+.bar .btn--line{color:#fff}
+@media (min-width:960px){.bar{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+  <symbol id="i-wave" viewBox="0 0 24 24"><path d="M2 15c3 0 3-2 6-2s3 2 6 2 3-2 6-2M2 19c3 0 3-2 6-2s3 2 6 2 3-2 6-2"/><circle cx="17" cy="6" r="3"/></symbol>
+  <symbol id="i-shop" viewBox="0 0 24 24"><path d="M4 9l2-5h12l2 5"/><path d="M4 9v11h16V9M4 9h16"/><path d="M10 20v-6h4v6"/></symbol>
+  <symbol id="i-tree" viewBox="0 0 24 24"><path d="M12 3l6 9h-4l4 6H6l4-6H6z"/><path d="M12 18v3"/></symbol>
+</svg>
+<a class="skip" href="#icerik">İçeriğe geç</a>
+<header class="top">
+  <div class="wrap top__bar">
+    <a class="logo" href="#" aria-label="Kıroğlu Emlak, sayfa başı">Kıroğlu<small>Emlak</small></a>
+    <nav aria-label="Sayfa"><a href="#bolge">Bölge</a><a href="#portfoy">Portföy</a><a href="#satacaklar">Evini satacaklar</a><a href="#talep">Talep</a></nav>
+    <a class="top__tel" href="tel:+905324923817"><svg class="ico"><use href="#i-phone"/></svg>0532 492 38 17</a>
+  </div>
+</header>
+
+<main id="icerik">
+  <section class="hero" aria-labelledby="hero-h">
+    <picture>
+      <source media="(max-width: 699px)" srcset="assets/img/photo-f106396678-780x975.webp">
+      <img src="assets/img/photo-f106396678-1280.webp" alt="Gün batımında Karasu sahilinde kumsala vuran dalgalar" fetchpriority="high">
+    </picture>
+    <div class="wrap hero__in">
+      <div>
+        <h1 id="hero-h">Karasu'da ev, yazlık ve arsa</h1>
+        <p>17 yıldır İncilli'deki ofisimizden Karasu ve Kocaali'de satıyor, kiralıyoruz. Ne aradığınızı söyleyin, ilanları aynı gün gönderelim.</p>
+        <div class="hero__cta">
+          <a class="btn btn--sun" href="#talep">Ev talebi bırakın</a>
+          <a class="btn btn--line" href="tel:+905324923817">Ofisi arayın</a>
+        </div>
+      </div>
+      <aside class="card-office" aria-labelledby="ofis-h">
+        <h2 id="ofis-h">İncilli'deki ofis</h2>
+        <ul>
+          <li><svg class="ico"><use href="#i-pin"/></svg><span>İncilli Mah. 617. Sk. No:3/B, Karasu</span></li>
+          <li><svg class="ico"><use href="#i-user"/></svg><span><b>Özcan Kır</b> ve <b>Canberk Kır</b></span></li>
+          <li><svg class="ico"><use href="#i-clock"/></svg><span>Pzt – Cmt 09:00 – 19:00, pazar randevuyla</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="sec" id="bolge" aria-labelledby="bolge-h">
+    <div class="wrap">
+      <div class="head"><h2 id="bolge-h">Nerede yaşamak istersiniz?</h2><p>Birini seçin, o bölgeyi formda sizin için işaretleyelim.</p></div>
+      <div class="picker">
+        <div class="choices" role="group" aria-label="Bölge seçimi">
+          <button class="choice" type="button" aria-pressed="true" data-key="sahil"><i><svg class="ico"><use href="#i-wave"/></svg></i><span><b>Denize yürüme mesafesi</b><span>Sahil tarafı, yazlık ve daireler</span></span></button>
+          <button class="choice" type="button" aria-pressed="false" data-key="carsi"><i><svg class="ico"><use href="#i-shop"/></svg></i><span><b>Çarşıya yakın</b><span>Okula, pazara, hastaneye yürüyerek</span></span></button>
+          <button class="choice" type="button" aria-pressed="false" data-key="koy"><i><svg class="ico"><use href="#i-tree"/></svg></i><span><b>Bahçeli ve sakin</b><span>Kocaali tarafı, müstakil ev ve arsa</span></span></button>
+        </div>
+        <div class="view" aria-live="polite">
+          <img id="viewImg" src="assets/img/photo-f109533263-960.webp" alt="Karadeniz kıyısında kumsala vuran beyaz köpüklü dalgalar" loading="lazy">
+          <div class="view__txt">
+            <h3 id="viewH">Sabah kahvesi deniz sesiyle</h3>
+            <p id="viewP">Yazın kendiniz kalın, kışın kiraya verin. Sahile yakın yazlık ve daireleri birlikte gezelim.</p>
+            <a class="btn btn--sun" href="#talep">Bu bölgeyi sorun</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="portfoy" style="padding-top:0" aria-labelledby="port-h">
+    <div class="wrap">
+      <div class="head"><h2 id="port-h">Vitrinde neler var</h2><p>Güncel ilanlar ve fiyatlar Emlakjet sayfamızda. Burada ne tür evlerle çalıştığımızı görün.</p></div>
+      <div class="shop">
+        <article class="listing"><figure><img src="assets/img/photo-f187101720-500.webp" alt="Balkona açılan, kahverengi koltuklu bir oturma odası" loading="lazy"><figcaption>Satılık</figcaption></figure><div><h3>Daire</h3><p>1+1'den 3+1'e, merkezde ve sahilde.</p></div></article>
+        <article class="listing"><figure><img src="assets/img/photo-f195256266-500.webp" alt="Beyaz dolaplı mutfak ve yemek masası olan açık plan bir daire" loading="lazy"><figcaption>Satılık</figcaption></figure><div><h3>Yazlık ve müstakil</h3><p>Bahçeli evler, site içi yazlıklar.</p></div></article>
+        <article class="listing"><figure><img src="assets/img/photo-f38457769-500.webp" alt="Yeşil tepeler arasında kırmızı çatılı evleri olan bir Kocaali köyü" loading="lazy"><figcaption>Satılık</figcaption></figure><div><h3>Arsa ve tarla</h3><p>İmarlı arsa, köyde tarla. Tapu durumu ilan başına konuşulur.</p></div></article>
+        <article class="listing"><figure><img src="assets/img/photo-f192968130-500.webp" alt="Ahşap kaplamalı duvarı ve ankastre ocağı olan yeni bir mutfak" loading="lazy"><figcaption>Kiralık</figcaption></figure><div><h3>Daire, dükkân, ofis</h3><p>Yıllık kiralık konut ve iş yeri.</p></div></article>
+      </div>
+      <div class="shop__foot"><p>Hangi ilanın hâlâ müsait olduğunu en hızlı telefonda öğrenirsiniz.</p><a class="btn btn--sun" href="https://www.emlakjet.com/emlak-ofisleri/karasu-kiroglu-emlak-1287">İlanlarımızı görün</a></div>
+    </div>
+  </section>
+
+  <section class="sec" id="satacaklar" style="background:var(--kagit)" aria-labelledby="sat-h">
+    <div class="wrap sell">
+      <div class="sell__pic"><img src="assets/img/photo-f194784505-960.webp" alt="Bir bahçe kapısının kilidine anahtar takan el" loading="lazy"></div>
+      <div>
+        <div class="head"><h2 id="sat-h">Evinizi satacak mısınız?</h2><p>Satmak ya da kiraya vermek için önce bir telefon yeter.</p></div>
+        <ol class="steps">
+          <li><div><h3>Yerinde bakarız</h3><p>Evi gezer, bölgedeki benzer ilanlarla karşılaştırırız.</p></div></li>
+          <li><div><h3>Fiyatı birlikte koyarız</h3><p>Ne kadara satılabileceğini açıkça söyleriz.</p></div></li>
+          <li><div><h3>Fotoğraf ve ilan</h3><p>Evi çeker, ilanı yayına alır, gelen alıcıyı gezdiririz.</p></div></li>
+        </ol>
+        <a class="btn btn--forest" href="https://wa.me/905324923817?text=Merhaba%2C%20evimi%20sat%C4%B1%C5%9Fa%20%C3%A7%C4%B1karmak%20istiyorum.">WhatsApp'tan yazın</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec ask" id="talep" aria-labelledby="talep-h">
+    <div class="wrap ask__grid">
+      <div class="office">
+        <div class="head"><h2 id="talep-h">Ne aradığınızı yazın</h2><p>Mesaj WhatsApp'ta hazır açılır, gönder'e siz basarsınız. Ofis size uyan ilanlarla döner.</p></div>
+        <ul>
+          <li><svg class="ico"><use href="#i-pin"/></svg><div><b>İncilli Mah. 617. Sk. No:3/B</b><span>Karasu, Sakarya</span></div></li>
+          <li><svg class="ico"><use href="#i-phone"/></svg><div><b><a href="tel:+905324923817">0532 492 38 17</a></b><span>Özcan Kır, Canberk Kır</span></div></li>
+          <li><svg class="ico"><use href="#i-clock"/></svg><div><b>Pzt – Cmt 09:00 – 19:00</b><span>Pazar randevuyla</span></div></li>
+        </ul>
+        <div class="office__links">
+          <a class="btn btn--line" href="https://www.google.com/maps/search/?api=1&amp;query=Karasu+K%C4%B1ro%C4%9Flu+Emlak+%C4%B0ncilli">Yol tarifi alın</a>
+        </div>
+      </div>
+      <form class="form" id="talepForm" novalidate>
+        <fieldset><legend>Ne arıyorsunuz?</legend>
+          <div class="seg">
+            <input type="radio" name="tur" id="t1" value="Satılık daire" checked><label for="t1">Satılık daire</label>
+            <input type="radio" name="tur" id="t2" value="Yazlık"><label for="t2">Yazlık</label>
+            <input type="radio" name="tur" id="t3" value="Arsa"><label for="t3">Arsa</label>
+            <input type="radio" name="tur" id="t4" value="Kiralık"><label for="t4">Kiralık</label>
+            <input type="radio" name="tur" id="t5" value="Evimi satacağım"><label for="t5">Evimi satacağım</label>
+          </div>
+        </fieldset>
+        <div class="two">
+          <div><label for="f-oda">Oda sayısı</label><select id="f-oda" name="oda"><option>Fark etmez</option><option>1+1</option><option>2+1</option><option>3+1</option><option>4+1 ve üstü</option></select></div>
+          <div><label for="f-butce">Bütçeniz</label><input type="text" id="f-butce" name="butce" inputmode="numeric" placeholder="ör. 3.000.000 TL" autocomplete="off"></div>
+        </div>
+        <div><label for="f-bolge">Bölge</label><input type="text" id="f-bolge" name="bolge" required aria-describedby="h-bolge e-bolge" value="Denize yürüme mesafesi"><p class="hint" id="h-bolge">Mahalle ya da istediğiniz yakınlığı yazın.</p><p class="err" id="e-bolge" hidden>Hangi bölgede aradığınızı yazın.</p></div>
+        <button class="btn btn--sun" type="submit">WhatsApp'ta mesajı açın</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot__word" aria-hidden="true">Kıroğlu</p>
+    <div class="foot__row">
+      <span>Eray Öztürk'ün sizin için hazırladığı örnek tasarım. Fotoğraflar temsilidir, kendi fotoğraflarınızla değişir. Saatler tahminidir.</span>
+      <a href="credits.html">Fotoğraflar: Wikimedia Commons</a>
+    </div>
+  </div>
+</footer>
+
+<nav class="bar" aria-label="Hızlı işlemler">
+  <a class="btn btn--line" href="tel:+905324923817">Arayın</a>
+  <a class="btn btn--sun" href="#talep">Talep bırakın</a>
+</nav>
+
+<script>
+const bolgeler = {
+  sahil: {img:'assets/img/photo-f109533263-960.webp', alt:'Karadeniz kıyısında kumsala vuran beyaz köpüklü dalgalar', h:'Sabah kahvesi deniz sesiyle', p:'Yazın kendiniz kalın, kışın kiraya verin. Sahile yakın yazlık ve daireleri birlikte gezelim.', v:'Denize yürüme mesafesi'},
+  carsi: {img:'assets/img/photo-f187101716-960.webp', alt:'Yeşil sandalyeli yemek masası ve ahşap mutfağıyla aydınlık bir daire', h:'Her şey yürüme mesafesinde', p:'Okula, pazara, hastaneye arabasız gidin. Merkezdeki daireler yıl boyu oturmak için.', v:'Karasu merkez, çarşıya yakın'},
+  koy: {img:'assets/img/photo-f38457769-960.webp', alt:'Yeşil tepeler arasında kırmızı çatılı evleri olan bir Kocaali köyü', h:'Bahçesi olan bir ev', p:'Kocaali tarafında müstakil ev ve arsa. Sakin, yeşil, denize arabayla yakın.', v:'Kocaali tarafı, bahçeli'}
+};
+const view = document.querySelector('.view'), img = document.getElementById('viewImg');
+document.querySelectorAll('.choice').forEach(btn => btn.addEventListener('click', () => {
+  const b = bolgeler[btn.dataset.key];
+  document.querySelectorAll('.choice').forEach(x => x.setAttribute('aria-pressed', x === btn));
+  view.classList.add('is-swapping');
+  setTimeout(() => { img.src = b.img; img.alt = b.alt; document.getElementById('viewH').textContent = b.h; document.getElementById('viewP').textContent = b.p; view.classList.remove('is-swapping'); }, 180);
+  document.getElementById('f-bolge').value = b.v;
+}));
+document.getElementById('talepForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const f = e.target, bolge = f.bolge.value.trim();
+  const ok = bolge.length > 1;
+  document.getElementById('e-bolge').hidden = ok; f.bolge.setAttribute('aria-invalid', !ok);
+  if (!ok) return f.bolge.focus();
+  const butce = f.butce.value.trim();
+  const m = (f.tur.value === 'Evimi satacağım' ? 'Merhaba, evimi satmak istiyorum.' : `Merhaba, ${f.tur.value.toLocaleLowerCase("tr")} arıyorum.`) + ` Oda: ${f.oda.value}. Bölge: ${bolge}.` + (butce ? ` Bütçem: ${butce}.` : '');
+  window.open('https://wa.me/905324923817?text=' + encodeURIComponent(m), '_blank', 'noopener');
+});
+</script>
+</body>
+</html>
