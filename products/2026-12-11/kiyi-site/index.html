@@ -146,10 +146,19 @@ h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.015em;line-
 .visit__pic img{width:100%;height:100%;object-fit:cover}
 
 /* alt */
-.foot{background:var(--deniz);color:#fff;padding:64px 0 36px;overflow:hidden}
-.foot__word{font:600 clamp(120px,30vw,380px)/.95 var(--display);letter-spacing:-.05em;color:var(--samandira);margin-bottom:24px}
-.foot__row a{display:inline-block;padding:12px 0}
-.foot__row{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;font-size:14px;color:#b7c6d0;border-top:1px solid rgb(159 179 191 / .3);padding-top:22px}
+.foot{--fbg:var(--deniz);--fmuted:#b7c6d0;--fline:rgb(159 179 191 / .25);--facc:var(--gumus)}
+/* alt bilgi */
+.foot{background:var(--fbg);color:#fff;padding:56px 0 calc(28px + env(safe-area-inset-bottom))}
+.foot__top{display:grid;gap:32px;padding-bottom:36px;border-bottom:1px solid var(--fline)}
+@media (min-width:860px){.foot__top{grid-template-columns:1.3fr 1fr 1fr 1fr;gap:40px}}
+.foot__brand .logo{color:#fff;min-height:0}
+.foot__brand p{margin-top:12px;color:var(--fmuted);font-size:15px;max-width:30ch}
+.foot h2{font:600 13px/1 var(--text);letter-spacing:.04em;color:var(--facc);margin-bottom:14px}
+.foot ul{list-style:none;padding:0;display:grid;gap:6px;font-size:15px;color:var(--fmuted)}
+.foot ul a{display:inline-flex;align-items:center;min-height:32px;text-decoration:none;color:#fff}
+.foot ul a:hover{text-decoration:underline;text-underline-offset:3px}
+.foot__bottom{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding-top:20px;font-size:13px;color:var(--fmuted)}
+.foot__bottom a{display:inline-flex;align-items:center;min-height:44px;color:var(--fmuted)}
 
 .bar{position:fixed;inset:auto 0 0;z-index:20;display:grid;grid-template-columns:1fr 1.4fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgb(13 35 64 / .95);backdrop-filter:blur(10px)}
 .bar .btn{min-height:50px;padding:0 14px}
@@ -294,8 +303,11 @@ h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.015em;line-
 
 <footer class="foot">
   <div class="wrap">
-    <p class="foot__word" aria-hidden="true">Kıyı</p>
-    <div class="foot__row">
+    <div class="foot__top">
+      <div class="foot__brand"><a class="logo" href="#">Kıyı<small>Restaurant</small></a><p>Karasu'da kömürde ızgara, hamsi tava ve meze.</p></div>
+      <div><h2>Ziyaret</h2><ul><li>İpsiz Recep Cd. No:94</li><li>Karasu, Sakarya</li><li><a href="https://www.google.com/maps/search/?api=1&amp;query=K%C4%B1y%C4%B1+Restaurant+%C4%B0psiz+Recep+Cd+94+Karasu">Yol tarifi alın</a></li></ul></div><div><h2>Saatler</h2><ul><li>Her gün</li><li>10:00 – 02:30</li></ul></div><div><h2>İletişim</h2><ul><li><a href="tel:+905366890673">0536 689 06 73</a></li><li><a href="#rezervasyon">Masa ayırtın</a></li><li><a href="#tezgah">Bugünün tezgâhı</a></li></ul></div>
+    </div>
+    <div class="foot__bottom">
       <span>Eray Öztürk'ün sizin için hazırladığı örnek tasarım. Fotoğraflar temsilidir, kendi fotoğraflarınızla değişir.</span>
       <a href="credits.html">Fotoğraflar: Wikimedia Commons</a>
     </div>

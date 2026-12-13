@@ -54,8 +54,11 @@ alınamadı; aşağıdaki A bölümü videoyu özetleyen sayfalardan doğrulanab
 16. **Sektöre özgü bir parça olsun:** restoranda basılı menü kartı, ustada hizmet kartları + adım
     adım süreç, emlakta ilan kartları gibi. Her demoda bir akılda kalan öğe.
 17. **Mobilde sabit alt çubuk:** Ara + ana eylem, 50 px yükseklikte.
-18. **Altbilgide dev işletme adı** marka renginde, ve "Eray Öztürk'ün sizin için hazırladığı örnek
-    tasarım. Fotoğraflar temsilidir…" notu.
+18. **Düzenli altbilgi, dev isim YOK** (Eray geri bildirimi, 2026-12-13: ekranı kaplayan dev ad kötü
+    görünüyor, harf kuyrukları çizgiye taşıyor). Normal boyutta yazı logo + tek cümle tanım, yanında
+    Adres / Saatler / İletişim sütunları (masaüstünde 4 sütun, telefonda alt alta), en altta tek satırda
+    "Eray Öztürk'ün sizin için hazırladığı örnek tasarım. Fotoğraflar temsilidir…" notu ve fotoğraf
+    kaynakları bağlantısı, ikisi aynı hizada.
 19. **Uydurma yok:** fiyat, yorum, puan, yıl, ödül uydurma. Emin olmadığın hizmet ayrıntısını raporda
     "işletmeye sorulacak" diye işaretle.
 20. **Kontrol:** 375 / 768 / 1440 genişlikte ekran görüntüsü al, ui-design-review:ui-review ile incele,

@@ -148,10 +148,19 @@ h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.015em;line-
 .office__links .btn--line{color:#fff}
 
 /* alt */
-.foot{background:var(--murekkep);color:#fff;padding:60px 0 36px;overflow:hidden}
-.foot__word{font:600 clamp(96px,23vw,320px)/.95 var(--display);letter-spacing:-.04em;color:var(--gunes);margin-bottom:24px}
-.foot__row{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;font-size:14px;color:#b5c0ba;border-top:1px solid #2c3a33;padding-top:22px}
-.foot__row a{display:inline-block;padding:12px 0}
+.foot{--fbg:var(--murekkep);--fmuted:#b5c0ba;--fline:#2c3a33;--facc:var(--gunes)}
+/* alt bilgi */
+.foot{background:var(--fbg);color:#fff;padding:56px 0 calc(28px + env(safe-area-inset-bottom))}
+.foot__top{display:grid;gap:32px;padding-bottom:36px;border-bottom:1px solid var(--fline)}
+@media (min-width:860px){.foot__top{grid-template-columns:1.3fr 1fr 1fr 1fr;gap:40px}}
+.foot__brand .logo{color:#fff;min-height:0}
+.foot__brand p{margin-top:12px;color:var(--fmuted);font-size:15px;max-width:30ch}
+.foot h2{font:600 13px/1 var(--text);letter-spacing:.04em;color:var(--facc);margin-bottom:14px}
+.foot ul{list-style:none;padding:0;display:grid;gap:6px;font-size:15px;color:var(--fmuted)}
+.foot ul a{display:inline-flex;align-items:center;min-height:32px;text-decoration:none;color:#fff}
+.foot ul a:hover{text-decoration:underline;text-underline-offset:3px}
+.foot__bottom{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding-top:20px;font-size:13px;color:var(--fmuted)}
+.foot__bottom a{display:inline-flex;align-items:center;min-height:44px;color:var(--fmuted)}
 
 .bar{position:fixed;inset:auto 0 0;z-index:20;display:grid;grid-template-columns:1fr 1.3fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgb(23 57 44 / .96);backdrop-filter:blur(10px)}
 .bar .btn{min-height:50px;padding:0 12px}
@@ -290,8 +299,11 @@ h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.015em;line-
 
 <footer class="foot">
   <div class="wrap">
-    <p class="foot__word" aria-hidden="true">Kıroğlu</p>
-    <div class="foot__row">
+    <div class="foot__top">
+      <div class="foot__brand"><a class="logo" href="#">Kıroğlu<small>Emlak</small></a><p>Karasu ve Kocaali'de satılık, kiralık konut, yazlık ve arsa.</p></div>
+      <div><h2>Ofis</h2><ul><li>İncilli Mah. 617. Sk. No:3/B</li><li>Karasu, Sakarya</li><li><a href="https://www.google.com/maps/search/?api=1&amp;query=Karasu+K%C4%B1ro%C4%9Flu+Emlak+%C4%B0ncilli">Yol tarifi alın</a></li></ul></div><div><h2>Saatler</h2><ul><li>Pzt – Cmt 09:00 – 19:00</li><li>Pazar randevuyla</li></ul></div><div><h2>İletişim</h2><ul><li><a href="tel:+905324923817">0532 492 38 17</a></li><li><a href="#talep">Ev talebi bırakın</a></li><li><a href="https://www.emlakjet.com/emlak-ofisleri/karasu-kiroglu-emlak-1287">Emlakjet ilanları</a></li></ul></div>
+    </div>
+    <div class="foot__bottom">
       <span>Eray Öztürk'ün sizin için hazırladığı örnek tasarım. Fotoğraflar temsilidir, kendi fotoğraflarınızla değişir. Saatler tahminidir.</span>
       <a href="credits.html">Fotoğraflar: Wikimedia Commons</a>
     </div>

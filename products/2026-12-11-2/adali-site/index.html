@@ -163,10 +163,19 @@ h1,h2,h3{font-family:var(--display);font-weight:800;letter-spacing:-.02em;line-h
 .visit li span{color:var(--soluk)}
 
 /* alt */
-.foot{background:var(--murekkep);color:#fff;padding:60px 0 36px;overflow:hidden}
-.foot__word{font:800 clamp(110px,27vw,360px)/.9 var(--display);letter-spacing:-.04em;color:var(--turuncu);margin-bottom:24px}
-.foot__row a{display:inline-block;padding:12px 0}
-.foot__row{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;font-size:14px;color:#b3b8bd;border-top:1px solid #33383d;padding-top:22px}
+.foot{--fbg:var(--murekkep);--fmuted:#b3b8bd;--fline:#2d3236;--facc:var(--turuncu)}
+/* alt bilgi */
+.foot{background:var(--fbg);color:#fff;padding:56px 0 calc(28px + env(safe-area-inset-bottom))}
+.foot__top{display:grid;gap:32px;padding-bottom:36px;border-bottom:1px solid var(--fline)}
+@media (min-width:860px){.foot__top{grid-template-columns:1.3fr 1fr 1fr 1fr;gap:40px}}
+.foot__brand .logo{color:#fff;min-height:0}
+.foot__brand p{margin-top:12px;color:var(--fmuted);font-size:15px;max-width:30ch}
+.foot h2{font:600 13px/1 var(--text);letter-spacing:.04em;color:var(--facc);margin-bottom:14px}
+.foot ul{list-style:none;padding:0;display:grid;gap:6px;font-size:15px;color:var(--fmuted)}
+.foot ul a{display:inline-flex;align-items:center;min-height:32px;text-decoration:none;color:#fff}
+.foot ul a:hover{text-decoration:underline;text-underline-offset:3px}
+.foot__bottom{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding-top:20px;font-size:13px;color:var(--fmuted)}
+.foot__bottom a{display:inline-flex;align-items:center;min-height:44px;color:var(--fmuted)}
 
 .bar{position:fixed;inset:auto 0 0;z-index:20;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgb(18 20 22 / .95);backdrop-filter:blur(10px)}
 .bar .btn{min-height:50px;padding:0 12px}
@@ -307,8 +316,11 @@ h1,h2,h3{font-family:var(--display);font-weight:800;letter-spacing:-.02em;line-h
 
 <footer class="foot">
   <div class="wrap">
-    <p class="foot__word" aria-hidden="true">Adalı</p>
-    <div class="foot__row">
+    <div class="foot__top">
+      <div class="foot__brand"><a class="logo" href="#">Adalı<small>Kardeşler</small></a><p>Karasu Sanayi Sitesi'nde oto tamir, bakım ve egzoz emisyon ölçümü.</p></div>
+      <div><h2>Atölye</h2><ul><li>135 Nolu Sk. No:14/A1</li><li>Sanayi Sitesi, Karasu</li><li><a href="https://www.google.com/maps/search/?api=1&amp;query=Adal%C4%B1+Karde%C5%9Fler+Mekanik+Karasu+Sanayi+Sitesi">Yol tarifi alın</a></li></ul></div><div><h2>Saatler</h2><ul><li>Pzt – Cmt 08:30 – 18:30</li><li>Pazar kapalı</li></ul></div><div><h2>İletişim</h2><ul><li><a href="tel:+905327319685">0532 731 96 85</a></li><li><a href="#servis">Servis fişi</a></li><li><a href="#hizmetler">Hizmetler</a></li></ul></div>
+    </div>
+    <div class="foot__bottom">
       <span>Eray Öztürk'ün sizin için hazırladığı örnek tasarım. Fotoğraflar ve saatler temsilidir, sizinkilerle değişir.</span>
       <a href="credits.html">Fotoğraflar: Wikimedia Commons</a>
     </div>
