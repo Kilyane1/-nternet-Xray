@@ -1,0 +1,201 @@
+[
+ {
+  "beat": 0,
+  "t": 0.0018,
+  "label": "hook 1",
+  "sfx": "impact"
+ },
+ {
+  "beat": 1,
+  "t": 0.5018,
+  "label": "hook 2",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 2,
+  "t": 1.0018,
+  "label": "hook 3",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "D6"
+  }
+ },
+ {
+  "beat": 6,
+  "t": 3.0017,
+  "label": "to web",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.5
+  }
+ },
+ {
+  "beat": 6.5,
+  "t": 3.2517,
+  "label": "phone lands",
+  "sfx": "thud"
+ },
+ {
+  "beat": 8,
+  "t": 4.0017,
+  "label": "web button",
+  "sfx": "tick"
+ },
+ {
+  "beat": 11,
+  "t": 5.5017,
+  "label": "to whatsapp",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.4,
+   "from": 600,
+   "to": 2400
+  }
+ },
+ {
+  "beat": 12,
+  "t": 6.0016,
+  "label": "msg 1",
+  "sfx": "blip",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 13.5,
+  "t": 6.7516,
+  "label": "bot reply 1",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "D6"
+  }
+ },
+ {
+  "beat": 15,
+  "t": 7.5016,
+  "label": "msg 2",
+  "sfx": "blip",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 16,
+  "t": 8.0016,
+  "label": "bot reply 2",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "F6"
+  }
+ },
+ {
+  "beat": 17,
+  "t": 8.5016,
+  "label": "to instagram",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.4,
+   "from": 2400,
+   "to": 600
+  }
+ },
+ {
+  "beat": 18,
+  "t": 9.0016,
+  "label": "dm 1",
+  "sfx": "blip",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 19,
+  "t": 9.5016,
+  "label": "dm reply",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "D6"
+  }
+ },
+ {
+  "beat": 20.5,
+  "t": 10.2515,
+  "label": "dm 2",
+  "sfx": "blip",
+  "opts": {
+   "pitch": "C6"
+  }
+ },
+ {
+  "beat": 21.5,
+  "t": 10.7515,
+  "label": "dm reply 2",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "E6"
+  }
+ },
+ {
+  "beat": 23,
+  "t": 11.5015,
+  "label": "to more",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.4
+  }
+ },
+ {
+  "beat": 24,
+  "t": 12.0015,
+  "label": "chip 1",
+  "sfx": "click"
+ },
+ {
+  "beat": 24.5,
+  "t": 12.2515,
+  "label": "chip 2",
+  "sfx": "click"
+ },
+ {
+  "beat": 25,
+  "t": 12.5015,
+  "label": "chip 3",
+  "sfx": "click"
+ },
+ {
+  "beat": 25.5,
+  "t": 12.7515,
+  "label": "chip 4",
+  "sfx": "click"
+ },
+ {
+  "beat": 26,
+  "t": 13.0015,
+  "label": "chip 5",
+  "sfx": "click"
+ },
+ {
+  "beat": 30,
+  "t": 15.0014,
+  "label": "end card",
+  "sfx": "impact"
+ },
+ {
+  "beat": 31,
+  "t": 15.5014,
+  "label": "handle",
+  "sfx": "bell",
+  "opts": {
+   "pitch": "D6"
+  }
+ },
+ {
+  "beat": 32,
+  "t": 16.0014,
+  "label": "cta",
+  "sfx": "tick"
+ }
+]
