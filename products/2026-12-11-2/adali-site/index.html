@@ -5,198 +5,249 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Adalı Kardeşler · Karasu Sanayi Sitesi'nde oto tamir ve emisyon ölçümü</title>
 <meta name="description" content="Karasu Sanayi Sitesi 135 Nolu Sokak'ta oto tamir, periyodik bakım ve egzoz emisyon ölçümü. Ustayı arayın: 0532 731 96 85.">
-<meta name="theme-color" content="#151515">
+<meta name="theme-color" content="#121416">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Figtree:wght@400..700&display=swap" rel="stylesheet">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"AutoRepair","name":"Adalı Kardeşler","telephone":"+905327319685","address":{"@type":"PostalAddress","streetAddress":"Yalı Mah. 135 Nolu Sk. Sanayi Sitesi No:14/A1","addressLocality":"Karasu","addressRegion":"Sakarya","addressCountry":"TR"}}</script>
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@700,800&display=swap" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"AutoRepair","name":"Adalı Kardeşler","telephone":"+905327319685","address":{"@type":"PostalAddress","streetAddress":"Yalı Mah. 135 Nolu Sk. Sanayi Sitesi No:14/A1","addressLocality":"Karasu","addressRegion":"Sakarya","addressCountry":"TR"},"openingHours":"Mo-Sa 08:30-18:30"}</script>
 <style>
+/* tasarım sistemi: DESIGN.md */
 :root{
-  --ink:#151515; --ink-2:#232323; --steel:#e9e7e2; --paper:#f6f5f1; --muted:#5f5d58;
-  --pine:#24513b; --pine-2:#2f6a4d; --signal:#f5c518; --signal-ink:#1a1600;
-  --display:"Bricolage Grotesque", system-ui, sans-serif; --text:"Figtree", system-ui, sans-serif;
-  --wrap:min(1200px, 100% - 40px); --r:10px; --ease:cubic-bezier(.2,.8,.2,1);
+  --murekkep:#121416; --beton:#e4e2dc; --fis:#fbfaf6; --celik:#8a9096; --soluk:#55595e; --turuncu:#ff5f1f; --yag:#2b3a33;
+  --display:"Cabinet Grotesk", system-ui, sans-serif; --text:"General Sans", system-ui, sans-serif;
+  --wrap:min(1200px, 100% - 40px); --r:6px; --ease:cubic-bezier(.2,.8,.2,1);
 }
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-body{font:400 17px/1.55 var(--text);color:var(--ink);background:var(--paper);padding-bottom:76px}
-@media (min-width:900px){body{padding-bottom:0}}
+body{font:400 17px/1.6 var(--text);color:var(--murekkep);background:var(--beton);padding-bottom:76px}
+@media (min-width:960px){body{padding-bottom:0}}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
 .wrap{width:var(--wrap);margin-inline:auto}
-:focus-visible{outline:3px solid var(--signal);outline-offset:3px}
-.skip{position:absolute;left:-999px;top:8px;background:var(--signal);color:var(--signal-ink);padding:10px 14px;z-index:99}
+:focus-visible{outline:3px solid var(--turuncu);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--turuncu);color:var(--murekkep);padding:10px 14px;z-index:99}
 .skip:focus{left:8px}
-h1,h2,h3{font-family:var(--display);font-weight:750;font-variation-settings:"wdth" 85,"opsz" 96;letter-spacing:-.015em;line-height:1}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 24px;border-radius:var(--r);font:700 16px/1 var(--text);text-decoration:none;border:2px solid transparent;transition:transform .2s var(--ease),background-color .2s var(--ease)}
+h1,h2,h3{font-family:var(--display);font-weight:800;letter-spacing:-.02em;line-height:1}
+.ico{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 24px;border-radius:var(--r);font:600 16px/1 var(--text);text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s var(--ease),background-color .2s var(--ease)}
 .btn:active{transform:scale(.97)}
-.btn svg{width:20px;height:20px;flex:none}
-.btn--signal{background:var(--signal);color:var(--signal-ink)}
-.btn--signal:hover{background:#ffd640}
-.btn--pine{background:var(--pine);color:#fff}
-.btn--pine:hover{background:var(--pine-2)}
-.btn--line{border-color:currentColor}
+.btn--or{background:var(--turuncu);color:var(--murekkep)}
+.btn--or:hover{background:#ff7a42}
+.btn--ink{background:var(--murekkep);color:#fff}
+.btn--ink:hover{background:#2a2e32}
+.btn--line{border-color:currentColor;background:transparent}
 
-/* header */
-.top{background:var(--ink);color:#fff;position:sticky;top:0;z-index:10}
-.top__bar{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
-.logo{display:flex;align-items:baseline;gap:.25em;text-decoration:none;font:800 26px/1 var(--display);font-variation-settings:"wdth" 85,"opsz" 96;letter-spacing:-.02em}
-.logo span{font-weight:400;opacity:.7}
-.top__nav{display:none;gap:26px;font-weight:600;font-size:15px}
-.top__nav a{text-decoration:none;opacity:.85}
-.top__nav a:hover{opacity:1}
-.top__call{min-height:42px;padding:0 14px;font-size:15px}
-.top__call span{display:none}
-@media (min-width:900px){.top__nav{display:flex}.top__call span{display:inline}}
+/* üst */
+.top{background:var(--murekkep);color:#fff;position:sticky;top:0;z-index:30}
+.top__bar{display:flex;align-items:center;justify-content:space-between;height:66px;gap:16px}
+.logo{min-height:44px;display:flex;align-items:center;gap:.35em;text-decoration:none;font:800 26px/1 var(--display);letter-spacing:-.02em}
+.logo small{font:500 14px/1 var(--text);letter-spacing:0;color:#b9bec3}
+.top nav{display:none;gap:26px;font-weight:500;font-size:15px}
+.top nav a{text-decoration:none;color:#c9cdd1}
+.top nav a:hover{color:#fff}
+.top .btn{min-height:44px;padding:0 16px;font-size:15px}
+.top .btn span{display:none}
+@media (min-width:960px){.top nav{display:flex}.top .btn span{display:inline}}
 
 /* hero */
-.hero{background:var(--ink);color:#fff;padding:0 0 56px;overflow:hidden}
+.hero{background:var(--murekkep);color:#fff;padding:28px 0 0;overflow:hidden}
 .hero__grid{display:grid;gap:28px}
-@media (min-width:900px){.hero__grid{grid-template-columns:1.05fr 1fr;align-items:center;gap:56px;padding-top:40px}}
-.hero__pic{position:relative;margin-inline:-20px;aspect-ratio:4/3.4}
-@media (min-width:900px){.hero__pic{margin:0;aspect-ratio:4/5;border-radius:16px;overflow:hidden;order:2}}
-.hero__pic img{width:100%;height:100%;object-fit:cover}
-.hero__tag{position:absolute;left:20px;bottom:-1px;background:var(--signal);color:var(--signal-ink);font:800 15px/1 var(--display);font-variation-settings:"wdth" 75;letter-spacing:0;padding:12px 16px;border-radius:8px 8px 0 0}
-@media (min-width:900px){.hero__tag{left:20px;bottom:20px;border-radius:8px}}
-.hero h1{font-size:clamp(52px,9vw,112px);margin-bottom:18px}
-.hero h1 mark{background:none;color:var(--signal)}
-.hero p{font-size:19px;color:#cfccc5;max-width:34ch}
-.hero__cta{display:grid;gap:12px;margin-top:28px}
-@media (min-width:560px){.hero__cta{display:flex;flex-wrap:wrap}}
-.hero__meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:26px;font-size:15px;color:#b9b6ae}
+@media (min-width:960px){.hero__grid{grid-template-columns:1.05fr .95fr;align-items:end;gap:48px;padding-top:28px}}
+.hero__txt{display:grid;gap:20px;align-content:start;padding-bottom:8px}
+@media (min-width:960px){.hero__txt{padding-bottom:64px}}
+.hero__where{display:inline-flex;align-items:center;gap:8px;font-size:15px;color:#c9cdd1}
+.hero__where .ico{width:18px;height:18px;color:var(--turuncu)}
+.hero h1{font-size:clamp(44px,6.6vw,92px)}
+.hero h1 span{color:var(--turuncu)}
+.hero__txt p{font-size:19px;color:#c9cdd1;max-width:36ch}
+.hero__cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero__cta .btn--line{color:#fff}
+.hero__meta{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:15px;color:#c9cdd1}
 .hero__meta b{color:#fff;font-weight:600}
+.hero__side{position:relative}
+.hero__pic{border-radius:var(--r) var(--r) 0 0;overflow:hidden;aspect-ratio:4/3}
+@media (min-width:960px){.hero__pic{aspect-ratio:4/5}}
+.hero__pic img{width:100%;height:100%;object-fit:cover}
+
+/* gösterge */
+.gauge{position:absolute;left:16px;bottom:16px;width:min(250px,64%);background:var(--fis);color:var(--murekkep);border-radius:var(--r);padding:14px 16px 12px;box-shadow:0 18px 40px -16px rgb(0 0 0 / .6)}
+.gauge svg{display:block;width:100%;height:auto}
+.gauge__arc{fill:none;stroke:#d6d3cb;stroke-width:10;stroke-linecap:round}
+.gauge__ok{fill:none;stroke:var(--yag);stroke-width:10;stroke-linecap:round}
+.gauge__bad{fill:none;stroke:var(--turuncu);stroke-width:10;stroke-linecap:round}
+.gauge__tick{stroke:var(--celik);stroke-width:2}
+.needle{transform-origin:100px 100px;transform:rotate(-38deg)}
+.gauge p{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;margin-top:4px}
+.gauge p b{font:800 18px/1 var(--display)}
+.gauge p span{color:var(--soluk)}
+@media (prefers-reduced-motion:no-preference){
+  .needle{animation:sweep 1.8s var(--ease) .3s both}
+  @keyframes sweep{0%{transform:rotate(-90deg)}55%{transform:rotate(62deg)}100%{transform:rotate(-38deg)}}
+}
 
 .sec{padding:clamp(72px,10vw,120px) 0}
-.sec__head{display:grid;gap:14px;margin-bottom:40px;max-width:680px}
-.sec__head h2{font-size:clamp(42px,6.4vw,80px)}
-.sec__head p{font-size:18px;color:var(--muted)}
+.head{display:grid;gap:12px;max-width:640px;margin-bottom:40px}
+.head h2{font-size:clamp(38px,5.4vw,64px)}
+.head p{font-size:18px;color:var(--soluk)}
 
-/* services */
-.tiles{display:grid;gap:12px}
-@media (min-width:640px){.tiles{grid-template-columns:repeat(2,1fr)}}
-@media (min-width:1000px){.tiles{grid-template-columns:repeat(3,1fr)}}
-.tile{background:#fff;border:1.5px solid #dcd9d2;border-radius:14px;padding:24px;display:grid;gap:10px;align-content:start;transition:border-color .2s var(--ease),transform .2s var(--ease)}
-.tile:hover{border-color:var(--ink);transform:translateY(-2px)}
-.tile svg{width:40px;height:40px;stroke:var(--pine);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.tile h3{font-size:28px;font-weight:700}
-.tile p{color:var(--muted);font-size:16px}
-.tile--hi{background:var(--pine);color:#fff;border-color:var(--pine)}
-.tile--hi svg{stroke:var(--signal)}
-.tile--hi p{color:#d7e6dc}
-.price{margin-top:24px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;background:var(--steel);border-radius:14px;padding:20px 24px}
-.price p{color:var(--muted);max-width:52ch}
+/* kontrol listesi */
+.check{display:grid;gap:0;background:var(--fis);border-radius:var(--r);border:1px solid #cfccc4}
+@media (min-width:860px){.check{grid-template-columns:1fr 1fr}}
+.check li{list-style:none;display:grid;grid-template-columns:34px 1fr;gap:14px;padding:22px 22px;border-bottom:1px solid #dcd9d1}
+@media (min-width:860px){.check li:nth-child(odd){border-right:1px solid #dcd9d1}.check li:nth-last-child(-n+2){border-bottom:0}}
+.check li:last-child{border-bottom:0}
+.box{width:30px;height:30px;border-radius:4px;border:2px solid var(--murekkep);display:grid;place-items:center;margin-top:2px}
+.box svg{width:18px;height:18px;fill:none;stroke:var(--murekkep);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.check li.hi .box{background:var(--turuncu);border-color:var(--turuncu)}
+.check h3{font-size:24px;margin-bottom:4px}
+.check p{color:var(--soluk)}
+.check ul{padding:0}
+.price{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between;margin-top:20px;padding:20px 22px;border-radius:var(--r);background:var(--murekkep);color:#fff}
+.price p{max-width:50ch;color:#c9cdd1}
 
-/* how */
-.how{background:var(--steel)}
-.how__list{list-style:none;padding:0;display:grid;gap:20px;counter-reset:s}
-@media (min-width:900px){.how__list{grid-template-columns:repeat(3,1fr)}}
-.how__list li{counter-increment:s;background:var(--paper);border-radius:14px;overflow:hidden}
-.how__list img{width:100%;aspect-ratio:4/3;object-fit:cover}
-.how__body{padding:22px 22px 26px}
-.how__body::before{content:"Adım " counter(s);display:inline-block;font:700 13px/1 var(--text);letter-spacing:.04em;background:var(--ink);color:#fff;padding:7px 10px;border-radius:6px;margin-bottom:14px}
-.how__body h3{font-size:30px;font-weight:700;margin-bottom:8px}
-.how__body p{color:var(--muted)}
+/* süreç */
+.steps{list-style:none;padding:0;display:grid;gap:20px;counter-reset:s}
+@media (min-width:860px){.steps{grid-template-columns:repeat(3,1fr)}}
+.steps li{counter-increment:s;background:var(--fis);border-radius:var(--r);overflow:hidden;border:1px solid #cfccc4}
+.steps img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.steps div{padding:20px 20px 24px}
+.steps h3{font-size:26px;display:flex;gap:12px;align-items:baseline;margin-bottom:8px}
+.steps h3::before{content:counter(s);font-size:16px;color:var(--murekkep);background:var(--turuncu);border-radius:4px;padding:5px 9px}
+.steps p{color:var(--soluk)}
 
-/* emission band */
-.band{background:var(--pine);color:#fff}
-.band__grid{display:grid;gap:28px;align-items:center}
-@media (min-width:900px){.band__grid{grid-template-columns:1.2fr 1fr;gap:64px}}
-.band h2{font-size:clamp(42px,6vw,76px);margin-bottom:16px}
-.band p{color:#d7e6dc;font-size:18px;max-width:46ch}
-.band__pic{border-radius:14px;overflow:hidden;aspect-ratio:4/3}
+/* yönetmelik bandı */
+.band{background:var(--yag);color:#fff}
+.band__grid{display:grid;gap:32px;align-items:center}
+@media (min-width:960px){.band__grid{grid-template-columns:1.1fr .9fr;gap:64px}}
+.band h2{font-size:clamp(38px,5.4vw,64px);margin-bottom:16px}
+.band p{color:#d5ddd8;font-size:18px;max-width:46ch}
+.facts{list-style:none;padding:0;display:grid;gap:12px;margin:24px 0 28px}
+.facts li{display:flex;gap:12px;align-items:flex-start}
+.facts .ico{color:var(--turuncu);margin-top:3px}
+.band small{display:block;color:#aebab3;font-size:14px;margin-top:14px}
+.band__pic{border-radius:var(--r);overflow:hidden;aspect-ratio:1}
 .band__pic img{width:100%;height:100%;object-fit:cover}
-.band .btn{margin-top:26px}
 
-/* form */
-.form-wrap{display:grid;gap:36px}
-@media (min-width:900px){.form-wrap{grid-template-columns:1fr 1fr;gap:64px;align-items:start}}
-.form{background:#fff;border:1.5px solid #dcd9d2;border-radius:16px;padding:clamp(22px,4vw,36px);display:grid;gap:18px}
-.form legend,.form label{display:block;font-weight:700;font-size:15px;margin-bottom:8px}
-.form fieldset{border:0;padding:0}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips input{position:absolute;opacity:0;pointer-events:none}
-.chips label{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1.5px solid #cfccc5;border-radius:999px;font-weight:500;cursor:pointer;margin:0}
-.chips input:checked+label{background:var(--ink);color:#fff;border-color:var(--ink)}
-.chips input:focus-visible+label{outline:3px solid var(--signal);outline-offset:2px}
-.form input[type=text],.form select{width:100%;min-height:52px;border:1.5px solid #cfccc5;border-radius:10px;padding:0 14px;font:400 17px var(--text);background:#fff;color:var(--ink)}
-.form input:focus,.form select:focus{outline:none;border-color:var(--pine);box-shadow:0 0 0 3px rgb(36 81 59 / .25)}
-.two{display:grid;gap:14px}
-@media (min-width:520px){.two{grid-template-columns:1.4fr 1fr}}
-.err{color:#a3261b;font-size:14px;margin-top:6px}
-.form .btn{width:100%}
-.form small{color:var(--muted);font-size:14px}
-.visit{display:grid;gap:22px}
-.visit dl{display:grid;grid-template-columns:auto 1fr;gap:10px 24px}
-.visit dt{color:var(--muted)}
-.visit dd{font-weight:600}
-.visit__links{display:flex;flex-wrap:wrap;gap:12px}
-.visit__pic{border-radius:14px;overflow:hidden;aspect-ratio:16/10}
+/* iş emri fişi */
+.order{display:grid;gap:36px}
+@media (min-width:960px){.order{grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}}
+.slip{position:relative;background:var(--fis);border-radius:var(--r);padding:clamp(22px,4vw,36px);box-shadow:0 1px 0 #cfccc4,0 24px 48px -30px rgb(18 20 22 / .5);display:grid;gap:18px}
+.slip__head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding-bottom:16px;border-bottom:2px dashed var(--celik)}
+.slip__head b{font:800 24px/1 var(--display)}
+.slip__head span{display:block;font-size:14px;color:var(--soluk);margin-top:6px}
+.stamp{flex:none;transform:rotate(-8deg);border:2.5px solid var(--turuncu);color:#c4400c;font:800 14px/1.1 var(--display);letter-spacing:.04em;padding:8px 10px;border-radius:4px;text-align:center}
+.slip fieldset{border:0;padding:0}
+.slip legend,.slip label{font-weight:600;font-size:15px;margin-bottom:8px;display:block}
+.jobs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.jobs input{position:absolute;opacity:0;pointer-events:none}
+.jobs label{display:flex;align-items:center;gap:10px;min-height:48px;padding:0 12px;border:1.5px solid #cfccc4;border-radius:var(--r);font-weight:500;cursor:pointer;margin:0}
+.jobs label::before{content:"";width:20px;height:20px;flex:none;border:2px solid var(--murekkep);border-radius:3px;background:#fff center/14px no-repeat}
+.jobs input:checked+label{border-color:var(--murekkep);background:#fff}
+.jobs input:checked+label::before{background-color:var(--turuncu);border-color:var(--turuncu);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23121416' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E")}
+.jobs input:focus-visible+label{outline:3px solid var(--turuncu);outline-offset:2px}
+.line input,.line select{width:100%;min-height:52px;border:0;border-bottom:2px dashed var(--celik);background:transparent;font:500 18px var(--text);color:var(--murekkep);padding:0 2px;border-radius:0}
+.line input:focus,.line select:focus{outline:none;border-bottom:2px solid var(--murekkep)}
+.two{display:grid;gap:18px}
+@media (min-width:560px){.two{grid-template-columns:1.3fr 1fr}}
+.err{color:#b3261e;font-size:14px;margin-top:6px}
+.slip .btn{width:100%}
+.slip small{color:var(--soluk);font-size:14px}
+.visit{display:grid;gap:20px}
+.visit__pic{border-radius:var(--r);overflow:hidden;aspect-ratio:4/3}
 .visit__pic img{width:100%;height:100%;object-fit:cover}
+.visit ul{list-style:none;padding:0;display:grid;gap:14px}
+.visit li{display:flex;gap:12px}
+.visit li .ico{color:var(--murekkep);margin-top:2px}
+.visit li b{display:block;font-weight:600}
+.visit li span{color:var(--soluk)}
 
-/* footer */
-.foot{background:var(--ink);color:#fff;padding:64px 0 36px;overflow:hidden}
-.foot__word{font:800 clamp(110px,29vw,360px)/.82 var(--display);font-variation-settings:"wdth" 75,"opsz" 96;letter-spacing:-.04em;color:var(--signal);margin-bottom:28px}
-.foot__row{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;font-size:14px;color:#b9b6ae;border-top:1px solid #333;padding-top:22px}
+/* alt */
+.foot{background:var(--murekkep);color:#fff;padding:60px 0 36px;overflow:hidden}
+.foot__word{font:800 clamp(110px,27vw,360px)/.9 var(--display);letter-spacing:-.04em;color:var(--turuncu);margin-bottom:24px}
+.foot__row a{display:inline-block;padding:12px 0}
+.foot__row{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;font-size:14px;color:#b3b8bd;border-top:1px solid #33383d;padding-top:22px}
 
-.bar{position:fixed;inset:auto 0 0;z-index:20;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgb(21 21 21 / .95);backdrop-filter:blur(10px)}
+.bar{position:fixed;inset:auto 0 0;z-index:20;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgb(18 20 22 / .95);backdrop-filter:blur(10px)}
 .bar .btn{min-height:50px;padding:0 12px}
 .bar .btn--line{color:#fff}
-@media (min-width:900px){.bar{display:none}}
+@media (min-width:960px){.bar{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4l9 16H3z"/><path d="M12 10v4M12 17v.5"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></symbol>
+  <symbol id="i-map" viewBox="0 0 24 24"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></symbol>
+</svg>
 <a class="skip" href="#icerik">İçeriğe geç</a>
 <header class="top">
   <div class="wrap top__bar">
-    <a class="logo" href="#" aria-label="Adalı Kardeşler, sayfa başı">Adalı<span>Kardeşler</span></a>
-    <nav class="top__nav" aria-label="Sayfa"><a href="#hizmetler">Hizmetler</a><a href="#nasil">Nasıl çalışırız</a><a href="#emisyon">Emisyon</a><a href="#servis">Servis formu</a></nav>
-    <a class="btn btn--signal top__call" href="tel:+905327319685"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Ara<span>&nbsp;0532 731 96 85</span></a>
+    <a class="logo" href="#" aria-label="Adalı Kardeşler, sayfa başı">Adalı<small>Kardeşler</small></a>
+    <nav aria-label="Sayfa"><a href="#hizmetler">Hizmetler</a><a href="#emisyon">Emisyon</a><a href="#servis">Servis fişi</a><a href="#yol">Yol tarifi</a></nav>
+    <a class="btn btn--or" href="tel:+905327319685"><svg class="ico"><use href="#i-phone"/></svg>Ara<span>&nbsp;0532 731 96 85</span></a>
   </div>
 </header>
 
 <main id="icerik">
   <section class="hero" aria-labelledby="hero-h">
     <div class="wrap hero__grid">
-      <div class="hero__pic">
-        <img src="assets/img/photo-f113443523-960.webp" srcset="assets/img/photo-f113443523-960.webp 960w, assets/img/photo-f113443523-1280.webp 1280w" sizes="(min-width:900px) 50vw, 100vw" alt="Kaputu açık klasik bir araç ve tezgâhlarıyla oto tamir atölyesi" fetchpriority="high">
-        <span class="hero__tag">135 Nolu Sokak, Sanayi Sitesi</span>
-      </div>
-      <div>
-        <h1 id="hero-h">Oto tamir ve <mark>emisyon ölçümü</mark> Karasu Sanayi'de</h1>
-        <p>Mekanik onarım, periyodik bakım ve muayene öncesi kontrol. Önce ustaya telefonda anlatın.</p>
+      <div class="hero__txt">
+        <span class="hero__where"><svg class="ico"><use href="#i-pin"/></svg>135 Nolu Sokak, Karasu Sanayi Sitesi</span>
+        <h1 id="hero-h">Aracınız muayeneden <span>geçsin.</span></h1>
+        <p>Oto tamir, periyodik bakım ve egzoz emisyon ölçümü tek atölyede. Önce bakarız, sonra söyleriz.</p>
         <div class="hero__cta">
-          <a class="btn btn--signal" href="tel:+905327319685"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Ustayı arayın</a>
-          <a class="btn btn--line" href="#servis">Servis formu</a>
+          <a class="btn btn--or" href="tel:+905327319685"><svg class="ico"><use href="#i-phone"/></svg>Ustayı arayın</a>
+          <a class="btn btn--line" href="#servis">Servis fişi doldurun</a>
         </div>
-        <div class="hero__meta"><span>Pzt – Cmt <b>08:30 – 18:30</b></span><span>Bölge <b>Karasu, Kocaali, Ferizli, Kaynarca</b></span></div>
+        <div class="hero__meta"><span>Pzt – Cmt <b>08:30 – 18:30</b></span><span>Karasu, Kocaali, Ferizli, Kaynarca</span></div>
+      </div>
+      <div class="hero__side">
+        <div class="hero__pic">
+          <img src="assets/img/photo-f113443523-960.webp" srcset="assets/img/photo-f113443523-960.webp 960w, assets/img/photo-f113443523-1280.webp 1280w" sizes="(min-width:960px) 45vw, 100vw" alt="Kaputu açık bir araç ve tezgâhlarıyla oto tamir atölyesi" fetchpriority="high">
+        </div>
+        <div class="gauge" role="img" aria-label="Emisyon göstergesi: ibre sınırın altında">
+          <svg viewBox="0 0 200 112" aria-hidden="true">
+            <path class="gauge__arc" d="M20 100a80 80 0 0 1 160 0"/>
+            <path class="gauge__ok" d="M20 100a80 80 0 0 1 128.3-63.7"/>
+            <path class="gauge__bad" d="M156.6 43.4A80 80 0 0 1 180 100"/>
+            <path class="gauge__tick" d="M100 30v10M40 60l7 6M160 60l-7 6"/>
+            <g class="needle"><path d="M100 100L100 34" stroke="#121416" stroke-width="4" stroke-linecap="round"/></g>
+            <circle cx="100" cy="100" r="8" fill="#121416"/>
+          </svg>
+          <p><b>Emisyon</b><span>sınırın altında</span></p>
+        </div>
       </div>
     </div>
   </section>
 
   <section class="sec" id="hizmetler" aria-labelledby="hiz-h">
     <div class="wrap">
-      <div class="sec__head"><h2 id="hiz-h">Ne yapıyoruz</h2><p>Muayeneye hazırlıktan motor onarımına, aracınız tek atölyede.</p></div>
-      <div class="tiles">
-        <article class="tile tile--hi"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 28a14 14 0 1 1 28 0"/><path d="M20 28l7-9"/><circle cx="20" cy="28" r="2"/><path d="M9 18l2 1M31 18l-2 1M20 11v2"/></svg><h3>Egzoz emisyon ölçümü</h3><p>Muayeneden önce ölçün, sorun varsa zamanında giderin.</p></article>
-        <article class="tile"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="8" width="26" height="24" rx="3"/><path d="M12 16l4 4 8-8M12 26h16"/></svg><h3>Muayene öncesi kontrol</h3><p>Far, fren, egzoz ve lastik; muayenede takılacak yerlere bakılır.</p></article>
-        <article class="tile"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="12"/><circle cx="20" cy="20" r="4"/><path d="M20 8v8M20 24v8M8 20h8M24 20h8"/></svg><h3>Far ve fren ayarı</h3><p>Fren balatası, disk ve far ayarı.</p></article>
-        <article class="tile"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 16h6l3-4h8l3 4h4v12H8z"/><path d="M4 20h4M32 20h4M14 28v4M26 28v4"/></svg><h3>Motor ve şanzıman</h3><p>Arıza ışığı, ses, güç kaybı; sorunu bulup onarırız.</p></article>
-        <article class="tile"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="11" cy="28" r="5"/><circle cx="29" cy="28" r="5"/><path d="M11 23l6-11h8l4 11M17 12l-2 11h14"/></svg><h3>Yürüyen aksam</h3><p>Amortisör, rot, rotil ve salıncak.</p></article>
-        <article class="tile"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 6c6 8 9 13 9 18a9 9 0 0 1-18 0c0-5 3-10 9-18z"/><path d="M16 25a4 4 0 0 0 4 4"/></svg><h3>Yağ ve filtre bakımı</h3><p>Periyodik bakım, yağ, yağ filtresi, hava ve polen filtresi.</p></article>
-      </div>
-      <div class="price"><p>Fiyat aracınıza ve parçaya göre değişir. Marka, model ve yılı yazın, ustadan fiyat alın.</p><a class="btn btn--pine" href="https://wa.me/905327319685?text=Merhaba%2C%20arac%C4%B1m%20i%C3%A7in%20fiyat%20sormak%20istiyorum.">WhatsApp'tan fiyat sorun</a></div>
+      <div class="head"><h2 id="hiz-h">Atölyede neye bakılır</h2><p>Muayeneye hazırlıktan motor onarımına kadar.</p></div>
+      <ul class="check">
+        <li class="hi"><span class="box"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></span><div><h3>Egzoz emisyon ölçümü</h3><p>Muayeneden önce ölçülür, sorun varsa zamanında giderilir.</p></div></li>
+        <li><span class="box"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></span><div><h3>Muayene öncesi kontrol</h3><p>Far, fren, egzoz ve lastik. Takılacak yerlere önceden bakılır.</p></div></li>
+        <li><span class="box"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></span><div><h3>Far ve fren ayarı</h3><p>Balata, disk ve far ayarı.</p></div></li>
+        <li><span class="box"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></span><div><h3>Motor ve şanzıman</h3><p>Arıza ışığı, ses, güç kaybı. Sorun bulunur, onarılır.</p></div></li>
+        <li><span class="box"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></span><div><h3>Yürüyen aksam</h3><p>Amortisör, rot, rotil ve salıncak.</p></div></li>
+        <li><span class="box"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></span><div><h3>Yağ ve filtre bakımı</h3><p>Periyodik bakım; yağ, hava ve polen filtresi.</p></div></li>
+      </ul>
+      <div class="price"><p>Fiyat aracınıza ve parçaya göre değişir. Marka, model ve yılı yazın, ustadan fiyat alın.</p><a class="btn btn--or" href="https://wa.me/905327319685?text=Merhaba%2C%20arac%C4%B1m%20i%C3%A7in%20fiyat%20sormak%20istiyorum.">WhatsApp'tan fiyat sorun</a></div>
     </div>
   </section>
 
-  <section class="sec how" id="nasil" aria-labelledby="nasil-h">
+  <section class="sec" style="padding-top:0" aria-labelledby="nasil-h">
     <div class="wrap">
-      <div class="sec__head"><h2 id="nasil-h">Aracınız atölyede</h2><p>Kapıdan girdiği andan anahtarı geri aldığınız ana kadar.</p></div>
-      <ol class="how__list">
-        <li><img src="assets/img/photo-f201752795-960.webp" alt="Liftteki aracın altında çalışan usta" loading="lazy"><div class="how__body"><h3>Lifte çıkar, bakılır</h3><p>Önce alttan bakılır. Sorun varsa size orada, aracın altında gösterilir.</p></div></li>
-        <li><img src="assets/img/photo-f147019481-960.webp" alt="Kaputu açık araçta motor üzerinde çalışan usta" loading="lazy"><div class="how__body"><h3>Onayınızla başlar</h3><p>Neyin değişeceği işe girmeden söylenir. Onayınız olmadan parça değişmez.</p></div></li>
-        <li><img src="assets/img/photo-f195963536-960.webp" alt="Kaputu açık araçta motor ve akü" loading="lazy"><div class="how__body"><h3>Ölçülür, teslim edilir</h3><p>Bakım bitince egzoz emisyon ölçümü de aynı yerde yapılır.</p></div></li>
+      <div class="head"><h2 id="nasil-h">Aracınız atölyede</h2><p>Kapıdan girdiği andan anahtarı geri aldığınız ana kadar.</p></div>
+      <ol class="steps">
+        <li><img src="assets/img/photo-f201752795-960.webp" alt="Liftteki aracın altında çalışan usta" loading="lazy"><div><h3>Lifte çıkar</h3><p>Önce alttan bakılır. Sorun varsa size orada gösterilir.</p></div></li>
+        <li><img src="assets/img/photo-f147019481-960.webp" alt="Kaputu açık araçta motor üzerinde çalışan usta" loading="lazy"><div><h3>Onayınızla başlar</h3><p>Neyin değişeceği önce söylenir. Onayınız olmadan parça değişmez.</p></div></li>
+        <li><img src="assets/img/photo-f195963536-960.webp" alt="Kaputu açık araçta motor ve akü" loading="lazy"><div><h3>Ölçülür, teslim edilir</h3><p>Bakım bitince emisyon ölçümü de aynı yerde yapılır.</p></div></li>
       </ol>
     </div>
   </section>
@@ -205,45 +256,50 @@ h1,h2,h3{font-family:var(--display);font-weight:750;font-variation-settings:"wdt
     <div class="wrap band__grid">
       <div>
         <h2 id="emi-h">Muayeneden bir ay önce ölçtürün</h2>
-        <p>Emisyon ölçümünü erken yaptırırsanız, sorun çıktığında onarıma zaman kalır ve muayene günü sürpriz olmaz.</p>
-        <a class="btn btn--signal" href="#servis">Ölçüm için yazın</a>
+        <p>Emisyon ölçümü muayenede istenir. Erken ölçtürürseniz onarıma zaman kalır.</p>
+        <ul class="facts">
+          <li><svg class="ico"><use href="#i-cal"/></svg><span>Muayene ayınızı formda seçin, ölçümü ondan önceye koyalım.</span></li>
+          <li><svg class="ico"><use href="#i-alert"/></svg><span>Ölçümden geçemeyen araç onarılır ve yeniden ölçülür.</span></li>
+        </ul>
+        <a class="btn btn--or" href="#servis">Ölçüm için yazın</a>
+        <small>Süreler ve belge için güncel kuralı ustaya sorun.</small>
       </div>
       <div class="band__pic"><img src="assets/img/photo-f188540670-960.webp" alt="Motor bloğunun yakın çekimi" loading="lazy"></div>
     </div>
   </section>
 
   <section class="sec" id="servis" aria-labelledby="servis-h">
-    <div class="wrap form-wrap">
+    <div class="wrap order">
       <div>
-        <div class="sec__head"><h2 id="servis-h">Servis formu</h2><p>Mesaj WhatsApp'ta hazır açılır, gönder'e siz basarsınız. Usta sizi arar.</p></div>
-        <form class="form" id="servisForm" novalidate>
+        <div class="head"><h2 id="servis-h">Servis fişi</h2><p>Doldurun, mesaj WhatsApp'ta hazır açılır. Gönder'e siz basarsınız, usta sizi arar.</p></div>
+        <form class="slip" id="servisForm" novalidate>
+          <div class="slip__head"><div><b>İş emri</b><span>Adalı Kardeşler · Karasu Sanayi</span></div><span class="stamp" aria-hidden="true">USTAYA<br>GİDECEK</span></div>
           <fieldset><legend>Ne yaptırmak istiyorsunuz?</legend>
-            <div class="chips">
+            <div class="jobs">
               <input type="checkbox" id="c1" name="is" value="Emisyon ölçümü" checked><label for="c1">Emisyon ölçümü</label>
               <input type="checkbox" id="c2" name="is" value="Bakım"><label for="c2">Bakım</label>
               <input type="checkbox" id="c3" name="is" value="Fren"><label for="c3">Fren</label>
               <input type="checkbox" id="c4" name="is" value="Arıza ışığı"><label for="c4">Arıza ışığı</label>
               <input type="checkbox" id="c5" name="is" value="Ses, titreşim"><label for="c5">Ses, titreşim</label>
+              <input type="checkbox" id="c6" name="is" value="Muayene öncesi kontrol"><label for="c6">Muayene kontrolü</label>
             </div>
           </fieldset>
           <div class="two">
-            <div><label for="f-car">Aracınız</label><input type="text" id="f-car" name="arac" placeholder="2016 Egea dizel" autocomplete="off" required aria-describedby="e-car"><p class="err" id="e-car" hidden>Aracın marka, model ve yılını yazın.</p></div>
-            <div><label for="f-month">Muayene ayı</label><select id="f-month" name="ay"><option>Bilmiyorum</option><option>Ocak</option><option>Şubat</option><option>Mart</option><option>Nisan</option><option>Mayıs</option><option>Haziran</option><option>Temmuz</option><option>Ağustos</option><option>Eylül</option><option>Ekim</option><option>Kasım</option><option>Aralık</option></select></div>
+            <div class="line"><label for="f-car">Aracınız</label><input type="text" id="f-car" name="arac" placeholder="2016 Egea dizel" autocomplete="off" required aria-describedby="e-car"><p class="err" id="e-car" hidden>Aracın marka, model ve yılını yazın.</p></div>
+            <div class="line"><label for="f-month">Muayene ayı</label><select id="f-month" name="ay"><option>Bilmiyorum</option><option>Ocak</option><option>Şubat</option><option>Mart</option><option>Nisan</option><option>Mayıs</option><option>Haziran</option><option>Temmuz</option><option>Ağustos</option><option>Eylül</option><option>Ekim</option><option>Kasım</option><option>Aralık</option></select></div>
           </div>
-          <button class="btn btn--pine" type="submit">WhatsApp'ta mesajı açın</button>
-          <small>Acil durumda doğrudan arayın: 0532 731 96 85</small>
+          <button class="btn btn--ink" type="submit">WhatsApp'ta mesajı açın</button>
+          <small>Acil durumda doğrudan arayın: <a href="tel:+905327319685">0532 731 96 85</a></small>
         </form>
       </div>
-      <div class="visit">
+      <div class="visit" id="yol">
         <div class="visit__pic"><img src="assets/img/photo-f186889546-960.webp" alt="Atölyede lifte kaldırılmış gri bir araç" loading="lazy"></div>
-        <dl>
-          <dt>Adres</dt><dd>Yalı Mah. 135 Nolu Sk. Sanayi Sitesi No:14/A1, Karasu</dd>
-          <dt>Saatler</dt><dd>Pazartesi – Cumartesi 08:30 – 18:30<br>Pazar kapalı</dd>
-          <dt>Telefon</dt><dd><a href="tel:+905327319685">0532 731 96 85</a></dd>
-        </dl>
-        <div class="visit__links">
-          <a class="btn btn--line" href="https://www.google.com/maps/search/?api=1&amp;query=Adal%C4%B1+Karde%C5%9Fler+Mekanik+Karasu+Sanayi+Sitesi">Yol tarifi alın</a>
-        </div>
+        <ul>
+          <li><svg class="ico"><use href="#i-pin"/></svg><div><b>Yalı Mah. 135 Nolu Sk. Sanayi Sitesi No:14/A1</b><span>Karasu, Sakarya</span></div></li>
+          <li><svg class="ico"><use href="#i-clock"/></svg><div><b>Pazartesi – Cumartesi 08:30 – 18:30</b><span>Pazar kapalı</span></div></li>
+          <li><svg class="ico"><use href="#i-phone"/></svg><div><b><a href="tel:+905327319685">0532 731 96 85</a></b><span>Usta telefonda</span></div></li>
+        </ul>
+        <a class="btn btn--ink" href="https://www.google.com/maps/search/?api=1&amp;query=Adal%C4%B1+Karde%C5%9Fler+Mekanik+Karasu+Sanayi+Sitesi"><svg class="ico"><use href="#i-map"/></svg>Yol tarifi alın</a>
       </div>
     </div>
   </section>
@@ -260,8 +316,8 @@ h1,h2,h3{font-family:var(--display);font-weight:750;font-variation-settings:"wdt
 </footer>
 
 <nav class="bar" aria-label="Hızlı işlemler">
-  <a class="btn btn--line" href="tel:+905327319685">Ustayı arayın</a>
-  <a class="btn btn--signal" href="#servis">Servis formu</a>
+  <a class="btn btn--line" href="#servis">Servis fişi</a>
+  <a class="btn btn--or" href="tel:+905327319685">Ustayı arayın</a>
 </nav>
 
 <script>
