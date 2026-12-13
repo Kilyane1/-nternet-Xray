@@ -2,22 +2,23 @@
   "aciklama": "Gerçek Claude plan limitlerine göre bütçe. Ajanlar bu yüzdeleri kendileri göremez; Eray uygulamadaki 'Kullanım' ekranından bakıp bu alanları güncelleyebilir. Durum burada (repo) tutulur, çünkü Drive bağlantısı dosya içeriğini güncelleyemiyor.",
   "durma_esigi_yuzde": 90,
   "haftalik": {
-    "sifirlanma": "Çarşamba 12:59 (Europe/Istanbul)",
-    "son_bilinen_yuzde": 25,
-    "son_bilinen_zaman": "2026-12-11T13:09+03:00",
+    "sifirlanma": "Çarşamba 13:00 (Europe/Istanbul)",
+    "son_bilinen_yuzde": 49,
+    "son_bilinen_zaman": "2026-12-13T11:38+03:00",
     "ajanlara_ayrilan_ust_sinir_yuzde": 90,
     "not": "Eray'ın kendi kullanımı için pay bırakılır: ajanlar haftalığı %90'a kadar kullanabilir, %90'da kesin durur (Eray 2026-12-13 kararı)."
   },
   "oturum_5_saat": {
-    "sifirlanma": "5 saatlik pencere; 2026-12-11 için 17:29",
-    "son_bilinen_yuzde": 15
+    "sifirlanma": "5 saatlik pencere; 2026-12-13 için 16:30",
+    "son_bilinen_yuzde": 5
   },
   "calisma_basina_tahmini_haftalik_yuzde": 6,
   "max_alt_ajan_calisma_basina": 3,
   "bu_hafta": {
     "hafta_baslangici": "2026-12-10T12:59+03:00",
     "calisma_sayisi": 1,
-    "tahmini_kullanilan_yuzde": 6
+    "tahmini_kullanilan_yuzde": 0,
+    "not": "2026-12-13 11:38'de Eray'ın ekranından %49 okundu; önceki çalışmalar bu sayıya dahil olduğu için tahmini_kullanilan_yuzde sıfırlandı (çift sayım olmasın). 11:37 çalışmasının kullanımı da büyük ölçüde sonradan eklenecek."
   },
   "durum": "aktif",
   "yarim_kalan_is": null,
