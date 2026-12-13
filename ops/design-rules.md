@@ -104,3 +104,23 @@ alınamadı; aşağıdaki A bölümü videoyu özetleyen sayfalardan doğrulanab
       buton; üst çubukta telefon hap butonu; sağ altta sabit WhatsApp butonu; numaralı adımlar ("01–04");
       sayfa sonunda telefon + WhatsApp iletişim şeridi. Kalite çıtası kural 12'deki demolar ve bu iki sitedir.
     - `python3 ops/scripts/review_check.py <site-klasörü>` FAIL veriyorsa demo yayına gitmez.
+23. **Efekt ve renk: canlı ama abartısız** (Eray geri bildirimi, 2026-12-13: "sitelere efekt ekle, renkli yap,
+    çok fazla değil"). Soluk bej + tek koyu renk yetmez; site işin karakterini renkle ve küçük hareketlerle
+    göstermeli.
+    - **Renk:** zemin sıcak ve hafif renkli (saf gri/bej değil), bir ana vurgu (amblem rengi) + bir ikinci
+      vurgu (işe uyan: fırında bal sarısı, balıkçıda deniz mavisi, kuaförde pudra pembe). En az bir bant
+      vurgu renginde dolu zemin (güven bandı ya da sipariş bölümü), altbilgi koyu ama renkli (kakao, lacivert,
+      zeytin; düz siyah değil). Sayfanın kendi stilinde 4'ten fazla doygun renk olmaz.
+    - **Efektler** (hepsi küçük, hızlı, anlamlı):
+      - Kaydırınca belirme: bölüm başlıkları, kartlar ve fotoğraflar 12–20 px aşağıdan, 400–600 ms, sırayla
+        (kartlar arası 60–90 ms). İşaret: `data-reveal`.
+      - Hero: fotoğraf açılışta 1,06'dan 1'e yavaş yakınlaşır (tek istisna: en çok 1,6 s); başlıkta tek vurgu
+        kelime renkli.
+      - Güven bandındaki sayılar görününce 0'dan gerçek değere sayar (`data-count`), son değer HTML'de yazılı
+        durur (JS yoksa da doğru görünür).
+      - Hover: kart 3–4 px yükselir + yumuşak gölge; fotoğraf çerçeve içinde 1,04 büyür; buton hafif kalkar.
+      - Masaüstünde sağ altta sabit yuvarlak WhatsApp butonu (telefonda alt işlem çubuğu zaten var).
+    - **Sınırlar:** yalnızca `transform` ve `opacity` canlandırılır; 700 ms'den uzun efekt, sürekli dönen/
+      zıplayan öğe, paralaks, otomatik kayan slayt yok. `prefers-reduced-motion: reduce` olduğunda hiçbir şey
+      hareket etmez, her şey baştan görünür. Efekt kodu küçük ve satır içi (kütüphane yok).
+    - `python3 ops/scripts/effects_check.py <site-klasörü>` FAIL veriyorsa demo yayına gitmez.
