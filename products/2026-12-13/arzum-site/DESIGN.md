@@ -21,7 +21,9 @@ ritmi (surface-pairs), ok'lu butonlar, ortada isimli bölünmüş menü (nav-spl
 ## Fontlar
 - Başlık ve metin: **Nunito** (Google Fonts, 400–600), tek aile iki ağırlık: başlık 400, etiket/buton 500.
   Türkçe karakterler (ı İ ş ğ ü ö ç) destekleniyor; ekran görüntüsünde "Kuaförü", "Barbaros Caddesi'nde" kontrol edildi.
-- Logo: "Arzum" Nunito ile yazı logo + taste-skill'in dağıttığı yaprak (petal) işareti. Gerçek logo kopyalanmadı/uydurulmadı.
+- Logo (13 Ara, Eray: kit işareti ucuz görünüyordu; kural 21): zeytin yeşili yuvarlak mühür, içinde krem renkli açık makas
+  (salonun aleti) ve ince iç halka; yanında "Arzum" Nunito 600, altında aralıklı küçük "BAYAN KUAFÖRÜ" zeytin rengiyle.
+  Altbilgide marka bandı üstünde mühür krem, makas koyu zeytin. Favicon aynı mühür. Gerçek logo kopyalanmadı/uydurulmadı.
 
 ## Bileşenler
 - Köşe: kare (place: fotoğraf ve kart 0, buton 2px; `data-radius="sharp"`).

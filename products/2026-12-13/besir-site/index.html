@@ -54,8 +54,6 @@
 .closing.ground-brand { --p-accent: var(--p-accent-deep); }
 html, body { overflow-x: clip; }
 .hours dd { white-space: nowrap; }
-.nav__logo .logo__sub { font-family: var(--font-text); font-size: 15px; font-weight: 400; color: var(--muted); margin-left: 8px; letter-spacing: 0; }
-.ground-brand .nav__logo .logo__sub { color: var(--ink); }
 
 /* the offer: three groups, then the detail strip (four 1:1 on span-3) */
 #hizmetler .section-head--split { margin-bottom: var(--s-8); }
@@ -105,6 +103,24 @@ html, body { overflow-x: clip; }
   .actionbar { grid-template-columns: minmax(0, 1fr) minmax(0, 1.75fr); grid-auto-flow: row; height: calc(62px + env(safe-area-inset-bottom)); }
   .actionbar .btn { height: 48px; padding-inline: 8px; font-size: 15px; gap: 4px; }
 }
+/* the brand lockup: an arched petrol salon mirror with a cream hair dryer (the fön step), the name over a small spaced line */
+.nav__logo.brand { gap: 11px; }
+.nav__logo .brand__seal { width: 30px; height: 34px; flex: none; }
+.brand__seal .s-disc { fill: var(--accent); }
+.brand__seal .s-ink { fill: var(--bg); }
+.brand__seal .s-ring { fill: none; stroke: var(--bg); stroke-width: 0.7; opacity: 0.6; }
+.brand__seal .s-line { fill: none; stroke: var(--bg); stroke-width: 1.4; }
+.ground-brand .brand__seal .s-disc { fill: var(--ink); }
+.brand__words { display: flex; flex-direction: column; gap: 5px; line-height: 1; }
+.brand__name { font: 600 23px/0.9 var(--font-display); letter-spacing: -0.01em; }
+.brand__sub { font: 600 10px/1 var(--font-text); letter-spacing: 0.22em; text-transform: uppercase; color: var(--accent); }
+.ground-brand .brand__sub { color: color-mix(in oklab, var(--ink) 78%, transparent); }
+@media (max-width: 767px) {
+  .nav__logo.brand { gap: 9px; }
+  .nav__logo .brand__seal { width: 27px; height: 31px; }
+  .brand__name { font-size: 20px; }
+  .brand__sub { font-size: 9px; letter-spacing: 0.18em; }
+}
 </style>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": ["HairSalon", "BeautySalon"], "name": "Beşir Bayan Kuaför", "telephone": "+905386565460", "description": "Karasu İncili Mahallesi'nde, Alayamca Pasajı'nın 1. katında bayan kuaförü: saç kesimi, boya, cilt bakımı, manikür, pedikür ve makyaj.", "address": {"@type": "PostalAddress", "streetAddress": "İncili Mah., Atatürk Blv., Alayamca Pasajı", "addressLocality": "Karasu", "addressRegion": "Sakarya", "addressCountry": "TR"}, "knowsAbout": ["Saç kesimi", "Boya ve renklendirme", "Cilt bakımı", "Masaj", "Manikür ve pedikür", "Makyaj"]}
@@ -113,14 +129,14 @@ html, body { overflow-x: clip; }
 <body>
 <!-- type: place
      deal: hero place (printed), nav nav-centre, close close-word (type moment: name), footer footer-columns on .ground-brand,
-           rhythm surface-pairs, buttons pill, mark ring, offer strip, place: the visit block with the arcade directions,
+           rhythm surface-pairs, buttons pill, mark: own seal (design-rules 21), offer strip, place: the visit block with the arcade directions,
            palette cool-white-slate (wellness: an ice-white ground and a petrol teal, the clean tiles and mirrors of a salon), type gabarito
      moments: photo-chapters in #adimlar (the appointment told in three photographs: towels, chair, dryer)
      sibling demo arzum-site: three-stones / nunito / arrow / petal / nav-split, so this one differs on every dealt axis -->
 <header class="nav nav--centre">
   <div class="wrap nav__bar">
     <a class="skip-link" href="#top">İçeriğe geç</a>
-    <a class="nav__logo" href="#top"><span class="mark" data-mark="ring" aria-hidden="true"></span>Beşir<span class="logo__sub">Bayan Kuaför</span></a>
+    <a class="nav__logo brand" href="#top"><svg class="brand__seal" viewBox="0 0 28 32" aria-hidden="true" focusable="false"><path class="s-disc" d="M0 30V14A14 14 0 0 1 28 14V30a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2z"/><path class="s-ring" d="M3.2 29V14.2A10.8 10.8 0 0 1 24.8 14.2V29z"/><g class="s-ink" transform="translate(0.9 0.7)"><path d="M10.4 16.5h3.6l1.5 9.3a1.3 1.3 0 0 1-1.3 1.5h-1.9a1.3 1.3 0 0 1-1.3-1.2z"/><path d="M11.5 9.8h8.6l1.8-1.1a.7.7 0 0 1 1.1.6v8a.7.7 0 0 1-1.1.6l-1.8-1.1h-8.6z"/><circle cx="11.2" cy="13.3" r="5.1"/></g><circle class="s-disc" cx="12.1" cy="14" r="2.1"/><circle class="s-ink" cx="12.1" cy="14" r="0.8"/></svg><span class="brand__words"><span class="brand__name">Beşir</span><span class="brand__sub">Bayan Kuaför</span></span></a>
     <nav class="nav__links" aria-label="Ana menü">
       <div class="nav__item"><a class="nav__link" href="#adres">Adres</a></div>
       <div class="nav__item">
@@ -313,7 +329,7 @@ html, body { overflow-x: clip; }
     <div class="closing__links">
       <div class="grid">
         <div class="span-3 stack-4">
-          <a class="nav__logo" href="#top"><span class="mark" data-mark="ring" aria-hidden="true"></span>Beşir<span class="logo__sub">Bayan Kuaför</span></a>
+          <a class="nav__logo brand" href="#top"><svg class="brand__seal" viewBox="0 0 28 32" aria-hidden="true" focusable="false"><path class="s-disc" d="M0 30V14A14 14 0 0 1 28 14V30a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2z"/><path class="s-ring" d="M3.2 29V14.2A10.8 10.8 0 0 1 24.8 14.2V29z"/><g class="s-ink" transform="translate(0.9 0.7)"><path d="M10.4 16.5h3.6l1.5 9.3a1.3 1.3 0 0 1-1.3 1.5h-1.9a1.3 1.3 0 0 1-1.3-1.2z"/><path d="M11.5 9.8h8.6l1.8-1.1a.7.7 0 0 1 1.1.6v8a.7.7 0 0 1-1.1.6l-1.8-1.1h-8.6z"/><circle cx="11.2" cy="13.3" r="5.1"/></g><circle class="s-disc" cx="12.1" cy="14" r="2.1"/><circle class="s-ink" cx="12.1" cy="14" r="0.8"/></svg><span class="brand__words"><span class="brand__name">Beşir</span><span class="brand__sub">Bayan Kuaför</span></span></a>
           <p class="footer__lede">Alayamca Pasajı'nda saç, cilt, tırnak ve makyaj.</p>
         </div>
         <div class="span-3 footer__col"><h3>Adres</h3><ul><li><a href="https://www.openstreetmap.org/search?query=Atat%C3%BCrk%20Bulvar%C4%B1%20%C4%B0ncili%20Karasu%20Sakarya">Atatürk Blv., Alayamca Pasajı</a></li><li>Kat 1, D:2 · İncili Mah.</li><li>Karasu / Sakarya</li></ul></div>

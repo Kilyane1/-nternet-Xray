@@ -18,7 +18,10 @@ farklı palet, farklı font, hap (pill) buton, halka (ring) işareti, ortada men
 
 ## Fontlar
 - Başlık: **Gabarito** 400; metin: **Figtree** 400, buton/etiket 500. Türkçe karakterler destekleniyor.
-- Logo: "Beşir" yazı logo + kitin halka işareti. Gerçek logo kopyalanmadı/uydurulmadı.
+- Logo (13 Ara, Eray: kit işareti ucuz görünüyordu; kural 21): petrol mavisi kemerli salon aynası, içinde krem renkli
+  fön makinesi (randevunun "kurutma ve fön" adımı) ve ince iç çerçeve; yanında "Beşir" Gabarito 600, altında aralıklı küçük
+  "BAYAN KUAFÖR" petrol rengiyle. Altbilgide ayna beyaz, fön makinesi koyu petrol. Favicon aynı işaret.
+  Gerçek logo kopyalanmadı/uydurulmadı.
 
 ## Bileşenler
 - Köşe kare (`data-radius="sharp"`), buton `data-buttons="pill"`, 48px.

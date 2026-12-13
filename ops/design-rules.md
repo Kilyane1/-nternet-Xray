@@ -45,7 +45,8 @@ alınamadı; aşağıdaki A bölümü videoyu özetleyen sayfalardan doğrulanab
 12. **Kalite çıtası:** `products/2026-12-11/kiyi-site/` ve `products/2026-12-11-2/adali-site/`
     (2026-12-13 yeniden tasarımı). Yeni demo en az bu seviyede olmalı, ama palet/font/düzen farklı.
 13. **Hazır kit logosu yok.** Logo, işletme adının seçilen fontla yazıldığı bir yazı logosu
-    (ör. "**Kıyı** Restaurant"). İşletmenin gerçek logosunu kopyalama ya da uydurma.
+    (ör. "**Kıyı** Restaurant"), isteğe bağlı olarak kural 21'e uyan bir amblemle. İşletmenin gerçek logosunu
+    kopyalama ya da uydurma.
 14. **İlk ekran güçlü olmalı:** tam ekran fotoğraf + okunur karartma üstünde büyük başlık, ya da
     güçlü bir bölünmüş düzen; ana buton (Ara / Masa ayırt / Servis iste) ilk ekranda.
 15. **Fotoğraf metinle uyuşmalı.** Fotoğraf neyi gösteriyorsa altındaki yazı onu söyler; aynı
@@ -63,3 +64,20 @@ alınamadı; aşağıdaki A bölümü videoyu özetleyen sayfalardan doğrulanab
     "işletmeye sorulacak" diye işaretle.
 20. **Kontrol:** 375 / 768 / 1440 genişlikte ekran görüntüsü al, ui-design-review:ui-review ile incele,
     en önemli 3 sorunu düzelt, sonra formu (WhatsApp mesajı) ve tel: linklerini test et.
+21. **Ucuz amblem yok** (Eray geri bildirimi, 2026-12-13: Ustalar, Arzum ve Beşir'deki adın yanındaki işaret
+    "ucuz ve kötü" görünüyordu). taste-skill'in dağıttığı işaretler (`<span class="mark" data-mark="dots|arc|ring|
+    petal|leaf|stack">`, `mark--initial` harf kutusu) ve tek basit geometrik şekil (daire, halka, yonca, yaprak,
+    harf kutusu) hiçbir demoda kullanılmaz; deal ne verirse versin bu kural geçerlidir. Amblem koyacaksan şunların
+    hepsi olmalı:
+    - **İşletmeye özgü bir nesne:** o işin gerçek aleti ya da ürünü (fırında başak, kuaförde makas ya da fön
+      makinesi, ustada anahtar, balıkçıda balık). Kimse görünce "bu herhangi bir site" dememeli.
+    - **Bir çerçeve:** mühür (dolu daire + ince iç halka) ya da işe uyan bir biçim (salon aynası kemeri gibi);
+      vurgu rengi zemin, nesne zeminin açık rengiyle. Çerçeve her demoda aynı olmasın.
+    - **Kilit düzen:** amblem + ad (başlık fontu, 600) + altında küçük, aralıklı, büyük harf alt satır (metin
+      fontu, vurgu rengi). Adın yanına gri ikinci kelime koyma.
+    - **Boyut:** masaüstünde 34–36 px, telefonda 30–32 px yükseklik; 16 px favicon'da da nesne seçilmeli.
+      Favicon aynı amblem olmalı (harfli kare favicon yok).
+    - **Koyu zeminde:** altbilgi marka bandında renkler ters döner (çerçeve açık, nesne koyu).
+    - **Kontrol:** 1440 ve 390 px ekran görüntüsünde üst çubukta ve altbilgide bak; nesne 16 px'te seçilmiyorsa
+      sadeleştir. Örnekler: Ustalar (kiremit mühür, başak), Arzum (zeytin mühür, makas), Beşir (petrol ayna, fön).
+    - `python3 ops/scripts/logo_check.py <site-klasörü>` FAIL veriyorsa demo yayına gitmez.

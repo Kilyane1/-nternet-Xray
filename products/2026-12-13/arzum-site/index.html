@@ -54,8 +54,6 @@
 .closing.ground-brand { --p-accent: var(--p-accent-deep); }
 html, body { overflow-x: clip; }
 .hours dd { white-space: nowrap; }
-.nav__logo .logo__sub { font-family: var(--font-text); font-size: 15px; font-weight: 400; color: var(--muted); margin-left: 8px; letter-spacing: 0; }
-.ground-brand .nav__logo .logo__sub { color: var(--ink); }
 
 /* the offer: three groups, then the detail strip (four 1:1 on span-3) */
 #hizmetler .section-head--split { margin-bottom: var(--s-8); }
@@ -105,6 +103,24 @@ html, body { overflow-x: clip; }
   .actionbar { grid-template-columns: minmax(0, 1fr) minmax(0, 1.75fr); grid-auto-flow: row; height: calc(62px + env(safe-area-inset-bottom)); }
   .actionbar .btn { height: 48px; padding-inline: 8px; font-size: 15px; gap: 4px; }
 }
+/* the brand lockup: a round olive seal with open cream scissors (the salon's tool), the name over a small spaced line */
+.nav__logo.brand { gap: 11px; }
+.nav__logo .brand__seal { width: 36px; height: 36px; flex: none; }
+.brand__seal .s-disc { fill: var(--accent); }
+.brand__seal .s-ink { fill: var(--bg); }
+.brand__seal .s-ring { fill: none; stroke: var(--bg); stroke-width: 0.7; opacity: 0.6; }
+.brand__seal .s-line { fill: none; stroke: var(--bg); stroke-width: 1.4; }
+.ground-brand .brand__seal .s-disc { fill: var(--ink); }
+.brand__words { display: flex; flex-direction: column; gap: 5px; line-height: 1; }
+.brand__name { font: 600 23px/0.9 var(--font-display); letter-spacing: -0.01em; }
+.brand__sub { font: 600 10px/1 var(--font-text); letter-spacing: 0.22em; text-transform: uppercase; color: var(--accent); }
+.ground-brand .brand__sub { color: color-mix(in oklab, var(--ink) 78%, transparent); }
+@media (max-width: 767px) {
+  .nav__logo.brand { gap: 9px; }
+  .nav__logo .brand__seal { width: 32px; height: 32px; }
+  .brand__name { font-size: 20px; }
+  .brand__sub { font-size: 9px; letter-spacing: 0.18em; }
+}
 </style>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": ["HairSalon", "BeautySalon"], "name": "Arzum Bayan Kuaförü", "telephone": "+905332493954", "description": "Karasu Yalı Mahallesi'nde bayan kuaförü: saç kesimi, boya, cilt bakımı, manikür, pedikür ve makyaj.", "address": {"@type": "PostalAddress", "streetAddress": "Yalı Mah., Barbaros Cd. No:39", "addressLocality": "Karasu", "addressRegion": "Sakarya", "addressCountry": "TR"}, "areaServed": [{"@type": "Place", "name": "Karasu"}], "knowsAbout": ["Saç kesimi", "Boya ve renklendirme", "Cilt bakımı", "Masaj", "Manikür ve pedikür", "Makyaj"]}
@@ -113,13 +129,13 @@ html, body { overflow-x: clip; }
 <body>
 <!-- type: place
      deal: hero place (printed), nav nav-split, close close-word (type moment: name), footer footer-columns on .ground-brand,
-           rhythm surface-pairs, buttons arrow, mark petal, offer strip, place trio, rooms n/a,
+           rhythm surface-pairs, buttons arrow, mark: own seal (design-rules 21), offer strip, place trio, rooms n/a,
            palette three-stones (wellness: a stone ground and a muted olive, the calm of a salon's mirrors and towels), type nunito
      moments: photo-chapters in #adimlar (the appointment told in three photographs: wash, mirror, dry) -->
 <header class="nav nav--split">
   <div class="wrap nav__bar">
     <a class="skip-link" href="#top">İçeriğe geç</a>
-    <a class="nav__logo" href="#top"><span class="mark" data-mark="petal" aria-hidden="true"></span>Arzum<span class="logo__sub">Bayan Kuaförü</span></a>
+    <a class="nav__logo brand" href="#top"><svg class="brand__seal" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle class="s-disc" cx="16" cy="16" r="16"/><circle class="s-ring" cx="16" cy="16" r="13.6"/><g class="s-ink"><path d="M11.9 20.1C14.6 16.3 18.4 11 22.6 6.6 21.1 11.4 17.6 17.1 13.9 21.4z"/><path d="M20.1 20.1C17.4 16.3 13.6 11 9.4 6.6 10.9 11.4 14.4 17.1 18.1 21.4z"/></g><g class="s-line"><ellipse cx="11.6" cy="23.3" rx="2.4" ry="2.2"/><ellipse cx="20.4" cy="23.3" rx="2.4" ry="2.2"/></g><circle class="s-disc" cx="16" cy="16.2" r="0.85"/></svg><span class="brand__words"><span class="brand__name">Arzum</span><span class="brand__sub">Bayan Kuaförü</span></span></a>
     <nav class="nav__links" aria-label="Ana menü">
       <div class="nav__item"><a class="nav__link" href="#adres">Adres</a></div>
       <div class="nav__item">
@@ -326,7 +342,7 @@ html, body { overflow-x: clip; }
     <div class="closing__links">
       <div class="grid">
         <div class="span-3 stack-4">
-          <a class="nav__logo" href="#top"><span class="mark" data-mark="petal" aria-hidden="true"></span>Arzum<span class="logo__sub">Bayan Kuaförü</span></a>
+          <a class="nav__logo brand" href="#top"><svg class="brand__seal" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle class="s-disc" cx="16" cy="16" r="16"/><circle class="s-ring" cx="16" cy="16" r="13.6"/><g class="s-ink"><path d="M11.9 20.1C14.6 16.3 18.4 11 22.6 6.6 21.1 11.4 17.6 17.1 13.9 21.4z"/><path d="M20.1 20.1C17.4 16.3 13.6 11 9.4 6.6 10.9 11.4 14.4 17.1 18.1 21.4z"/></g><g class="s-line"><ellipse cx="11.6" cy="23.3" rx="2.4" ry="2.2"/><ellipse cx="20.4" cy="23.3" rx="2.4" ry="2.2"/></g><circle class="s-disc" cx="16" cy="16.2" r="0.85"/></svg><span class="brand__words"><span class="brand__name">Arzum</span><span class="brand__sub">Bayan Kuaförü</span></span></a>
           <p class="footer__lede">Karasu'da saç, cilt, tırnak ve makyaj.</p>
         </div>
         <div class="span-3 footer__col"><h3>Adres</h3><ul><li><a href="https://www.openstreetmap.org/search?query=Barbaros%20Caddesi%20Yal%C4%B1%20Mahallesi%20Karasu%20Sakarya">Yalı Mah., Barbaros Cd. No:39</a></li><li>Karasu / Sakarya</li></ul></div>
