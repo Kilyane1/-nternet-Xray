@@ -1,0 +1,28 @@
+RAPOR – 13.12.2026 (üçüncü tur): yeni aday + yepyeni tasarımlı demo
+
+SEÇİLEN: Sapanca Çiçekçisi (çiçekçi), Sapanca
+- Adres: Rüstempaşa, Mimar Sinan Cd. No:24/E, 54600 Sapanca/Sakarya (Google Haritalar).
+- Telefon: 0530 053 91 31 (Google kaydı, cep numarası, WhatsApp için uygun görünüyor).
+- Saatler: Pzt–Cmt 09:00–21:00, Pazar 10:00–21:00 (Google kaydı).
+- Puan: Google 4,9, 160 yorum (157 beş yıldız, 3 tek yıldız).
+- Web sitesi: yok. Gmail'de eski yazışma yok.
+- Neden: çok yüksek puan ve yorum sayısı; yorumlarda başka şehirden (Bayburt, Artvin) sipariş verenler var, yani sitenin satacağı şey belli: uzaktan sipariş.
+
+DEMO: products/2026-12-13-3/sapanca-cicekcisi-site (Drive'da sapanca-cicekcisi-site.zip)
+- Önceki demolardan farkı: şakayık pembesi zemin, fuşya ana vurgu, yaprak yeşili ve kadife sarısı ikinci renkler (pembe ilk kez); Cormorant Garamond + Manrope (ilk kez); yaprak biçimli fotoğraf ve kartlar, üstünde eğik puan etiketi; dolu fuşya bantta 01–04 adımlar; koyu mürdüm altbilgi.
+- Amblem (kural 21): hediye kartı etiketi içinde lale; logo yazısı Cormorant 600, altında "ÇİÇEK · BUKET · SAPANCA". favicon.svg aynı amblem.
+- Güven bandı (kural 22): 4,9 Google puanı · 160 Google yorumu · 157 beş yıldızlı yorum · 7 gün açık. Yorumlar bölümü 2. sırada: 5 gerçek Google yorumu (kısaltıldı, anlamı değişmedi; "2 hafta önce" gibi tarihler aya çevrildi), baş harfli daireler, "Tüm 160 yorumu Google'da okuyun" bağlantısı.
+- Efektler (kural 23): kayarak gelen kartlar, sayaçlar, hero fotoğrafında yavaş yakınlaşma, hover'da 3–4 px kalkma; hareket azaltma tercihinde hepsi kapanır.
+- Akılda kalan öğe: canlı kart notu önizlemesi. Formu doldurdukça küçük hediye kartı güncelleniyor, gönderince wa.me/905300539131'e hazır mesaj açılıyor.
+- Mobilde altta 50 px Ara + WhatsApp çubuğu, masaüstünde yüzen WhatsApp düğmesi. JSON-LD: Florist.
+- Uydurma bilgi yok: fiyat yerine "Fiyat için WhatsApp'tan sorun". İşletmeye sorulacak: fiyatlar, teslimat bölgesi ve ücreti, ödeme şekli, diğer ürünler, logo, kendi fotoğrafları.
+- Fotoğraflar: 3 tane, taste-skill kütüphanesinden (başka çiçekçiler, Wikimedia Commons, temsili, credits.html). Wikimedia canlı araması bu ortamda hâlâ kapalı.
+
+KONTROLLER
+- logo_check: PASS · review_check: PASS · effects_check: PASS (3 doygun renk).
+- copy-lint: 0 hata, 2 uyarı (rakam bandı ve etiketler; ikisi de kural 22'nin istediği şeyler).
+- Bu ortamda tarayıcı yok; masaüstü ve telefon görünümüne yayından sonra bakılacak (menü, form, kart önizlemesi, Ara butonu).
+
+TEKLİF: sapanca-cicekcisi-whatsapp-teklifi.txt (Mesaj 1, 4 gün sonra Mesaj 2, fiyat notu). Demo linki yerine [DEMO LİNKİ] yazıyor. Mesajı Eray kendi telefonundan gönderir.
+
+BEKLEYEN: yayın (önerilen ad: sapanca-cicekcisi-demo), ana sohbetten.
